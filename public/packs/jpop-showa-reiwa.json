@@ -9,33 +9,55 @@
   ],
   "tracks": [
     {
-      "id": "seed:9c6b8bb1",
+      "id": "mb:1f23d351-83f6-4cea-82c8-f9b42b1e5dd9",
       "title": "女のみち",
       "artist": "宮史郎とぴんからトリオ",
       "year": 1972,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/12/d8/26/12d826bf-0a5b-00e6-ac7a-c83dc51d0cfa/COCP-38814.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music3/v4/9e/71/53/9e7153bb-fa90-956e-9d44-03f91f4aafd4/mzaf_6381211125694453714.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "926643636"
+        }
+      },
       "tags": [
         "70s",
         "enka"
       ]
     },
     {
-      "id": "seed:7c6a30e2",
+      "id": "mb:42a24ae5-d0cc-4ac6-9121-a0fff5074a0f",
       "title": "神田川",
       "artist": "かぐや姫",
       "year": 1973,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/d7/7b/9cd77bb3-43e5-516b-f78c-836297ec1eaa/NPKA-00149.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/4d/bc/cb4dbc0b-74f9-578d-efe6-38381721739b/mzaf_5597316959019339079.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1797450314"
+        }
+      },
       "tags": [
         "70s",
         "folk"
       ]
     },
     {
-      "id": "seed:79db350b",
+      "id": "mb:e955d9b0-0d89-49dd-ae29-88cea1eb6a66",
       "title": "心の旅",
       "artist": "チューリップ",
       "year": 1973,
@@ -47,7 +69,7 @@
       ]
     },
     {
-      "id": "seed:c3f0828a",
+      "id": "mb:3b312cd5-56ae-4594-80e7-c90c6635720b",
       "title": "夢の中へ",
       "artist": "井上陽水",
       "year": 1973,
@@ -59,92 +81,169 @@
       ]
     },
     {
-      "id": "seed:8cba2e45",
+      "id": "mb:80ea1a1e-b684-49ab-929b-7470b5dfca04",
       "title": "港のヨーコ・ヨコハマ・ヨコスカ",
       "artist": "ダウン・タウン・ブギウギ・バンド",
       "year": 1975,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/89/09/1f/89091f5f-cd0a-2d4c-c680-911989e65b1f/05099952000355.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/71/ae/f671aeda-827b-87ed-e08c-fe14bbca1da2/mzaf_18309432380624633945.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "720540276"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:86f98b75",
+      "id": "mb:9b20bd0b-9a11-4875-91b9-cad719ed3d2a",
       "title": "ルージュの伝言",
       "artist": "荒井由実",
       "year": 1975,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/de/07/02/de0702e7-5bbf-85c1-52c3-4db3a7eb4146/00602567987819.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/ec/8d/e3ec8d77-bf0e-01ac-445d-9643f889e875/mzaf_15160612903457568989.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1436009783"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:99b11e15",
+      "id": "mb:aef490b3-97ba-4d23-88ec-6682b3ce500a",
       "title": "卒業写真",
       "artist": "荒井由実",
       "year": 1975,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a5/9d/29/a59d2913-c2a1-4d9c-78b2-0fa914eb3336/00602567997542.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/63/3d/d2633d1e-ed6c-be04-3de0-43dc7beb3736/mzaf_5745309179330808338.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1436021777"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:1095924e",
+      "id": "mb:7f4c1d48-2a96-4199-aa09-0bfd100d4226",
       "title": "およげ!たいやきくん",
       "artist": "子門真人",
       "year": 1975,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/06/d0/a3/06d0a312-2f0c-7966-f879-bf8baaf8eb06/PCSP_02300.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/1e/96/6d1e9676-7fb2-77bd-6351-a17a903775f2/mzaf_10751302836572245489.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1299650671"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:80c4eb82",
+      "id": "mb:00b5f543-44af-4c8e-9e94-d89cc20f20bf",
       "title": "木綿のハンカチーフ",
       "artist": "太田裕美",
       "year": 1975,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/ea/f7/2deaf71a-29c4-4065-ba28-64544c613022/jacket_MHXX02368B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/16/3b/d1/163bd18d-340d-8d9e-82b6-0c84aaaca5a7/mzaf_4583167006171222087.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537090638"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:b86effe5",
+      "id": "mb:83caa265-ebe3-4a95-9f51-cf52ed2b0982",
       "title": "UFO",
       "artist": "ピンク・レディー",
       "year": 1977,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/82/68/388268ea-123e-c91f-86a6-648be6c73c72/mzi.ecwqfygz.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5a/06/d1/5a06d15e-4312-b4e5-8ff5-c8b83bb255eb/mzaf_17365926403925515215.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "207008794"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:4969ecad",
+      "id": "mb:f0cbf12e-3b40-4943-8852-a3ec7cb32747",
       "title": "津軽海峡・冬景色",
       "artist": "石川さゆり",
       "year": 1977,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/f9/5a/fcf95aee-2619-52fc-66a1-89682dec2008/cover.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/ea/cd/e5eacd88-7a67-5e58-3607-67d3fda18d2f/mzaf_14556136116162279001.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1838960470"
+        }
+      },
       "tags": [
         "70s",
         "enka"
       ]
     },
     {
-      "id": "seed:98c1b358",
+      "id": "mb:62cecabf-2d77-41ab-8b40-f497c018b80e",
       "title": "ルパン三世のテーマ",
       "artist": "大野雄二",
       "year": 1977,
@@ -157,43 +256,76 @@
       ]
     },
     {
-      "id": "seed:6aa304e1",
+      "id": "mb:22d592eb-ac65-405a-bf05-6c83a6cf2434",
       "title": "勝手にしやがれ",
       "artist": "沢田研二",
       "year": 1977,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/2c/a7/8d2ca7c2-ed23-c12a-9389-2504175a84d2/mzi.xtqkulyq.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/8e/91/878e9128-61e6-1d1c-a0d6-8c47d8d222e4/mzaf_8912196328641509799.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "174420177"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:e7f00a0b",
+      "id": "mb:4a587be0-b2b2-494b-ade8-d41d9c7b6a87",
       "title": "モンキー・マジック",
       "artist": "ゴダイゴ",
       "year": 1978,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/db/b0/14dbb0ec-492c-0f8d-a307-9e3e9a00053f/mzi.bqlezerb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/f4/01/0af4016e-3c9a-5941-f0f6-a84b9a9d92c8/mzaf_8621635721796280522.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "477643056"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:b7dae5f6",
+      "id": "mb:cad9d1c6-3b3c-4647-90fb-d740ba3dbf31",
       "title": "いい日旅立ち",
       "artist": "山口百恵",
       "year": 1978,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/a2/8f/a9a28f1e-af8a-5446-ba88-a6888c8cdfed/jacket_MHXX01215B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/4b/8f/474b8ff0-75dd-7c27-a94b-c201c4631c8d/mzaf_8803049549921263236.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536925306"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:a483babd",
+      "id": "mb:6ae1c83d-8045-4997-9795-f0fdaa6dcb8e",
       "title": "時間よ止まれ",
       "artist": "矢沢永吉",
       "year": 1978,
@@ -205,244 +337,464 @@
       ]
     },
     {
-      "id": "seed:f7e7409c",
+      "id": "mb:8fa26128-736d-4aad-9fe6-beaedae7b803",
       "title": "銀河鉄道999",
       "artist": "ゴダイゴ",
       "year": 1979,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/da/2f/11/da2f118d-fdaf-8166-e7f5-7d9234ebada0/COKM-43353.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/58/e2/92/58e292a8-933b-9080-57f1-320c3a632dc6/mzaf_8455115743367392409.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1574274118"
+        }
+      },
       "tags": [
         "70s",
         "anime"
       ]
     },
     {
-      "id": "seed:c2cc1ed0",
+      "id": "mb:86a8f145-8535-43f9-b442-af96f3b877ec",
       "title": "関白宣言",
       "artist": "さだまさし",
       "year": 1979,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/79/90/1c7990a2-6171-b0f7-fddf-28b149b7ae0d/4511760001184_cov.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/96/10/91/961091be-aa2d-74a7-204a-f6076091d07e/mzaf_14605629238159144783.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "282132087"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:8802e488",
+      "id": "mb:19931093-7961-493c-a19e-3680018fe41f",
       "title": "魅せられて",
       "artist": "ジュディ・オング",
       "year": 1979,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/be/dc/5a/bedc5a22-88c5-1dc7-2c20-efcff1ea2fed/00094631353550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5a/a4/92/5aa49208-847d-8e16-7915-28b692fb535b/mzaf_10656474168161551894.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "720313205"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:6a429f48",
+      "id": "mb:6e6b8cd8-0f62-43d8-9ba7-f6a7374a888b",
       "title": "異邦人",
       "artist": "久保田早紀",
       "year": 1979,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/df/7a/21df7a3f-15f6-64b6-c0a3-3cdf239bcaed/jacket_MHCL01063B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2f/56/07/2f560752-1c5f-8430-28f5-f2f6728a8b8b/mzaf_15825920720240865414.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536715572"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:8c27c585",
+      "id": "mb:aa29b550-3c91-4179-9c46-07b3ecc75319",
       "title": "YOUNG MAN",
       "artist": "西城秀樹",
       "year": 1979,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5b/c8/a65bc8b6-40ce-13ba-921e-3d48eb99e2b0/4547366823257.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/3c/66/963c6618-0c66-389a-a669-1dec3047834d/mzaf_7361362467294894321.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1894201855"
+        }
+      },
       "tags": [
         "70s"
       ]
     },
     {
-      "id": "seed:d6965db9",
+      "id": "mb:ff0c191b-f5ef-44ab-aea7-b1dc9d95b0d7",
       "title": "雨あがりの夜空に",
       "artist": "RCサクセション",
       "year": 1980,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/aa/21/f7/aa21f7d6-c9b5-6c98-efa7-b834ff4dfcee/00600406663450.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7b/b1/e5/7bb1e5de-505d-b80d-a8b9-a458ec55bfae/mzaf_9044200020438983228.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1440767466"
+        }
+      },
       "tags": [
         "80s",
         "rock"
       ]
     },
     {
-      "id": "seed:6ad50eb8",
+      "id": "mb:046badb1-3012-43e1-88bb-1c9ff15591fe",
       "title": "ダンシング・オールナイト",
       "artist": "もんた&ブラザーズ",
       "year": 1980,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/98/0f/66/980f6650-8345-fe69-05b2-196b049cad82/00602498987315.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/a7/64/3ba764e2-8ba3-fccd-6eb8-512a59b256a8/mzaf_3881175496136892768.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1443327926"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:836e6a8a",
+      "id": "mb:678e8845-ae1a-4161-acd5-ff2b5fb12bf1",
       "title": "青い珊瑚礁",
       "artist": "松田聖子",
       "year": 1980,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/f4/c7/3cf4c729-f378-c900-572d-d37e7d244ad2/jacket_MHCL20146B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/10/e9/80/10e9800a-f3cc-82cc-96a9-f0a515f9a529/mzaf_11369682856284109242.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536760546"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:1327c93f",
+      "id": "mb:b5567ca8-4dbe-409d-925b-43d2fd11c406",
       "title": "昴",
       "artist": "谷村新司",
       "year": 1980,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/e3/27/6d/mzi.cpjnogva.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/e0/84/89e08440-2455-3722-3ae1-5a1228f610f2/mzaf_12814239303068428406.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "433598645"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:fac923ec",
+      "id": "mb:8393711f-d582-4602-a7b9-a0d6f4115e6d",
       "title": "ルビーの指環",
       "artist": "寺尾聰",
       "year": 1981,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/83/df/e383dfdf-cbf0-8977-7f6f-0b8a160fd012/00600406808103.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/15/6e/c4156e30-be39-ad92-42d1-5bc8fa77856c/mzaf_14329021275712358104.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1442490249"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:155337ff",
+      "id": "mb:553fdf91-9775-41d5-bc1e-d1cd26bc8afe",
       "title": "守ってあげたい",
       "artist": "松任谷由実",
       "year": 1981,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a5/9d/29/a59d2913-c2a1-4d9c-78b2-0fa914eb3336/00602567997542.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/81/d9/0881d979-1bcc-f79f-23d4-6f31c7bee51d/mzaf_17843895132463024782.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1436021776"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:1f0c6705",
+      "id": "mb:8f41c0db-61a9-45b9-a8c8-3809a1f2265f",
       "title": "待つわ",
       "artist": "あみん",
       "year": 1982,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/76/21/04/mzi.bjegykys.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music2/v4/51/b4/de/51b4dee6-57a7-3cfd-b250-3c4f49cc4d01/mzaf_8788718628244006010.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "387814760"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:52be15ac",
+      "id": "mb:aad3d5e2-51de-40c6-a31c-ce55a1ed0609",
       "title": "赤いスイートピー",
       "artist": "松田聖子",
       "year": 1982,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/7a/91/bb7a9111-1bb6-d932-f0b1-6336c124858b/jacket_MHCL20128B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a0/8d/43/a08d4387-96db-e8d5-5682-bcd927bc7e36/mzaf_2315661169696073041.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536759785"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:9a33581f",
+      "id": "mb:b2ee68da-5a35-490f-95d1-2bbfac385bef",
       "title": "悲しい色やね",
       "artist": "上田正樹",
       "year": 1982,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4f/c3/87/4fc387d6-1f22-97e3-d8cd-da7886a5996c/jacket_MHXX02329B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e8/f4/be/e8f4bebf-f63c-df92-2bbc-f7ddfc702dd5/mzaf_1137122814703224904.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537084127"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:030273d7",
+      "id": "mb:33594248-882b-445d-982c-86b036f487a6",
       "title": "少女A",
       "artist": "中森明菜",
       "year": 1982,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/cc/0e/13cc0efa-ef7f-ccd6-98ce-49c4ac79fe91/mzi.ldcadott.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/05/38/9d053890-ee24-9712-e7a8-35f0a8cdfa98/mzaf_11226571348361767644.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "294800683"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:1ed07fc4",
+      "id": "mb:e12ce024-f830-489f-9255-7c12a4e16f6d",
       "title": "ギザギザハートの子守唄",
       "artist": "チェッカーズ",
       "year": 1983,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/ea/16/81/mzi.jzezuidc.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/13/8b/fe/138bfea1-b349-69d2-1813-6ecebab1f389/mzaf_17107021231289739267.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "83624327"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:bbbfd620",
+      "id": "mb:e6aa9795-39e5-4739-874b-ed61a4bd25e7",
       "title": "め組のひと",
       "artist": "ラッツ&スター",
       "year": 1983,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1c/dd/d0/1cddd007-c9b7-525c-bccf-8fc998b24484/jacket_ESXX00744B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/cc/18/b3cc1878-51c3-27c5-9068-917a794ae93f/mzaf_7820580596948106796.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536310759"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:7443e636",
+      "id": "mb:492d9a35-72c7-4321-98a3-ca255073586b",
       "title": "矢切の渡し",
       "artist": "細川たかし",
       "year": 1983,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/e4/d5/8ae4d507-8563-63d9-34bb-70842105012e/mzi.ffwiuall.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/2d/dc/6d2ddc16-bb01-734e-021a-7b1482c5b63a/mzaf_17893978391616442551.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "396824193"
+        }
+      },
       "tags": [
         "80s",
         "enka"
       ]
     },
     {
-      "id": "seed:0baf539a",
+      "id": "mb:c9f6cbb2-6cd7-41d9-aa20-69ebc5e00a88",
       "title": "SWEET MEMORIES",
       "artist": "松田聖子",
       "year": 1983,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/74/e0/63/74e0637a-931b-670c-7dc4-56a364841678/4582290386683.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a3/65/37/a365372e-ae89-84ec-5e37-1f4bfeddff9f/mzaf_7825825985161185063.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536883778"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:55424426",
+      "id": "mb:defde13c-39f2-4a9d-94bf-deb34dc4e32a",
       "title": "涙のリクエスト",
       "artist": "チェッカーズ",
       "year": 1984,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2c/a1/af/2ca1af96-9929-5995-f650-918ec496d18e/dj.fhpaqxud.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/64/6f/a7646f6d-025f-d066-22b7-6afde91cc48b/mzaf_2489946471095396527.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "83481149"
+        }
+      },
       "tags": [
         "80s"
       ]
@@ -460,44 +812,77 @@
       ]
     },
     {
-      "id": "seed:ebf7eedd",
+      "id": "mb:4feb3c3a-8307-49c8-ba46-ef65f9879e83",
       "title": "ダンシング・ヒーロー",
       "artist": "荻野目洋子",
       "year": 1985,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ae/49/62/ae4962ff-9173-a9cc-07d0-dc425c04822d/VEATP-31423.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/80/67/6f806798-15f8-3054-825a-e875215a9da3/mzaf_15593268194539847602.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "760230644"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:42db889e",
+      "id": "mb:3fbf32ed-79fb-40a5-98aa-a8ab21c1f710",
       "title": "タッチ",
       "artist": "岩崎良美",
       "year": 1985,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/89/3b/3c/893b3cf3-ecbe-f2cb-adc9-323f1d3898c6/PCSP_01801_itunes.png/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/29/4f/ae294fd0-be07-174e-81f6-d7971ae2ebf5/mzaf_15470208443403950114.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "963626441"
+        }
+      },
       "tags": [
         "80s",
         "anime"
       ]
     },
     {
-      "id": "seed:ee6773be",
+      "id": "mb:bd123b84-2d78-46b1-894b-003dc55e3925",
       "title": "恋におちて -Fall in love-",
       "artist": "小林明子",
       "year": 1985,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b6/38/1c/b6381c66-4cf6-a166-1e04-fc55f3bc49cb/mzi.ucjzymjv.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/eb/1d/6deb1d49-d0a3-1465-bf3e-5af03213404f/mzaf_3065556633198711767.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "289049578"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:107594ed",
+      "id": "mb:15ca7849-b94c-48ed-9d49-b1a2be4fe6b4",
       "title": "仮面舞踏会",
       "artist": "少年隊",
       "year": 1985,
@@ -509,45 +894,78 @@
       ]
     },
     {
-      "id": "seed:cc2b2169",
+      "id": "mb:1c17f2e4-34f5-4a18-9892-35c5f77ae50d",
       "title": "CHA-CHA-CHA",
       "artist": "石井明美",
       "year": 1986,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/30/a0/62/30a0627d-7d77-de20-1a74-035a56a9c4d1/jacket_SRCL02047B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/4e/00/944e0050-7a2b-7a62-b817-6f1143b55de7/mzaf_16937655814108468674.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537339510"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:9d4c1f77",
+      "id": "mb:2d21480e-0859-478e-9281-51388da7ea7d",
       "title": "天城越え",
       "artist": "石川さゆり",
       "year": 1986,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/8b/d0/798bd010-f655-67f7-ed91-af2fad7b6af2/cover.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/41/50/064150d3-cb55-6ca5-1411-8ee11b05eb4b/mzaf_4708347596783168592.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1860989655"
+        }
+      },
       "tags": [
         "80s",
         "enka"
       ]
     },
     {
-      "id": "seed:ca0f089b",
+      "id": "itunes:200399560",
       "title": "リンダリンダ",
       "artist": "THE BLUE HEARTS",
       "year": 1987,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/f9/48/4e/mzi.cqdemcox.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/9c/69/1b9c6968-7cc9-8fc1-42a5-62150191b4f4/mzaf_7892441754304304490.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "200399560"
+        }
+      },
       "tags": [
         "80s",
         "rock"
       ]
     },
     {
-      "id": "seed:f0c49b73",
+      "id": "mb:9e7d6f71-5647-4b85-b2c4-41d8693106e1",
       "title": "ガラスの十代",
       "artist": "光GENJI",
       "year": 1987,
@@ -559,25 +977,47 @@
       ]
     },
     {
-      "id": "seed:04219f1a",
+      "id": "mb:ace2f2a3-83dd-45d1-ac7d-909de8f0b112",
       "title": "難破船",
       "artist": "中森明菜",
       "year": 1987,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/83/aa/b7/mzi.epvclrmi.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/03/ca/fb03ca96-0aaf-ec68-d767-f5e1dfe606c1/mzaf_16125995736655870593.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "294802499"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:1076f4fb",
+      "id": "mb:1d26bce1-70df-4004-82de-3db9c4bf8f22",
       "title": "TRAIN-TRAIN",
       "artist": "THE BLUE HEARTS",
       "year": 1988,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/04/75/1b/mzi.zuzyecrg.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/73/ee/85/73ee858e-10c3-11c5-0be5-fd4ab5fb43f2/mzaf_4956769362451747653.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "259672926"
+        }
+      },
       "tags": [
         "80s",
         "rock"
@@ -596,7 +1036,7 @@
       ]
     },
     {
-      "id": "seed:bb991ed5",
+      "id": "mb:be6f38d0-15c8-44eb-af25-1d65829e207e",
       "title": "パラダイス銀河",
       "artist": "光GENJI",
       "year": 1988,
@@ -608,31 +1048,53 @@
       ]
     },
     {
-      "id": "seed:ed24eadb",
+      "id": "mb:34e8911b-51a4-4c49-ad4f-1090171e9a3a",
       "title": "とんぼ",
       "artist": "長渕剛",
       "year": 1988,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/51/ef/3951ef86-073a-247f-0b90-183b70274e2c/mzi.klxpkkii.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fe/4d/33/fe4d33ed-c8f4-6db5-b290-011a33c702b6/mzaf_7198080238827152685.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "381470880"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:c279f662",
+      "id": "mb:4a58f327-9ecd-4b35-8efe-a7bde7f94a2e",
       "title": "淋しい熱帯魚",
       "artist": "Wink",
       "year": 1989,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5e/07/a1/5e07a1c2-ee1a-dce9-1226-2e85474b6109/dj.geruuahq.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8a/2f/5d/8a2f5dbc-9667-4748-992b-5ebd1a4cbf22/mzaf_16593884592824030785.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "927877209"
+        }
+      },
       "tags": [
         "80s"
       ]
     },
     {
-      "id": "seed:86125032",
+      "id": "mb:9633c261-25d1-4a36-b421-474044d8c487",
       "title": "Diamonds",
       "artist": "プリンセス プリンセス",
       "year": 1989,
@@ -644,410 +1106,773 @@
       ]
     },
     {
-      "id": "seed:c5f907ca",
+      "id": "mb:ec2beddb-2d2b-4537-a9d4-c573e2a2a1ab",
       "title": "CHA-LA HEAD-CHA-LA",
       "artist": "影山ヒロノブ",
       "year": 1989,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/3a/f2/dd/3af2dd4e-f7c9-1fe3-7c7c-c8bdca855e05/dj.ihqmxgio.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/5c/34/da5c341b-208c-fc86-44aa-b28c5a17ce13/mzaf_12583068853096247518.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "435413360"
+        }
+      },
       "tags": [
         "80s",
         "anime"
       ]
     },
     {
-      "id": "seed:4dc36c4c",
+      "id": "mb:3c48418b-bf12-46c1-a77a-de86c34a95b9",
       "title": "川の流れのように",
       "artist": "美空ひばり",
       "year": 1989,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/49/8c/mzi.hwnfcwzl.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2a/14/4a/2a144a95-78da-3309-d7ae-b7ec56eece78/mzaf_6991275600558870532.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "296300338"
+        }
+      },
       "tags": [
         "80s",
         "enka"
       ]
     },
     {
-      "id": "seed:90cd900d",
+      "id": "mb:79d80455-ea7a-421f-8cea-abeec6cf9810",
       "title": "おどるポンポコリン",
       "artist": "B.B.クィーンズ",
       "year": 1990,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/6b/f3/bd6bf30a-f07e-0be3-5041-2edf06ae9d50/4547366819106.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/12/2b/75122bfe-fdc7-2d6d-6497-5a84e11d1629/mzaf_12706754562414681459.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1893019546"
+        }
+      },
       "tags": [
         "90s",
         "anime"
       ]
     },
     {
-      "id": "seed:fff1154c",
+      "id": "mb:aba78122-bba1-48e1-8ad0-bc9e97614872",
       "title": "愛は勝つ",
       "artist": "KAN",
       "year": 1990,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/82/fa/e482fac0-520c-9f84-c718-08810693c3de/00044002112859.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/ec/2a/50ec2aef-ca70-396b-549d-702cd7062dca/mzaf_8274694695678437457.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1443308178"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:1ad23b11",
+      "id": "mb:e9994ec5-e8fc-4b31-a4be-ceb3015061d3",
       "title": "今すぐKiss Me",
       "artist": "LINDBERG",
       "year": 1990,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/3e/d7/4c3ed7f9-cf49-6139-3a94-ba9090a5b36a/cover.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/48/b1/0648b1ee-30ef-2c7b-374f-f0fc30d1571b/mzaf_4059756344259901895.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1848182699"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:4e0e29f5",
+      "id": "mb:cf6b786f-5368-4796-9c35-3f01f6021a77",
       "title": "真夏の果実",
       "artist": "サザンオールスターズ",
       "year": 1990,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/5c/52/4b/5c524bc7-dae9-d734-d8ab-8013ef84130f/VEATP-30856.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/d5/13/ead5130a-d254-2357-470c-4e2d837ec494/mzaf_17204018616374731495.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "949249865"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:00c6682b",
+      "id": "mb:aee892db-ab8d-48ef-9ca5-89aee7d58d17",
       "title": "浪漫飛行",
       "artist": "米米CLUB",
       "year": 1990,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4c/44/24/4c4424a6-2ad8-e318-5519-2e255f2f0a09/4988009057415.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/48/b5/8d/48b58d67-6350-1e4c-cdcf-352ee51f0e0c/mzaf_13172174665648402073.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537514736"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:6a165971",
+      "id": "itunes:298820174",
       "title": "SAY YES",
       "artist": "CHAGE&ASKA",
       "year": 1991,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/e8/32/3a/mzi.epzwiemm.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/ed/fc/52edfc4c-2416-af83-1fdc-85ac0d3d84bb/mzaf_10355192574577063778.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "298820174"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:4dd16102",
+      "id": "mb:ac5bf893-a83f-448b-b1d2-142051924b0f",
       "title": "ラブ・ストーリーは突然に",
       "artist": "小田和正",
       "year": 1991,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/d5/a1/a1d5a161-4959-eeb1-e560-b3373adad86a/jacket_FHCL03005B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/46/b1/fa46b195-3418-3eb2-6494-12325dce03a5/mzaf_13104114700483261163.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536353150"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:cfa57e6d",
+      "id": "mb:d33bb72c-5e12-4396-a6de-c5573971c028",
       "title": "どんなときも。",
       "artist": "槇原敬之",
       "year": 1991,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/f9/b3/2cf9b370-d64a-38f2-cbcd-1c9dfcb6b123/085365717008.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/37/0d/5b/370d5b0e-3ddf-b4ab-0ca6-0dc651d41fad/mzaf_15679162514022155883.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "295587704"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:14fb4778",
+      "id": "mb:04a6b2ce-7e87-4c93-b535-c3304401e6d1",
       "title": "抱きしめたい",
       "artist": "Mr.Children",
       "year": 1992,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/00/f0/4a00f00c-775c-2e57-3f94-0ea1e06216bb/dj.rgydjnvo.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/92/bd/0f92bda8-e90f-c72c-1f9e-cb6e92841bdc/mzaf_16441508201061849950.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1374960906"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:2973fde1",
+      "id": "mb:52350985-fd66-4507-ae5f-bf6adc7b351b",
       "title": "島唄",
       "artist": "THE BOOM",
       "year": 1992,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/c8/2f/d4/c82fd44b-f5f2-bebc-13db-dc0ee800e918/HIT-503.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dd/df/e7/dddfe788-70d9-9abd-4de6-1eaa92c7a532/mzaf_987341716251534789.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1156858682"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:8d520ae8",
+      "id": "mb:70d17543-dff8-41ed-aebb-b8d213985324",
       "title": "涙のキッス",
       "artist": "サザンオールスターズ",
       "year": 1992,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/1d/85/cd/1d85cd11-48db-8ca2-8c58-ff0900a1bac1/VEATP-31058.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/32/c4/6532c45f-047c-9856-b46d-50524fdbf25c/mzaf_9701779659013116469.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "949272145"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:68029ef3",
+      "id": "mb:1515b561-69cd-4e5e-a937-3ba35b01357f",
       "title": "君がいるだけで",
       "artist": "米米CLUB",
       "year": 1992,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/56/f6/59/56f659a9-ab22-2bb4-50a6-9984eac91a34/4988009061818.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/4b/b6/ca4bb6bf-7e22-0048-0f78-50ffe93dc4de/mzaf_12929943666862579560.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537385787"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:ecafcbe5",
+      "id": "itunes:326118937",
       "title": "YAH YAH YAH",
       "artist": "CHAGE&ASKA",
       "year": 1993,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/46/de/3d/mzi.ftfulxna.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/7e/a0/1e7ea04e-f457-adb0-ecd6-2c1ab6e40c8b/mzaf_8891509659184994963.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "326118937"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:4ef69b48",
+      "id": "mb:ad6a508a-560f-446c-8eca-75405c0f6b00",
       "title": "ロード",
       "artist": "THE 虎舞竜",
       "year": 1993,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/39/d2/8339d2e4-6081-4f72-16b6-ba3fdaf8856a/mzi.ygarkrjj.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/2a/d2/0b2ad277-5d1a-1b2a-4a55-ddc2b84c897e/mzaf_1779821440747967707.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "268541540"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:4972d710",
+      "id": "mb:37635d48-9f7e-4f09-8af7-a9853fab73e7",
       "title": "負けないで",
       "artist": "ZARD",
       "year": 1993,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/ea/79/c5ea798b-78e1-894c-ead8-dac9a5037c0d/JBCJ-9072.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9f/60/e2/9f60e218-8e8c-ae44-2ee2-e9ff5acb72cb/mzaf_3597291615143539389.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1581712938"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:1ee74162",
+      "id": "mb:f1062d55-b3f6-41f7-b736-956848ba711e",
       "title": "揺れる想い",
       "artist": "ZARD",
       "year": 1993,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/ea/79/c5ea798b-78e1-894c-ead8-dac9a5037c0d/JBCJ-9072.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/73/b8/23/73b823dc-ce68-ca00-bd7f-329e9ce5fb4b/mzaf_11097071878964231377.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1581712932"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:a08ffb51",
+      "id": "mb:3ceeb2c1-eac1-4fc4-8d59-786e142550aa",
       "title": "innocent world",
       "artist": "Mr.Children",
       "year": 1994,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/72/33/587233f4-daeb-7819-e8e6-6558517ffe15/dj.jamqsvjt.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8a/a1/af/8aa1afed-1596-eee9-852e-6a7c3bc3b394/mzaf_6694600219077379822.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1374994314"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:b42957cc",
+      "id": "mb:6133dbec-c2b2-40d6-82b5-4c60190c6608",
       "title": "Tomorrow never knows",
       "artist": "Mr.Children",
       "year": 1994,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/1d/65/961d6574-e8e6-8e6b-32d6-93ec2ed5a416/dj.wojuzgpi.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/b7/81/d9b781ae-f13a-a3e3-c032-bcc5b69164f1/mzaf_16666767544658656153.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1374950946"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:15ded583",
+      "id": "mb:e5a1ba60-88a4-491e-bfec-f88bc7861467",
       "title": "世界が終るまでは…",
       "artist": "WANDS",
       "year": 1994,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m07/d17/h22/s05.nfixumff.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music2/v4/05/d4/ee/05d4eeea-1cc9-9d8b-2b92-782bc09460d6/mzaf_3178701415875309684.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "75465805"
+        }
+      },
       "tags": [
         "90s",
         "anime"
       ]
     },
     {
-      "id": "seed:477e1c95",
+      "id": "mb:9844e0ac-41a8-4a2f-ae08-75f9a05dc959",
       "title": "春よ、来い",
       "artist": "松任谷由実",
       "year": 1994,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/8b/4b/6f8b4b5a-14d9-fb51-2eff-bf9687ee1261/00602567988021.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/f9/e3/66f9e3ca-e0da-9a87-de31-d58c31b8a535/mzaf_13982561665474434037.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1436012884"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:969ecd0c",
+      "id": "itunes:283000158",
       "title": "LOVE PHANTOM",
       "artist": "B'z",
       "year": 1995,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c8/33/0f/c8330fd7-b55f-adf3-5eac-70785a8eee75/BMCV_8022.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/48/7d/19/487d192f-ae8f-18af-4126-80671fa0cd8a/mzaf_5936532717698931733.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "283000158"
+        }
+      },
       "tags": [
         "90s",
         "rock"
       ]
     },
     {
-      "id": "seed:44acde0b",
+      "id": "mb:322670b1-d629-447c-ac65-0031de26b2b5",
       "title": "LOVE LOVE LOVE",
       "artist": "DREAMS COME TRUE",
       "year": 1995,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/d0/39/04d039c4-e5a0-358a-0614-8a0fd46d815c/jacket_ESDB03590B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/a3/4b/c1a34b0b-22ca-1615-55e6-321da2edec3c/mzaf_9048265771950936192.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536279335"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:1c962ceb",
+      "id": "mb:66887b21-bc1a-4b40-bb9b-399a3865d4fb",
       "title": "WOW WAR TONIGHT ～時には起こせよムーヴメント",
       "artist": "H Jungle with t",
       "year": 1995,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/08/ea/f708ea83-d9b4-7f55-99c9-58340ae4cf48/ANTCD-A0000005922.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/98/cf/6b98cf1e-66d1-91e3-16d9-6876bc8554aa/mzaf_353222178221032822.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1601165151"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:af4b8bec",
+      "id": "mb:6cc270f6-d68f-4315-bd46-391765b5ae0e",
       "title": "ロビンソン",
       "artist": "スピッツ",
       "year": 1995,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9a/26/3b/9a263bc6-cebd-04df-c362-2a0868d277dd/00602557728743.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/c5/da/16c5da67-2d5b-5d58-7e3e-c3c4b671390f/mzaf_3931477327000470742.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1440863568"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:a8129a85",
+      "id": "mb:71f61897-06ca-4d6a-8eb3-d36a34cf4256",
       "title": "残酷な天使のテーゼ",
       "artist": "高橋洋子",
       "year": 1995,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/c7/68/d7/mzi.anmgzqdl.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/20/af/cb20af63-6630-a9ce-1a7f-0cd45bdee056/mzaf_11583469141109214335.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "258926790"
+        }
+      },
       "tags": [
         "90s",
         "anime"
       ]
     },
     {
-      "id": "seed:13098981",
+      "id": "mb:19320e32-07c4-4edf-a334-90de97fbd10e",
       "title": "DEPARTURES",
       "artist": "globe",
       "year": 1996,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/c8/2d/f5c82d29-6c5c-b257-ea79-ade98601ee0f/s05.tbydvsua.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/a5/f6/4ba5f6b2-dbe9-8f97-763d-37e2bf5b6525/mzaf_6922425895598880254.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "75073758"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:459542e8",
+      "id": "mb:646a1dd9-0875-4eda-93b0-778f81838e36",
       "title": "名もなき詩",
       "artist": "Mr.Children",
       "year": 1996,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/7e/5e/9b7e5e86-e4fa-722c-58ec-2a46f4da5445/dj.toijfdmn.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/b7/c1/95/b7c195f9-7602-6180-1144-3cb39cecbd03/mzaf_5002117576284837057.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1374997554"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:4b2d771f",
+      "id": "mb:00acd080-3fed-43dd-90d0-49df55d3ed59",
       "title": "チェリー",
       "artist": "スピッツ",
       "year": 1996,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/c0/30/29c030c7-ae9c-a201-ef47-bf9a8b2ed31a/00600406212191.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f4/10/19/f41019d3-99a2-6f22-877d-48138d6e1daf/mzaf_5259176001658338360.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1440747285"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:14da9074",
+      "id": "mb:d4ba153d-11a5-45d2-babf-444458586fac",
       "title": "LA・LA・LA LOVE SONG",
       "artist": "久保田利伸",
       "year": 1996,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d5/c2/dd/d5c2ddfe-07f9-3436-c376-bd925ffa4a75/4547557012309.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/aa/86/6caa8685-ceb7-aad1-0c3c-74ff21d31343/mzaf_6384376826160501871.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1534588175"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:37997f42",
+      "id": "mb:d7d25f35-0efd-4a17-9bdd-05a7a81cf907",
       "title": "HOWEVER",
       "artist": "GLAY",
       "year": 1997,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/99/b6/af/99b6af9f-2d9a-c0c8-ec22-3c626e5d3d34/HOWEVER_itunes.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/a8/88/b5a8886c-9796-1a01-5ae0-2dc67a7570ed/mzaf_5101319268255955074.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "991567669"
+        }
+      },
       "tags": [
         "90s",
         "rock"
       ]
     },
     {
-      "id": "seed:01b77298",
+      "id": "mb:8832f78d-70c6-4b7f-8eb8-bd88756ef463",
       "title": "硝子の少年",
       "artist": "KinKi Kids",
       "year": 1997,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/19/a8/9e19a866-a766-1548-e5ba-c73a064bc5ae/4517331094197.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/03/e8/0b03e84f-e218-7251-7acd-7f187f593b2e/mzaf_18444677512421835448.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1810399262"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:7035c3bb",
+      "id": "mb:199530fd-d85c-4776-a168-122cf94466b6",
       "title": "CAN YOU CELEBRATE?",
       "artist": "安室奈美恵",
       "year": 1997,
@@ -1059,215 +1884,402 @@
       ]
     },
     {
-      "id": "seed:9d1049b0",
+      "id": "mb:61807d02-1247-4975-8990-bf8c502e8319",
       "title": "未来へ",
       "artist": "Kiroro",
       "year": 1998,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/3f/12/b4/mzi.qvcheqlv.tif/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/0a/53/0f0a53c0-c7e0-36d3-5202-fba4b1d964f9/mzaf_2556963644756993259.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "106845468"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:13c24984",
+      "id": "mb:e77e55b4-1335-4200-a1dc-8893ac1c560c",
       "title": "HONEY",
       "artist": "L'Arc～en～Ciel",
       "year": 1998,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/54/52/d35452c9-86d1-c0b6-83cc-0dd2f9557405/jacket_KSCL01031B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ef/79/01/ef7901de-bfa5-40fd-4d9e-7b094fbe21ee/mzaf_539906382099963323.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536367612"
+        }
+      },
       "tags": [
         "90s",
         "rock"
       ]
     },
     {
-      "id": "seed:3c78d0f7",
+      "id": "mb:86db652b-9436-4c44-bc79-64a7c426fcc3",
       "title": "夜空ノムコウ",
       "artist": "SMAP",
       "year": 1998,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/cc/b6/a2ccb674-3059-9e2d-630f-04d568593b99/4511820-74367.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/59/b2/7e59b264-64b9-b84e-fe26-ed4322e6e55b/mzaf_18282289369484373999.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1769113226"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:9196cda4",
+      "id": "mb:9b1ba1fb-ef56-4d18-8814-3837b44b638b",
       "title": "夏色",
       "artist": "ゆず",
       "year": 1998,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/5f/90/b55f90b8-ab04-5706-4351-ff08766c27cc/mzi.lagpuavg.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4e/41/f7/4e41f7b3-cad3-7a8d-7651-b5bed20907bc/mzaf_794689730057257458.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "422250979"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:e95429c7",
+      "id": "mb:55bdb32e-055a-47d1-b802-049b16dd720d",
       "title": "Automatic",
       "artist": "宇多田ヒカル",
       "year": 1998,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8d/d6/15/8dd6156c-2220-d9cd-8992-1dd0884555cc/00602567241942.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9c/31/dd/9c31dd4e-98a8-5a44-b056-14ba5388e23d/mzaf_17037652561775760360.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1444899623"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:40641465",
+      "id": "mb:42435e43-9535-4579-a7f0-977d4a6058fd",
       "title": "アポロ",
       "artist": "ポルノグラフィティ",
       "year": 1999,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1b/b4/f1/1bb4f196-4721-bd93-39d7-956327f9b8c5/jacket_SEXX00675B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/34/ad/7c34ad52-9bfa-0c6d-b0c2-b994508d8473/mzaf_17404983469847491105.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537263916"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:356b803d",
+      "id": "mb:31e295a0-37d6-43e7-9b9e-41d1cc40113c",
       "title": "LOVEマシーン",
       "artist": "モーニング娘。",
       "year": 1999,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/f3/6f/66/mzi.yodrcfrr.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/7b/c3/807bc371-bdcc-fe0a-be31-6624667f29c2/mzaf_2069769224430918723.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "209705489"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:821d7610",
+      "id": "mb:6c901302-7bb0-4730-9127-e24f031aaa7c",
       "title": "First Love",
       "artist": "宇多田ヒカル",
       "year": 1999,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d1/a6/81/d1a681b9-aa68-6148-5a50-69fd4c95cc37/00602567241966.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/19/b2/4819b272-5c24-7450-0989-089abd71b016/mzaf_1477730334620289536.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1445055008"
+        }
+      },
       "tags": [
         "90s"
       ]
     },
     {
-      "id": "seed:7f551d7b",
+      "id": "mb:b417e135-1a2b-4009-927a-97b5d7aa613b",
       "title": "Everything",
       "artist": "MISIA",
       "year": 2000,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/12/93/b6129382-d396-3134-158e-d47fb131318c/jacket_BVCS29035B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/8a/ae/728aae3f-8e65-2bcd-5c4b-583749b50c38/mzaf_15014765051194857007.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536002900"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:499656d1",
+      "id": "mb:a03a480d-e584-4d9b-93d1-1aa77f27b216",
       "title": "TSUNAMI",
       "artist": "サザンオールスターズ",
       "year": 2000,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/79/e7/70/79e7709a-96a4-9029-e22c-f9252575a6ec/VEATP-30872.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/71/48/c6/7148c619-eb85-5222-2865-e1993966b5ae/mzaf_1713246746130766559.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "949250892"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:e76bf7c0",
+      "id": "mb:edebe413-32ee-4c23-9586-6bf28e1dd309",
       "title": "サウダージ",
       "artist": "ポルノグラフィティ",
       "year": 2000,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/78/f2/bb/78f2bb53-bef0-9ab2-6cc2-7a89af8eb2ac/jacket_SRCL04901B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/92/f3/5b92f3b3-a833-93bd-40e2-17c623490543/mzaf_1166418354701143629.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1538303081"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:34576c3b",
+      "id": "mb:6cefc546-ba04-48e5-8763-66237bd9ac54",
       "title": "桜坂",
       "artist": "福山雅治",
       "year": 2000,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/98/91/c0/9891c01f-b519-6459-fd43-9c8ece05957f/00600406445964.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/66/5d/6c/665d6c46-ab32-378e-bfec-021b4a704f6b/mzaf_7371441291402741266.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1443062753"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:4844eca6",
+      "id": "itunes:283000191",
       "title": "ultra soul",
       "artist": "B'z",
       "year": 2001,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c8/33/0f/c8330fd7-b55f-adf3-5eac-70785a8eee75/BMCV_8022.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/8b/21/dc/8b21dcb3-f557-9832-2a34-3cc8e1db8868/mzaf_14521386775521914886.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "283000191"
+        }
+      },
       "tags": [
         "00s",
         "rock"
       ]
     },
     {
-      "id": "seed:c72c4b22",
+      "id": "mb:5d9c2400-d8d3-49fc-b505-f55d485d8dc8",
       "title": "天体観測",
       "artist": "BUMP OF CHICKEN",
       "year": 2001,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/85/26/50852674-2973-742b-d4ea-8d0bae94f344/TFCC-87080WW.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/84/db/83/84db832b-aa37-8242-d395-137e40f1f3ca/mzaf_15981689182250988877.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1465863819"
+        }
+      },
       "tags": [
         "00s",
         "rock"
       ]
     },
     {
-      "id": "seed:61eb9559",
+      "id": "mb:8daa55e6-0a18-4d0e-b918-584e7da54111",
       "title": "小さな恋のうた",
       "artist": "MONGOL800",
       "year": 2001,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3b/85/623b858b-d88f-2c04-cb5d-4923e1d64190/mzi.beiflkay.tif/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/1e/d7/a21ed7c2-29b3-c60f-d69d-2e368dec7652/mzaf_3227366964067311470.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "273169347"
+        }
+      },
       "tags": [
         "00s",
         "rock"
       ]
     },
     {
-      "id": "seed:13ae3e1b",
+      "id": "mb:daed4550-eb24-44ba-864b-7de5ad67f3ce",
       "title": "涙そうそう",
       "artist": "夏川りみ",
       "year": 2001,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/46/66/mzi.ubmfnyql.tif/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/28/a3/06/28a30600-bb66-89ff-4ce9-f73b89189340/mzaf_11833292763063536546.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "111308297"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:ec7622e6",
+      "id": "mb:b7c3f9ae-2353-4c99-9214-8645aa9c19ea",
       "title": "ワダツミの木",
       "artist": "元ちとせ",
       "year": 2002,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/76/38/bc/7638bc9c-c212-e976-46ea-22cd7904043c/jacket_ESCL02289B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/5c/78/9a5c7811-6514-5a0e-d350-0a5bfe226a1d/mzaf_17367864875706294377.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536221578"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:1a8fbbb1",
+      "id": "mb:0ee53ea5-ad38-4dfc-83be-78b7dba3dc2a",
       "title": "世界に一つだけの花",
       "artist": "SMAP",
       "year": 2003,
@@ -1279,44 +2291,77 @@
       ]
     },
     {
-      "id": "seed:4d07e94a",
+      "id": "mb:898a6c64-d392-4b2f-a70e-e7d8fdc26cd7",
       "title": "メリッサ",
       "artist": "ポルノグラフィティ",
       "year": 2003,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/74/3f/9c/743f9c6d-873f-07b5-6dd9-b1e3e87cee7e/jacket_SEXX00739B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/f6/9d/46f69d60-8257-2f46-4d96-94e6cdad5a82/mzaf_6823062441720836120.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537264863"
+        }
+      },
       "tags": [
         "00s",
         "anime"
       ]
     },
     {
-      "id": "seed:c488837f",
+      "id": "mb:0ab1eff6-d2fe-48d2-9847-c0511d383422",
       "title": "さくらんぼ",
       "artist": "大塚愛",
       "year": 2003,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a4/bd/69/a4bd6910-c18e-f601-e620-336a14348865/mzi.ldzzhvuv.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e2/1f/5b/e21f5b42-cd0e-5f91-e6b5-c363fef0cc61/mzaf_13401528945965138650.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "76106271"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:08135b52",
+      "id": "mb:9cb1d7c2-cba1-4aff-9be1-a59824aafab2",
       "title": "雪の華",
       "artist": "中島美嘉",
       "year": 2003,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7d/1d/81/7d1d818e-d062-6c58-b977-8c389d1388c3/jacket_AICL01494B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/11/29/ec112980-e643-9b2f-4410-513426886aec/mzaf_1834146232976901049.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1535484288"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:ef76625f",
+      "id": "mb:ac7cb9c0-4d54-4c7a-884f-24fceb08060b",
       "title": "奏",
       "artist": "スキマスイッチ",
       "year": 2004,
@@ -1328,79 +2373,145 @@
       ]
     },
     {
-      "id": "seed:591cab44",
+      "id": "mb:16be6c53-748b-48fb-8ec1-9d6518f970b2",
       "title": "3月9日",
       "artist": "レミオロメン",
       "year": 2004,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/8b/74/798b74e3-d88b-6107-48cb-1c03a7f86dba/VEATP-44545.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/51/9e/f4519ea2-df40-8345-d600-07ea7b17544b/mzaf_18244168147394879318.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1857510083"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:de39d972",
+      "id": "mb:1d1303bc-9b16-497c-971f-0518815bd24e",
       "title": "ハナミズキ",
       "artist": "一青窈",
       "year": 2004,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b4/ae/05/b4ae053f-54ad-a984-f0bb-84f35c7c1c73/00600406609519.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/86/32/bc863247-68a4-5162-0723-1321fd390265/mzaf_2335307464538746664.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1444445589"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:277ce14e",
+      "id": "mb:d9ae7df4-13a7-45cf-aa4f-fd22c7c699b4",
       "title": "Story",
       "artist": "AI",
       "year": 2005,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/e0/7e/a6e07e13-7bb3-2cc7-0f36-45ca28138d8e/06UMGIM42910.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/fb/13/4afb13bf-8164-2379-c757-172c93bcf952/mzaf_7175038433230024453.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1444118054"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:774705be",
+      "id": "mb:35e22d2d-ca21-4f9e-a874-9c93befd5824",
       "title": "桜",
       "artist": "コブクロ",
       "year": 2005,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/76/86/6e768676-23e9-443e-d3a5-bc1b4687cf94/190295515805.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/5f/42/9d5f42cc-8e92-8b74-a342-e1533523f06c/mzaf_2427477336883467395.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1441818306"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:7ee7e0e6",
+      "id": "mb:9d770d5c-3af7-49dd-9f2c-49d3fb724486",
       "title": "全力少年",
       "artist": "スキマスイッチ",
       "year": 2005,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/92/75/ac927558-a99e-2850-0d84-71f102c27e6b/17UMGIM81728.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/15/a1/4015a1a7-66a1-05c5-0d39-04b326b5ed59/mzaf_6521203087910428744.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1443153873"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:ea0aa1a0",
+      "id": "mb:0318df3e-d6ac-4c25-bdff-d9c6ad941b9f",
       "title": "粉雪",
       "artist": "レミオロメン",
       "year": 2005,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/1b/f2/361bf2e3-ae78-e0d9-5092-d4c428e5a9fa/VEATP-44550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/16/64/c6166411-b6fb-62e7-f892-7ddacd39a543/mzaf_1546885294905486712.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1857511332"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:b144781d",
+      "id": "mb:7f4e2421-58ec-4f85-a6b5-f86dbc01468f",
       "title": "青春アミーゴ",
       "artist": "修二と彰",
       "year": 2005,
@@ -1412,55 +2523,99 @@
       ]
     },
     {
-      "id": "seed:24846cb7",
+      "id": "mb:2a3d7df8-e45f-4cf4-8467-1ed7ed723c2a",
       "title": "会いたかった",
       "artist": "AKB48",
       "year": 2006,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/89/82/8f/89828f0b-b19e-98ff-428d-9037acaaf57c/jacket_DFXX00331B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/16/4d/1d/164d1d15-b915-6596-7790-c02e67e96700/mzaf_13084373621344017361.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536138676"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:37f7de0f",
+      "id": "mb:9432b8fa-4eca-4fdb-89d9-2f3555e499df",
       "title": "Real Face",
       "artist": "KAT-TUN",
       "year": 2006,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/e4/92/b2e49204-2d6a-25fa-ecc5-7e84abf85ec2/4517331099192.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/d2/a8/ded2a84e-8e84-26ca-f17e-8b2a82ba5a43/mzaf_17405532617487559677.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1880605207"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:aa4edae5",
+      "id": "mb:a4ddb80f-124e-4c44-acbc-478c5321290f",
       "title": "千の風になって",
       "artist": "秋川雅史",
       "year": 2006,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/33/06/f2330696-41e2-456f-7ff0-362f127481cc/cover.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/5f/27/8b5f2771-244b-8352-19ea-9b67d2606ee1/mzaf_4309710359166453897.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1862901418"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:b475c79e",
+      "id": "mb:c78ea507-2bb3-4b01-a5b3-7e72b6097628",
       "title": "ポリリズム",
       "artist": "Perfume",
       "year": 2007,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/6e/36/4d6e3651-20a1-93b9-1f43-3fa5860e64e9/TKCA-73325.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/8f/c7/9d8fc714-4714-4afe-b028-33ea6787139b/mzaf_17750130633663730414.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "657666313"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:7747e89c",
+      "id": "mb:bb6867da-3a8d-48cd-bd46-04eb00c391ad",
       "title": "蕾",
       "artist": "コブクロ",
       "year": 2007,
@@ -1472,591 +2627,1119 @@
       ]
     },
     {
-      "id": "seed:b874ee15",
+      "id": "mb:b7f6baf4-3a06-472f-adff-b2ac6255469d",
       "title": "Flavor Of Life",
       "artist": "宇多田ヒカル",
       "year": 2007,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/89/69/9a/89699a2c-ded4-653f-62f7-2440ad742eee/00602567242116.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/36/14/9936148a-516f-7c22-b6f0-b8deff589160/mzaf_9147210910443262203.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1445042634"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:d46f2fc5",
+      "id": "mb:29b79ff0-6bbe-4684-af3c-e19c6b7adb5d",
       "title": "キセキ",
       "artist": "GReeeeN",
       "year": 2008,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/59/71/a5/5971a58d-9b81-1c64-195e-9e896c804d06/00044002897312.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/c9/17/49c917f0-2334-6d1e-b385-9cb86fa997a5/mzaf_7741239823966968217.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1440780922"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:3b4979a2",
+      "id": "mb:3e64e3ac-8834-435c-b577-b9ce4e6a4e3f",
       "title": "366日",
       "artist": "HY",
       "year": 2008,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/36/42/35/3642352a-1d6d-75ef-255b-d0ee6ed397c0/HY_SUPER_BEST.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/db/f0/1e/dbf01ec8-9b6f-9d79-c853-dcfac44da06b/mzaf_13251066625795200309.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "820248910"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:cd333064",
+      "id": "mb:951e7aaa-1890-47de-bcd2-61653041ba30",
       "title": "HANABI",
       "artist": "Mr.Children",
       "year": 2008,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/dd/70/05dd70e7-7e34-1836-4683-ff416d11a35c/dj.xwkpljqa.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e8/98/ea/e898ea1b-80bb-bc55-a6ea-50bcfa6d2979/mzaf_4086211982223196469.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1375007474"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:c2a568c2",
+      "id": "mb:13c811f3-8412-4a6d-a863-945e02072759",
       "title": "君の知らない物語",
       "artist": "supercell",
       "year": 2009,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/dc/87/bedc87ea-d645-f140-dc01-40263f2ce1cd/jacket_SRCL07488B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ca/65/a2/ca65a272-9cd1-83d9-37e8-ca94a53e4371/mzaf_10277012743888635771.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537428425"
+        }
+      },
       "tags": [
         "00s",
         "anime"
       ]
     },
     {
-      "id": "seed:d029c885",
+      "id": "mb:a89bcb09-6c14-4957-85f6-e437a352dab1",
       "title": "Butterfly",
       "artist": "木村カエラ",
       "year": 2009,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/03/3e/7c/mzi.aqbmqelm.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/c0/79/4cc07959-af6a-78d7-604b-0c35d6e24949/mzaf_9281018308726430881.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "317854200"
+        }
+      },
       "tags": [
         "00s"
       ]
     },
     {
-      "id": "seed:4048f35e",
+      "id": "mb:8fffaf66-783a-4d08-ad4c-eee8fae76c87",
       "title": "ヘビーローテーション",
       "artist": "AKB48",
       "year": 2010,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/97/fe/1c/97fe1c4c-88e3-e739-d70e-d1b7762e55b6/mzi.eenpnigo.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/05/16/ef05164c-4504-ae77-73f0-cefaac8d6403/mzaf_6709354033076389427.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "385919648"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:e534bbd9",
+      "id": "mb:77ab7f9a-0964-404b-9e22-65438caf2e97",
       "title": "完全感覚Dreamer",
       "artist": "ONE OK ROCK",
       "year": 2010,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/f4/a1/53f4a1a3-ae4f-2406-2e89-f49e8a3d1ec1/25UMGIM89645.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/48/dd/4a48ddc0-6f55-f2a4-b228-8a856a1cdac0/mzaf_5389888138169171197.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1838917131"
+        }
+      },
       "tags": [
         "10s",
         "rock"
       ]
     },
     {
-      "id": "seed:a70e61a7",
+      "id": "mb:2d39772a-0593-4e80-b6fa-d46ff0ed581a",
       "title": "ありがとう",
       "artist": "いきものがかり",
       "year": 2010,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/2d/47/6f2d4707-7169-83d0-aa09-2c9bc6650a56/jacket_ESCL05560B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/22/81/f7/2281f7bc-49cc-474d-4cf3-9fe53f19e86f/mzaf_15021517770474367286.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1538140870"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:21061f35",
+      "id": "mb:a2418824-648b-4c49-b46e-d051d5dbd8cd",
       "title": "会いたくて 会いたくて",
       "artist": "西野カナ",
       "year": 2010,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/51/a0/29/51a0292c-9a24-5676-4910-59da7c5d7c6a/jacket_SECL00864B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ec/12/ff/ec12ff46-8b76-5937-f6e2-fd2e74369fae/mzaf_4475448034458293173.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537240509"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:3fe789a7",
+      "id": "mb:294787dc-af49-458b-9f8b-64c05a411031",
       "title": "千本桜",
       "artist": "黒うさP",
       "year": 2011,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/7f/fe/9c7ffe04-0b0d-49dc-ef3d-56925bbd9c22/PCSP_80098_itunes.png/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/d1/31/06d131e3-ea28-f500-1e9e-f9ca70092dbd/mzaf_7157008991207325604.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1031795570"
+        }
+      },
       "tags": [
         "10s",
         "vocaloid"
       ]
     },
     {
-      "id": "seed:072b8f1e",
+      "id": "mb:ed049e1b-f68a-42b6-8eaa-0cdf61315e94",
       "title": "家族になろうよ",
       "artist": "福山雅治",
       "year": 2011,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a7/fc/26/a7fc267c-d780-afe8-29a5-9d2bc8adec97/00600406445919.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/05/29/79/0529799c-da3b-e6af-25d4-51b72c944dd6/mzaf_7726617447333543570.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1444861318"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:4896a2b2",
+      "id": "mb:ee7cba5b-d76f-4f6d-b17d-e1c0422fbc5d",
       "title": "恋するフォーチュンクッキー",
       "artist": "AKB48",
       "year": 2013,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/3c/cf/89/3ccf895c-0870-9ae9-c65f-b1a4c980307a/32nd_geki.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/58/68/71586812-79f9-fc2b-7cce-43921fae8c1c/mzaf_13396280877841110997.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "681040874"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:d810cf48",
+      "id": "mb:95989579-af00-4d23-aa54-77bd72b06b55",
       "title": "R.Y.U.S.E.I.",
       "artist": "三代目 J Soul Brothers",
       "year": 2014,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/4c/f8/e84cf883-6ac3-9326-1ff3-57fb5780c541/RZCD-59631.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1d/71/79/1d71792c-5de9-f8d5-3487-3d52d958b701/mzaf_4574671235977174414.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "887795535"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:877ba94b",
+      "id": "mb:2cdda356-b84c-4789-9901-a5b9154ad6b4",
       "title": "365日の紙飛行機",
       "artist": "AKB48",
       "year": 2015,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/0b/ed/e50beddf-9cd2-9d9c-3584-3920c8f894a3/NMAX-1212-1400.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/b5/5d/96b55d85-9d51-cad5-137f-c21f753f6014/mzaf_16868931156032326481.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1063626220"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:b311d198",
+      "id": "mb:cdd758b0-a567-4f07-8fcb-4d3cc61b4204",
       "title": "海の声",
       "artist": "浦島太郎",
       "year": 2015,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/92/9c/c4/929cc4c5-587a-9e07-a7ee-d50c4c1520ec/00600406810472.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/c8/49/a6c84915-7667-759e-ec7b-b6b86c8f6d38/mzaf_2738739967403866154.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1443259391"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:d8e62d48",
+      "id": "mb:e8a8f9d9-0d8b-47ab-95d3-e38ac832c00d",
       "title": "トリセツ",
       "artist": "西野カナ",
       "year": 2015,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/bf/97/29bf97b1-6510-a340-2a60-2d76d921ccc0/jacket_SECL01770B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/06/10/55/061055e9-dab8-afb9-0fda-13ae41e232b5/mzaf_10291559783673345260.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537253742"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:9d961c39",
+      "id": "itunes:1518844828",
       "title": "前前前世",
       "artist": "RADWIMPS",
       "year": 2016,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/69/d7/ad/69d7ad92-4684-1d74-68b1-395858a1ab04/16UMGIM76109.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/4d/bd/b64dbd10-f550-0cb4-e7a9-1b3471cf1c10/mzaf_6548343752246086197.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1518844828"
+        }
+      },
       "tags": [
         "10s",
         "anime"
       ]
     },
     {
-      "id": "seed:7721e86f",
+      "id": "mb:590826b5-de2c-4fec-baab-bb44d52d3b24",
       "title": "恋",
       "artist": "星野源",
       "year": 2016,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bd/a2/fd/bda2fd49-c3cc-af75-d435-9d1e57de5759/VEATP-33775.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/63/46/ce63465e-d75b-7cd4-0808-0bea84875ebf/mzaf_354710301589870496.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1156375396"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:767bb1c6",
+      "id": "mb:fb7c0b90-55ed-40e7-b77c-e37013cd874e",
       "title": "打上花火",
       "artist": "DAOKO×米津玄師",
       "year": 2017,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/cf/1f/a8cf1f9a-d988-7c3d-b618-6ab53d12bc0d/TFCC-89632WW.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/47/9c/b8/479cb85c-545f-1ca6-099c-3cae5431e320/mzaf_2306011953211059359.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1263790415"
+        }
+      },
       "tags": [
         "10s",
         "anime"
       ]
     },
     {
-      "id": "seed:e099103e",
+      "id": "mb:34d9d1f7-902d-4507-9b94-0c9314fa37e7",
       "title": "君はロックを聴かない",
       "artist": "あいみょん",
       "year": 2017,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/7b/7c/d87b7cfd-c88c-1003-bc5d-883882043e33/190295747138.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/8c/a3/228ca363-6ec2-4233-e269-fd7752fde8bd/mzaf_12320550681834777539.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1273709797"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:0468003f",
+      "id": "mb:9d8054b2-4ef8-4ae1-82f5-b6381d815ba7",
       "title": "U.S.A.",
       "artist": "DA PUMP",
       "year": 2018,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/a7/be/3da7be51-6aad-f34b-cc30-41c9a58c3e8c/dj.wbgjeyxk.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/b7/f4/e2b7f4ba-ff2c-2950-a773-9f0cb442237f/mzaf_13136732080034809671.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1387753665"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:2b4cf171",
+      "id": "mb:8a5a34c9-4db7-43dc-8833-9382b3085eba",
       "title": "パプリカ",
       "artist": "Foorin",
       "year": 2018,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/45/eb/7c45ebee-d2bc-c4b9-5c62-44a563722cd8/jacket_SRXX02842B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d6/4e/15/d64e15fb-45b9-ed7c-9b8d-205bad7dfc2b/mzaf_15435928713033591265.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537765262"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:aa6f83af",
+      "id": "mb:47d85079-0ea4-4595-a1cd-ff8210816ab1",
       "title": "青と夏",
       "artist": "Mrs. GREEN APPLE",
       "year": 2018,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/3b/d0/f53bd0e2-b10f-c1f6-41c4-743fa1d042de/mzaf_18355465102728204177.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1408505264"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:ba1232ea",
+      "id": "mb:85d884e4-da7a-4496-8377-4e5ac05b4351",
       "title": "マリーゴールド",
       "artist": "あいみょん",
       "year": 2018,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/34/90/67349087-0609-2be4-4963-fd4682ae8c46/190295600341.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/c3/0e/fbc30e54-8e82-8a7d-e3b7-aebefe322b9b/mzaf_1812139024199870103.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1402042897"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:f0ba81b9",
+      "id": "mb:9362e22b-9a1b-4621-8b6d-a0420f24a784",
       "title": "Lemon",
       "artist": "米津玄師",
       "year": 2018,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/86/b0/9d/86b09d63-367a-563a-1e24-d5d62c220ac8/jacket_SRCL09749B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ae/4f/2c/ae4f2cec-ff1a-5aaa-b7c3-e3d6395bc599/mzaf_5136527227979827468.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1537460612"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:a326246a",
+      "id": "mb:e21eec6e-4b71-4bf0-9000-d9930f8a3139",
       "title": "白日",
       "artist": "King Gnu",
       "year": 2019,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/b8/ef/3eb8ef78-c575-eb81-f982-aaec74b5fe53/jacket_BVXX01177B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/91/56/a2915609-6396-cd16-eee0-b9baaf05b24c/mzaf_2060143032655781963.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1536027148"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:2ca1d576",
+      "id": "mb:16690e50-f772-4a0a-8bb4-589311dde0ac",
       "title": "紅蓮華",
       "artist": "LiSA",
       "year": 2019,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/ae/3b/b3ae3bd0-47cc-6349-1d0d-a01928796a62/jacket_VVXX00432B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/18/a3/bf18a344-fc40-17b4-28fc-c82ecb193c5a/mzaf_4385169665479594539.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1538286723"
+        }
+      },
       "tags": [
         "10s",
         "anime"
       ]
     },
     {
-      "id": "seed:922c50a6",
+      "id": "mb:a316faaf-8e84-4925-b0e8-95d0a489a114",
       "title": "Pretender",
       "artist": "Official髭男dism",
       "year": 2019,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1f/b6/36/1fb6364f-77fc-7653-3750-811631832ee9/PCCA_04785.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/0f/9c/ce0f9cf6-edfd-d964-317a-56781936a96b/mzaf_10158629645505453806.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1459216694"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:9ef3532e",
+      "id": "mb:57a6dff3-daee-4e63-bc82-6bd6f5df2957",
       "title": "夜に駆ける",
       "artist": "YOASOBI",
       "year": 2019,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/8c/90/7f8c90dd-e11f-30d5-271d-4b72eee970bd/195497666737.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/c0/bc/04c0bcbf-399f-b668-4c1a-8eb37f63d6e3/mzaf_8386400470233731365.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1542182776"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:11e28109",
+      "id": "mb:4622329a-2579-42de-a364-7b6988bb14eb",
       "title": "香水",
       "artist": "瑛人",
       "year": 2019,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/44/41/28444162-b661-75d4-da6f-deaf578c8fb6/ANTCD-A0000002161.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ce/72/a0/ce72a084-357d-0309-28d7-68f8ba516a4e/mzaf_15838193966368654508.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1524596325"
+        }
+      },
       "tags": [
         "10s"
       ]
     },
     {
-      "id": "seed:43c5cdb9",
+      "id": "mb:b6a4c1af-9230-44e5-8e72-a1706d2c2fb5",
       "title": "うっせぇわ",
       "artist": "Ado",
       "year": 2020,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cb/82/41/cb8241a3-5324-bbaa-8da2-33c5b29b1c7d/20UMGIM76771.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/8d/33/0c8d339b-db50-ce5a-8f20-bdbec6df3f6c/mzaf_10409401370931580642.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1535123742"
+        }
+      },
       "tags": [
         "20s"
       ]
     },
     {
-      "id": "seed:53f168ae",
+      "id": "mb:62d8355e-f199-4926-9ec4-ca1cef924fa2",
       "title": "廻廻奇譚",
       "artist": "Eve",
       "year": 2020,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0b/81/ae/0b81aee7-d566-06c1-bb6c-70a36ffe5e29/TFDS-00621WW.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fd/87/a9/fd87a9d0-e495-e37c-98fd-7cbfd53690f1/mzaf_9675552511442586305.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1533208085"
+        }
+      },
       "tags": [
         "20s",
         "anime"
       ]
     },
     {
-      "id": "seed:54ab413c",
+      "id": "mb:2597cc08-ce27-41b1-b27a-2cfd3559207b",
       "title": "炎",
       "artist": "LiSA",
       "year": 2020,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/88/ce/67/88ce6774-3358-e238-5244-1b0788adea50/4547366475562.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/b4/d8/97b4d8da-c602-e20f-8610-3723d0462228/mzaf_7955202439623877924.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1531847485"
+        }
+      },
       "tags": [
         "20s",
         "anime"
       ]
     },
     {
-      "id": "seed:d7a97466",
+      "id": "mb:ffa02d1d-455c-4088-b440-a0eb1539d334",
       "title": "怪獣の花唄",
       "artist": "Vaundy",
       "year": 2020,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/89/00/09890002-b2de-3637-39b2-f6c2d34d0e93/197189854859.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/25/9c/55259cca-cefc-96d8-a72e-5d9998679324/mzaf_4745698241765053590.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1706832137"
+        }
+      },
       "tags": [
         "20s"
       ]
     },
     {
-      "id": "seed:d7173e13",
+      "id": "mb:7c9374ac-0d6d-47c7-a7ee-544b5bd70475",
       "title": "群青",
       "artist": "YOASOBI",
       "year": 2020,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/7e/4a/ae7e4a28-fd46-9617-1066-fcbd124303d6/195497105656.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/2d/a7/bb2da794-54ce-7e19-c04d-b1d0eff1947e/mzaf_15626598362023857192.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1528119630"
+        }
+      },
       "tags": [
         "20s"
       ]
     },
     {
-      "id": "seed:6f037d28",
+      "id": "mb:908f012d-22c9-4778-af6e-2738482bdf50",
       "title": "ドライフラワー",
       "artist": "優里",
       "year": 2020,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d2/23/07/d2230757-3f9c-fccd-3cc8-333f7be09716/4547366478655.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4d/89/14/4d891482-4432-5218-7883-f08f63d75ecd/mzaf_5249552111314435454.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1534620183"
+        }
+      },
       "tags": [
         "20s"
       ]
     },
     {
-      "id": "seed:31bf2da4",
+      "id": "mb:bd09a525-86d8-46dc-85a5-4b305170c789",
       "title": "踊り子",
       "artist": "Vaundy",
       "year": 2021,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/cd/f7/f1cdf773-5dca-3d6d-6c14-2fb9871a83a9/197189838330.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3f/71/17/3f7117ed-44d5-dc07-117b-0b1f4723e7c1/mzaf_18228327742472176036.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1706828627"
+        }
+      },
       "tags": [
         "20s"
       ]
     },
     {
-      "id": "seed:07113b9e",
+      "id": "mb:aa459a5e-34e5-47df-90fd-894420a1e117",
       "title": "新時代",
       "artist": "Ado",
       "year": 2022,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d4/bf/da/d4bfda5d-b92c-b27f-2777-0716fc5b12b2/22UMGIM74128.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/11/8e/f9118ea2-28b2-81e6-f1c4-26aaabc84ebe/mzaf_17441986678710367221.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1651604087"
+        }
+      },
       "tags": [
         "20s",
         "anime"
       ]
     },
     {
-      "id": "seed:553c14ac",
+      "id": "mb:cb2cb300-a08c-49d3-ba7a-be1848f880d8",
       "title": "残響散歌",
       "artist": "Aimer",
       "year": 2022,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/40/9e/c9409e84-c0ea-c389-3be3-2343ec3dfb3b/4547366539806.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/65/bc/e765bc4b-7710-5c13-c35d-8cd30d7bcacd/mzaf_5473058310448658183.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1594814706"
+        }
+      },
       "tags": [
         "20s",
         "anime"
       ]
     },
     {
-      "id": "seed:03f22989",
+      "id": "mb:386fabf4-c2d0-4387-9f52-026ab0a5f598",
       "title": "Subtitle",
       "artist": "Official髭男dism",
       "year": 2022,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/0c/17/530c1752-6dce-d4bc-98d1-784141b1703e/PCSP_04565_A.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/e1/78/e1e1784d-ec42-bdc5-b40a-9eedda88668d/mzaf_1015486412126374844.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1648108988"
+        }
+      },
       "tags": [
         "20s"
       ]
     },
     {
-      "id": "seed:48c4290a",
+      "id": "mb:c0383af4-edfe-4498-90c6-7635d8ea9f58",
       "title": "ミックスナッツ",
       "artist": "Official髭男dism",
       "year": 2022,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/5a/c7/535ac721-ead3-a0c4-036e-6574a4a260d1/PCCA_06138_A.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/47/2a/9a/472a9a71-10f5-2160-a8ff-1bc0435ee67b/mzaf_5766951245830909046.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1628261505"
+        }
+      },
       "tags": [
         "20s",
         "anime"
       ]
     },
     {
-      "id": "seed:972bd7bd",
+      "id": "mb:d3b47582-8395-4b55-b428-b64eca7761d0",
       "title": "KICK BACK",
       "artist": "米津玄師",
       "year": 2022,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4e/a8/75/4ea875d1-bdb6-9b83-185a-646391cbffbd/4547366589849.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ef/35/15/ef3515d7-ec49-a0d5-5941-b312a31d89f9/mzaf_6584056106462089749.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1648272180"
+        }
+      },
       "tags": [
         "20s",
         "anime"
       ]
     },
     {
-      "id": "seed:0a1d573e",
+      "id": "mb:f182dcb0-7be3-4943-aaa5-d33d8a47589c",
       "title": "唱",
       "artist": "Ado",
       "year": 2023,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/80/e8/82/80e8826c-f877-9a74-0e7b-a142108feda0/23UMGIM92958.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/3c/81/cb3c81aa-7e19-61a3-5aaa-fc521b81d27a/mzaf_11772413152923766264.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1704093812"
+        }
+      },
       "tags": [
         "20s"
       ]
     },
     {
-      "id": "seed:b0dfe86b",
+      "id": "mb:1cf45442-4081-4d61-a3d6-a6629562f664",
       "title": "ケセラセラ",
       "artist": "Mrs. GREEN APPLE",
       "year": 2023,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/22/db/2522db04-1404-086a-c8a2-253484030b36/23UMGIM37150.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e8/50/f2/e850f245-43dc-8a64-8b7d-24d5ea6a2697/mzaf_4832086685371547421.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1681600508"
+        }
+      },
       "tags": [
         "20s"
       ]
     },
     {
-      "id": "seed:22492ee1",
+      "id": "mb:c4b0920b-70f3-42c5-8377-25ff30f19d79",
       "title": "アイドル",
       "artist": "YOASOBI",
       "year": 2023,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/17/eb/3a17eb30-eacb-82eb-51df-d1321dbb55bc/197188492205.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/db/16/f0db16be-457e-f10f-98b6-f30b11de34e4/mzaf_5189430943078523093.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1679278167"
+        }
+      },
       "tags": [
         "20s",
         "anime"
       ]
     },
     {
-      "id": "seed:1d7d18fe",
+      "id": "mb:7207b085-a476-4caf-a37a-9233cf3c31f1",
       "title": "Bling-Bang-Bang-Born",
       "artist": "Creepy Nuts",
       "year": 2024,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/81/dc/1281dc28-48e6-5ff7-642d-6cf4d487d9e0/4547366660890.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ab/ee/99/abee99ed-b939-5d0f-43cb-11dfbdba00b5/mzaf_9186164617284703862.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1720332181"
+        }
+      },
       "tags": [
         "20s",
         "anime"
       ]
     },
     {
-      "id": "seed:36054e05",
+      "id": "mb:bd96e3b9-e014-417b-b9e9-d75143cce05c",
       "title": "晴る",
       "artist": "ヨルシカ",
       "year": 2024,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9e/e4/3d/9ee43dd8-818c-c085-899c-c27a1e3b82cc/23UM1IM53496.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/f1/7a/67f17aa9-2909-5a14-a949-31959c1d4d80/mzaf_13425942078361372642.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-25"
+        },
+        "appleMusic": {
+          "id": "1721450223"
+        }
+      },
       "tags": [
         "20s",
         "anime"
