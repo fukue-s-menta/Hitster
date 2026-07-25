@@ -23,12 +23,21 @@ const browser = await chromium.launch(
   process.env.PLAYWRIGHT_CHROMIUM ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM } : {},
 );
 const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+// アートワークとプレビュー音源は Apple の CDN から取る。閉じたネットワークでは
+// 取得できないが、それはアプリの不具合ではないので無視する。
+const EXTERNAL_HOSTS = /mzstatic\.com|itunes\.apple\.com|audio-ssl\.itunes/;
+const isBlockedExternal = (s) =>
+  EXTERNAL_HOSTS.test(s) || /ERR_TUNNEL_CONNECTION_FAILED|ERR_PROXY_CONNECTION_FAILED/.test(s);
+
 page.on('console', (m) => {
-  if (m.type() === 'error') errors.push(`console: ${m.text()}`);
+  if (m.type() === 'error' && !isBlockedExternal(m.text())) errors.push(`console: ${m.text()}`);
 });
 page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
 page.on('response', (r) => {
-  if (r.status() >= 400) errors.push(`http ${r.status()} ${r.url()}`);
+  if (r.status() >= 400 && !isBlockedExternal(r.url())) errors.push(`http ${r.status()} ${r.url()}`);
+});
+page.on('requestfailed', (r) => {
+  if (!isBlockedExternal(r.url())) errors.push(`requestfailed ${r.url()}`);
 });
 
 await page.goto(BASE, { waitUntil: 'networkidle' });
@@ -44,10 +53,16 @@ for (const [i, n] of ['あきら', 'ひろ', 'まや', 'けん'].entries()) awai
 await page.locator('#target').fill('5');
 await page.locator('#clip').fill('10');
 await page.locator('#delay').fill('0');
-console.log(
-  'manual provider preselected:',
-  await page.locator('.choice__item', { hasText: '手動再生' }).first().getAttribute('aria-pressed'),
-);
+
+// パックがプレビュー音源を持つと既定は preview になる。選択肢として出ていることは
+// 確認しつつ、テスト自体は外部CDNに依存しない「手動再生」で走らせる。
+const previewChoice = page.locator('.choice__item', { hasText: '30秒プレビュー' }).first();
+console.log('preview provider selectable:', await previewChoice.isEnabled());
+const manualChoice = page.locator('.choice__item', { hasText: '手動再生' }).first();
+await manualChoice.click();
+if ((await manualChoice.getAttribute('aria-pressed')) !== 'true') {
+  errors.push('手動再生プロバイダを選択できなかった');
+}
 
 await page.getByRole('button', { name: 'ゲーム開始' }).click();
 await page.waitForSelector('text=端末を渡してください');
