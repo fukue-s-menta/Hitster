@@ -1,0 +1,189 @@
+/**
+ * ブラウザでの通し確認。
+ *   1. 4人で1ゲームを最後まで進められるか
+ *   2. 答え合わせ前に、出題中の曲の情報が DOM に出ていないか
+ *
+ * 実行:
+ *   npm run build
+ *   npx vite preview --port 4173 &
+ *   node tools/smoke.mjs [url]
+ *
+ * ブラウザの実体は PLAYWRIGHT_CHROMIUM で上書きできる。
+ */
+import { readFile } from 'node:fs/promises';
+import { chromium } from 'playwright';
+
+const BASE = process.argv[2] ?? 'http://localhost:4173/Hitster/';
+const errors = [];
+
+const pack = JSON.parse(await readFile('public/packs/jpop-showa-reiwa.json', 'utf8'));
+const byId = new Map(pack.tracks.map((t) => [t.id, t]));
+
+const browser = await chromium.launch(
+  process.env.PLAYWRIGHT_CHROMIUM ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM } : {},
+);
+const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+page.on('console', (m) => {
+  if (m.type() === 'error') errors.push(`console: ${m.text()}`);
+});
+page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
+page.on('response', (r) => {
+  if (r.status() >= 400) errors.push(`http ${r.status()} ${r.url()}`);
+});
+
+await page.goto(BASE, { waitUntil: 'networkidle' });
+console.log('title:', await page.title());
+
+await page.getByRole('button', { name: '新しいゲームを始める' }).click();
+await page.waitForSelector('text=ゲームの設定');
+
+for (let i = 0; i < 2; i++) await page.getByRole('button', { name: '＋ プレイヤーを追加' }).click();
+const nameInputs = page.locator('input[type="text"]');
+for (const [i, n] of ['あきら', 'ひろ', 'まや', 'けん'].entries()) await nameInputs.nth(i).fill(n);
+
+await page.locator('#target').fill('5');
+await page.locator('#clip').fill('10');
+await page.locator('#delay').fill('0');
+console.log(
+  'manual provider preselected:',
+  await page.locator('.choice__item', { hasText: '手動再生' }).first().getAttribute('aria-pressed'),
+);
+
+await page.getByRole('button', { name: 'ゲーム開始' }).click();
+await page.waitForSelector('text=端末を渡してください');
+
+/** 保存された状態から「今出題中の曲」を読み、その情報が画面に出ていないか調べる。 */
+async function assertNoSpoiler(where) {
+  const raw = await page.evaluate(() => localStorage.getItem('yearline.game'));
+  if (!raw) return;
+  const { game } = JSON.parse(raw);
+  const id = game?.turn?.currentTrackId;
+  const track = id ? byId.get(id) : null;
+  if (!track) return;
+
+  const text = await page.locator('body').innerText();
+  const html = await page.content();
+  for (const [label, value] of [
+    ['曲名', track.title],
+    ['アーティスト名', track.artist],
+  ]) {
+    if (text.includes(value)) errors.push(`${where}: ${label}「${value}」が画面に見えている`);
+    else if (html.includes(value)) errors.push(`${where}: ${label}「${value}」が DOM に載っている`);
+  }
+  // 年は既に公開済みのカードにも出るので、どのタイムラインにも無い年だけを検査する。
+  const shown = new Set(
+    [...game.players.flatMap((p) => p.timeline), ...(game.sharedTimeline ?? [])]
+      .map((tid) => byId.get(tid)?.year)
+      .filter(Boolean),
+  );
+  if (!shown.has(track.year) && text.includes(String(track.year))) {
+    errors.push(`${where}: 発売年 ${track.year} が画面に見えている`);
+  }
+}
+
+const seen = { steal: 0, reveal: 0, freeCard: 0, skip: 0, handoff: 0 };
+let turns = 0;
+let finished = false;
+
+for (turns = 0; turns < 900; turns++) {
+  if (await page.getByRole('button', { name: 'もう一度遊ぶ' }).count()) {
+    finished = true;
+    break;
+  }
+  if (await page.getByText('端末を渡してください').count()) {
+    seen.handoff++;
+    await page.getByRole('button', { name: '準備できた' }).click();
+    continue;
+  }
+  if (await page.getByRole('button', { name: '▶ 曲を流す' }).count()) {
+    if (turns < 40) await assertNoSpoiler('DJ画面(再生前)');
+    if (seen.freeCard === 0) {
+      const free = page.getByRole('button', { name: /がもらう$/ }).first();
+      if (await free.count()) {
+        await free.click();
+        seen.freeCard++;
+        continue;
+      }
+    }
+    if (seen.skip === 0) {
+      const skip = page.getByRole('button', { name: /この曲をスキップ/ });
+      if ((await skip.count()) && (await skip.isEnabled())) {
+        await skip.click();
+        seen.skip++;
+        continue;
+      }
+    }
+    await page.getByRole('button', { name: '▶ 曲を流す' }).click();
+    if (turns < 40) await assertNoSpoiler('DJ画面(再生中)');
+    await page.getByRole('button', { name: '■ ここまでにする' }).click();
+    continue;
+  }
+  if (await page.getByText('置きたい位置の').count()) {
+    if (turns < 40) await assertNoSpoiler('配置画面');
+    const slots = page.locator('.timeline .slot:not([disabled])');
+    await slots.nth(Math.floor(Math.random() * (await slots.count()))).click();
+    await page.getByRole('button', { name: 'ここに置く' }).click();
+    continue;
+  }
+  if (await page.getByText('HITSTER! できます').count()) {
+    if (turns < 40) await assertNoSpoiler('スティール画面');
+    seen.steal++;
+    if (seen.steal % 3 === 1) {
+      const declare = page.getByRole('button', { name: /が HITSTER!/ }).first();
+      if (await declare.count()) {
+        await declare.click();
+        const slots = page.locator('.timeline .slot:not([disabled])');
+        await slots.nth(Math.floor(Math.random() * (await slots.count()))).click();
+        const bet = page.getByRole('button', { name: /ここに賭ける/ });
+        if (await bet.isEnabled()) await bet.click();
+        else await page.getByRole('button', { name: 'やめる' }).click();
+      }
+    }
+    await page.getByRole('button', { name: '答え合わせへ' }).click();
+    continue;
+  }
+  if (await page.getByRole('button', { name: '結果を確定する' }).count()) {
+    seen.reveal++;
+    if (seen.reveal % 2 === 0 && (await page.getByRole('button', { name: /曲名を言えた/ }).count())) {
+      await page.getByRole('button', { name: /曲名を言えた/ }).click();
+      await page.getByRole('button', { name: /アーティスト名を言えた/ }).click();
+    }
+    await page.getByRole('button', { name: '結果を確定する' }).click();
+    continue;
+  }
+
+  const next = page.getByRole('button', { name: /^(次の手番へ|結果を見る|配置に進む)$/ });
+  if (await next.count()) {
+    await next.first().click();
+    continue;
+  }
+
+  // 画面遷移の途中かもしれないので、少し待ってから判定する
+  try {
+    await page.getByRole('button', { name: 'もう一度遊ぶ' }).waitFor({ timeout: 2000 });
+    finished = true;
+    break;
+  } catch {
+    errors.push(`進行不能:\n${(await page.locator('.screen').innerText()).slice(0, 400)}`);
+    break;
+  }
+}
+
+console.log('--- 統計 ---', { turns, finished, ...seen });
+if (finished) {
+  const t = await page.locator('.screen').innerText();
+  console.log('--- 結果画面(冒頭) ---\n' + t.split('\n').slice(0, 6).join('\n'));
+  console.log('流れた曲の一覧:', t.includes('流れた曲') ? 'あり' : 'なし');
+} else {
+  errors.push('ゲームが終局まで到達しなかった');
+}
+
+await page.screenshot({ path: 'smoke-result.png', fullPage: true });
+await browser.close();
+
+if (errors.length) {
+  console.log('\n=== ERRORS ===');
+  for (const e of [...new Set(errors)]) console.log('-', e);
+  process.exit(1);
+}
+console.log('\nOK: エラーなし');

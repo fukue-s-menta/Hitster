@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      # smoke テストは CI では走らせないので、ブラウザのダウンロードを省く
+      PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: 型チェック
+        run: npx tsc -b --noEmit
+      - name: ユニットテスト
+        run: npm test
+      - name: ビルド
+        run: npm run build
+
+      # パック生成がシードCSVの変更で壊れていないかを、ネットワーク無しで確認する
+      - name: パック生成（オフライン）
+        run: |
+          npm run build:packs:offline
+          git diff --stat -- public/packs || true

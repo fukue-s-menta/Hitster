@@ -1,0 +1,72 @@
+name: Build packs
+
+# プレビューURLは恒久的ではないため、月次で作り直して生存確認する。
+on:
+  workflow_dispatch:
+    inputs:
+      country:
+        description: 'iTunes Search API のストア（例: JP, US）'
+        default: 'JP'
+      seed:
+        description: '特定のシードCSVだけを処理する場合のパス'
+        default: ''
+  schedule:
+    - cron: '0 3 1 * *' # 毎月1日 03:00 UTC
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: パックを生成
+        # MusicBrainz は 1req/秒、iTunes は約20req/分に絞っているため時間がかかる。
+        # User-Agent には連絡先（リポジトリURL）を必ず入れる。
+        run: |
+          node tools/build-packs/index.mjs \
+            --country "${{ github.event.inputs.country || 'JP' }}" \
+            --contact "https://github.com/${{ github.repository }}" \
+            ${{ github.event.inputs.seed && format('--seed {0}', github.event.inputs.seed) || '' }}
+        timeout-minutes: 300
+
+      - name: 差分があれば PR を作る
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- public/packs; then
+            echo "差分なし"
+            exit 0
+          fi
+
+          BRANCH="packs/update-$(date +%Y%m%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add public/packs
+          git commit -m "chore(packs): 問題プールを再生成"
+          git push -u origin "$BRANCH" --force
+
+          BODY=$'自動生成された問題プールの更新です。\n\n'
+          for f in public/packs/*.report.md; do
+            BODY+=$'<details><summary>'"$(basename "$f")"$'</summary>\n\n'
+            BODY+="$(cat "$f")"
+            BODY+=$'\n\n</details>\n\n'
+          done
+          BODY+=$'マージ前に年代分布と「要確認」の一覧を目視してください。'
+
+          gh pr create \
+            --title "chore(packs): 問題プールを再生成 ($(date +%Y-%m-%d))" \
+            --body "$BODY" \
+            --base "${{ github.event.repository.default_branch }}" \
+            --head "$BRANCH" || \
+          gh pr edit "$BRANCH" --body "$BODY"

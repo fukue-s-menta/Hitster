@@ -1,0 +1,140 @@
+import { useState } from 'react';
+
+import { modeRules, needsDeclaration } from '../../../game/rules';
+import type { Declaration, GameState, Track, TrackIndex } from '../../../game/types';
+import { Timeline } from '../../components/Timeline';
+import { Notice } from '../../components/Shell';
+
+/**
+ * 答え合わせ画面。ここで初めて曲情報が DOM に載る。
+ * track は store の useRevealedTrack 経由でしか渡ってこない。
+ */
+export function RevealPanel({
+  game,
+  index,
+  timeline,
+  track,
+  correctSlots,
+  placementCorrect,
+  recipientName,
+  onResolve,
+}: {
+  game: GameState;
+  index: TrackIndex;
+  timeline: readonly string[];
+  track: Track;
+  correctSlots: readonly number[];
+  placementCorrect: boolean;
+  recipientName: string | null;
+  onResolve: (d: Declaration) => void;
+}) {
+  const { mode } = game.config;
+  const rules = modeRules(mode);
+  const [decl, setDecl] = useState<Declaration>({ title: false, artist: false, year: false });
+  const ask = needsDeclaration(mode);
+
+  const toggle = (k: keyof Declaration) => setDecl((d) => ({ ...d, [k]: !d[k] }));
+
+  return (
+    <>
+      <div className={`verdict verdict--${placementCorrect ? 'good' : 'bad'}`}>
+        {placementCorrect ? '正解！' : 'はずれ'}
+      </div>
+
+      <div className="panel">
+        <div className="reveal-card">
+          {track.artworkUrl ? (
+            <img className="reveal-card__art" src={track.artworkUrl} alt="" loading="lazy" />
+          ) : (
+            <div className="reveal-card__art" aria-hidden="true" />
+          )}
+          <div>
+            <div className="reveal-card__year">{track.year}</div>
+            <div style={{ fontWeight: 700 }}>{track.title}</div>
+            <div className="muted">{track.artist}</div>
+          </div>
+        </div>
+        {track.yearConfidence === 'low' && (
+          <p className="muted" style={{ marginTop: 8 }}>
+            ※ この曲の年は自動取得（{track.yearSource}）で、原曲の初出年とずれている可能性があります。
+          </p>
+        )}
+      </div>
+
+      <div className="panel panel--flat">
+        <p className="muted">◯ が正しい位置。同じ年の曲があるときは複数の位置が正解になります。</p>
+        <Timeline
+          trackIds={timeline}
+          index={index}
+          selectedSlot={game.turn.placementIndex}
+          correctSlots={correctSlots}
+          stealMarkers={game.turn.steals.map((s) => ({
+            slotIndex: s.slotIndex,
+            label: (game.players.find((p) => p.id === s.playerId)?.name ?? '?').slice(0, 3),
+          }))}
+        />
+      </div>
+
+      {ask && (
+        <div className="panel stack">
+          <h3>
+            {rules.requiresTitleArtist
+              ? `${recipientName ?? 'カードを取る人'} は言えましたか？`
+              : `${game.players[game.turn.activePlayerIndex]?.name} は言えましたか？`}
+          </h3>
+          {rules.requiresTitleArtist ? (
+            <Notice kind="info">
+              このモードでは、
+              {rules.requiresYear ? '曲名・アーティスト名・発売年' : '曲名とアーティスト名'}
+              を全て言えないとカードを獲得できません。
+            </Notice>
+          ) : (
+            <Notice kind="info">
+              曲名とアーティスト名を両方言えていれば、置いた位置が外れていてもトークンを1枚もらえます。
+            </Notice>
+          )}
+          <button
+            type="button"
+            className="choice__item"
+            aria-pressed={decl.title}
+            onClick={() => toggle('title')}
+          >
+            <span className="choice__label">曲名を言えた</span>
+            <span className="choice__desc">{track.title}</span>
+          </button>
+          <button
+            type="button"
+            className="choice__item"
+            aria-pressed={decl.artist}
+            onClick={() => toggle('artist')}
+          >
+            <span className="choice__label">アーティスト名を言えた</span>
+            <span className="choice__desc">{track.artist}</span>
+          </button>
+          {rules.requiresYear && (
+            <button
+              type="button"
+              className="choice__item"
+              aria-pressed={decl.year}
+              onClick={() => toggle('year')}
+            >
+              <span className="choice__label">発売年も言えた</span>
+              <span className="choice__desc">{track.year}年</span>
+            </button>
+          )}
+          <p className="muted">
+            表記ゆれの自動判定はしません。テーブルのみんなで「言えた / 言えなかった」を決めてください。
+          </p>
+        </div>
+      )}
+
+      <button
+        type="button"
+        className="btn btn--primary btn--block btn--lg"
+        onClick={() => onResolve(decl)}
+      >
+        結果を確定する
+      </button>
+    </>
+  );
+}

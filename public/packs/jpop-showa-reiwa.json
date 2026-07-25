@@ -1,0 +1,2066 @@
+{
+  "id": "jpop-showa-reiwa",
+  "name": "J-POP 昭和〜令和",
+  "locale": "ja-JP",
+  "version": "2026-07-25",
+  "yearRange": [
+    1972,
+    2024
+  ],
+  "tracks": [
+    {
+      "id": "seed:9c6b8bb1",
+      "title": "女のみち",
+      "artist": "宮史郎とぴんからトリオ",
+      "year": 1972,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s",
+        "enka"
+      ]
+    },
+    {
+      "id": "seed:7c6a30e2",
+      "title": "神田川",
+      "artist": "かぐや姫",
+      "year": 1973,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s",
+        "folk"
+      ]
+    },
+    {
+      "id": "seed:79db350b",
+      "title": "心の旅",
+      "artist": "チューリップ",
+      "year": 1973,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:c3f0828a",
+      "title": "夢の中へ",
+      "artist": "井上陽水",
+      "year": 1973,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:8cba2e45",
+      "title": "港のヨーコ・ヨコハマ・ヨコスカ",
+      "artist": "ダウン・タウン・ブギウギ・バンド",
+      "year": 1975,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:86f98b75",
+      "title": "ルージュの伝言",
+      "artist": "荒井由実",
+      "year": 1975,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:99b11e15",
+      "title": "卒業写真",
+      "artist": "荒井由実",
+      "year": 1975,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:1095924e",
+      "title": "およげ!たいやきくん",
+      "artist": "子門真人",
+      "year": 1975,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:80c4eb82",
+      "title": "木綿のハンカチーフ",
+      "artist": "太田裕美",
+      "year": 1975,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:b86effe5",
+      "title": "UFO",
+      "artist": "ピンク・レディー",
+      "year": 1977,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:4969ecad",
+      "title": "津軽海峡・冬景色",
+      "artist": "石川さゆり",
+      "year": 1977,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s",
+        "enka"
+      ]
+    },
+    {
+      "id": "seed:98c1b358",
+      "title": "ルパン三世のテーマ",
+      "artist": "大野雄二",
+      "year": 1977,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:6aa304e1",
+      "title": "勝手にしやがれ",
+      "artist": "沢田研二",
+      "year": 1977,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:e7f00a0b",
+      "title": "モンキー・マジック",
+      "artist": "ゴダイゴ",
+      "year": 1978,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:b7dae5f6",
+      "title": "いい日旅立ち",
+      "artist": "山口百恵",
+      "year": 1978,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:a483babd",
+      "title": "時間よ止まれ",
+      "artist": "矢沢永吉",
+      "year": 1978,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:f7e7409c",
+      "title": "銀河鉄道999",
+      "artist": "ゴダイゴ",
+      "year": 1979,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:c2cc1ed0",
+      "title": "関白宣言",
+      "artist": "さだまさし",
+      "year": 1979,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:8802e488",
+      "title": "魅せられて",
+      "artist": "ジュディ・オング",
+      "year": 1979,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:6a429f48",
+      "title": "異邦人",
+      "artist": "久保田早紀",
+      "year": 1979,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:8c27c585",
+      "title": "YOUNG MAN",
+      "artist": "西城秀樹",
+      "year": 1979,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:d6965db9",
+      "title": "雨あがりの夜空に",
+      "artist": "RCサクセション",
+      "year": 1980,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:6ad50eb8",
+      "title": "ダンシング・オールナイト",
+      "artist": "もんた&ブラザーズ",
+      "year": 1980,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:836e6a8a",
+      "title": "青い珊瑚礁",
+      "artist": "松田聖子",
+      "year": 1980,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:1327c93f",
+      "title": "昴",
+      "artist": "谷村新司",
+      "year": 1980,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:fac923ec",
+      "title": "ルビーの指環",
+      "artist": "寺尾聰",
+      "year": 1981,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:155337ff",
+      "title": "守ってあげたい",
+      "artist": "松任谷由実",
+      "year": 1981,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:1f0c6705",
+      "title": "待つわ",
+      "artist": "あみん",
+      "year": 1982,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:52be15ac",
+      "title": "赤いスイートピー",
+      "artist": "松田聖子",
+      "year": 1982,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:9a33581f",
+      "title": "悲しい色やね",
+      "artist": "上田正樹",
+      "year": 1982,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:030273d7",
+      "title": "少女A",
+      "artist": "中森明菜",
+      "year": 1982,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:1ed07fc4",
+      "title": "ギザギザハートの子守唄",
+      "artist": "チェッカーズ",
+      "year": 1983,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:bbbfd620",
+      "title": "め組のひと",
+      "artist": "ラッツ&スター",
+      "year": 1983,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:7443e636",
+      "title": "矢切の渡し",
+      "artist": "細川たかし",
+      "year": 1983,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s",
+        "enka"
+      ]
+    },
+    {
+      "id": "seed:0baf539a",
+      "title": "SWEET MEMORIES",
+      "artist": "松田聖子",
+      "year": 1983,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:55424426",
+      "title": "涙のリクエスト",
+      "artist": "チェッカーズ",
+      "year": 1984,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:2d8484b9",
+      "title": "ロマンティックが止まらない",
+      "artist": "C-C-B",
+      "year": 1985,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:ebf7eedd",
+      "title": "ダンシング・ヒーロー",
+      "artist": "荻野目洋子",
+      "year": 1985,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:42db889e",
+      "title": "タッチ",
+      "artist": "岩崎良美",
+      "year": 1985,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:ee6773be",
+      "title": "恋におちて -Fall in love-",
+      "artist": "小林明子",
+      "year": 1985,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:107594ed",
+      "title": "仮面舞踏会",
+      "artist": "少年隊",
+      "year": 1985,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:cc2b2169",
+      "title": "CHA-CHA-CHA",
+      "artist": "石井明美",
+      "year": 1986,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:9d4c1f77",
+      "title": "天城越え",
+      "artist": "石川さゆり",
+      "year": 1986,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s",
+        "enka"
+      ]
+    },
+    {
+      "id": "seed:ca0f089b",
+      "title": "リンダリンダ",
+      "artist": "THE BLUE HEARTS",
+      "year": 1987,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:f0c49b73",
+      "title": "ガラスの十代",
+      "artist": "光GENJI",
+      "year": 1987,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:04219f1a",
+      "title": "難破船",
+      "artist": "中森明菜",
+      "year": 1987,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:1076f4fb",
+      "title": "TRAIN-TRAIN",
+      "artist": "THE BLUE HEARTS",
+      "year": 1988,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:66d3cf92",
+      "title": "愛が止まらない",
+      "artist": "Wink",
+      "year": 1988,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:bb991ed5",
+      "title": "パラダイス銀河",
+      "artist": "光GENJI",
+      "year": 1988,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:ed24eadb",
+      "title": "とんぼ",
+      "artist": "長渕剛",
+      "year": 1988,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:c279f662",
+      "title": "淋しい熱帯魚",
+      "artist": "Wink",
+      "year": 1989,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:86125032",
+      "title": "Diamonds",
+      "artist": "プリンセス プリンセス",
+      "year": 1989,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:c5f907ca",
+      "title": "CHA-LA HEAD-CHA-LA",
+      "artist": "影山ヒロノブ",
+      "year": 1989,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:4dc36c4c",
+      "title": "川の流れのように",
+      "artist": "美空ひばり",
+      "year": 1989,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "80s",
+        "enka"
+      ]
+    },
+    {
+      "id": "seed:90cd900d",
+      "title": "おどるポンポコリン",
+      "artist": "B.B.クィーンズ",
+      "year": 1990,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:fff1154c",
+      "title": "愛は勝つ",
+      "artist": "KAN",
+      "year": 1990,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:1ad23b11",
+      "title": "今すぐKiss Me",
+      "artist": "LINDBERG",
+      "year": 1990,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:4e0e29f5",
+      "title": "真夏の果実",
+      "artist": "サザンオールスターズ",
+      "year": 1990,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:00c6682b",
+      "title": "浪漫飛行",
+      "artist": "米米CLUB",
+      "year": 1990,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:6a165971",
+      "title": "SAY YES",
+      "artist": "CHAGE&ASKA",
+      "year": 1991,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:4dd16102",
+      "title": "ラブ・ストーリーは突然に",
+      "artist": "小田和正",
+      "year": 1991,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:cfa57e6d",
+      "title": "どんなときも。",
+      "artist": "槇原敬之",
+      "year": 1991,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:14fb4778",
+      "title": "抱きしめたい",
+      "artist": "Mr.Children",
+      "year": 1992,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:2973fde1",
+      "title": "島唄",
+      "artist": "THE BOOM",
+      "year": 1992,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:8d520ae8",
+      "title": "涙のキッス",
+      "artist": "サザンオールスターズ",
+      "year": 1992,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:68029ef3",
+      "title": "君がいるだけで",
+      "artist": "米米CLUB",
+      "year": 1992,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:ecafcbe5",
+      "title": "YAH YAH YAH",
+      "artist": "CHAGE&ASKA",
+      "year": 1993,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:4ef69b48",
+      "title": "ロード",
+      "artist": "THE 虎舞竜",
+      "year": 1993,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:4972d710",
+      "title": "負けないで",
+      "artist": "ZARD",
+      "year": 1993,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:1ee74162",
+      "title": "揺れる想い",
+      "artist": "ZARD",
+      "year": 1993,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:a08ffb51",
+      "title": "innocent world",
+      "artist": "Mr.Children",
+      "year": 1994,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:b42957cc",
+      "title": "Tomorrow never knows",
+      "artist": "Mr.Children",
+      "year": 1994,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:15ded583",
+      "title": "世界が終るまでは…",
+      "artist": "WANDS",
+      "year": 1994,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:477e1c95",
+      "title": "春よ、来い",
+      "artist": "松任谷由実",
+      "year": 1994,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:969ecd0c",
+      "title": "LOVE PHANTOM",
+      "artist": "B'z",
+      "year": 1995,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:44acde0b",
+      "title": "LOVE LOVE LOVE",
+      "artist": "DREAMS COME TRUE",
+      "year": 1995,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:1c962ceb",
+      "title": "WOW WAR TONIGHT ～時には起こせよムーヴメント",
+      "artist": "H Jungle with t",
+      "year": 1995,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:af4b8bec",
+      "title": "ロビンソン",
+      "artist": "スピッツ",
+      "year": 1995,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:a8129a85",
+      "title": "残酷な天使のテーゼ",
+      "artist": "高橋洋子",
+      "year": 1995,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:13098981",
+      "title": "DEPARTURES",
+      "artist": "globe",
+      "year": 1996,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:459542e8",
+      "title": "名もなき詩",
+      "artist": "Mr.Children",
+      "year": 1996,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:4b2d771f",
+      "title": "チェリー",
+      "artist": "スピッツ",
+      "year": 1996,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:14da9074",
+      "title": "LA・LA・LA LOVE SONG",
+      "artist": "久保田利伸",
+      "year": 1996,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:37997f42",
+      "title": "HOWEVER",
+      "artist": "GLAY",
+      "year": 1997,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:01b77298",
+      "title": "硝子の少年",
+      "artist": "KinKi Kids",
+      "year": 1997,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:7035c3bb",
+      "title": "CAN YOU CELEBRATE?",
+      "artist": "安室奈美恵",
+      "year": 1997,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:9d1049b0",
+      "title": "未来へ",
+      "artist": "Kiroro",
+      "year": 1998,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:13c24984",
+      "title": "HONEY",
+      "artist": "L'Arc～en～Ciel",
+      "year": 1998,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:3c78d0f7",
+      "title": "夜空ノムコウ",
+      "artist": "SMAP",
+      "year": 1998,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:9196cda4",
+      "title": "夏色",
+      "artist": "ゆず",
+      "year": 1998,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:e95429c7",
+      "title": "Automatic",
+      "artist": "宇多田ヒカル",
+      "year": 1998,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:40641465",
+      "title": "アポロ",
+      "artist": "ポルノグラフィティ",
+      "year": 1999,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:356b803d",
+      "title": "LOVEマシーン",
+      "artist": "モーニング娘。",
+      "year": 1999,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:821d7610",
+      "title": "First Love",
+      "artist": "宇多田ヒカル",
+      "year": 1999,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:7f551d7b",
+      "title": "Everything",
+      "artist": "MISIA",
+      "year": 2000,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:499656d1",
+      "title": "TSUNAMI",
+      "artist": "サザンオールスターズ",
+      "year": 2000,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:e76bf7c0",
+      "title": "サウダージ",
+      "artist": "ポルノグラフィティ",
+      "year": 2000,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:34576c3b",
+      "title": "桜坂",
+      "artist": "福山雅治",
+      "year": 2000,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:4844eca6",
+      "title": "ultra soul",
+      "artist": "B'z",
+      "year": 2001,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:c72c4b22",
+      "title": "天体観測",
+      "artist": "BUMP OF CHICKEN",
+      "year": 2001,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:61eb9559",
+      "title": "小さな恋のうた",
+      "artist": "MONGOL800",
+      "year": 2001,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:13ae3e1b",
+      "title": "涙そうそう",
+      "artist": "夏川りみ",
+      "year": 2001,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:ec7622e6",
+      "title": "ワダツミの木",
+      "artist": "元ちとせ",
+      "year": 2002,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:1a8fbbb1",
+      "title": "世界に一つだけの花",
+      "artist": "SMAP",
+      "year": 2003,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:4d07e94a",
+      "title": "メリッサ",
+      "artist": "ポルノグラフィティ",
+      "year": 2003,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:c488837f",
+      "title": "さくらんぼ",
+      "artist": "大塚愛",
+      "year": 2003,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:08135b52",
+      "title": "雪の華",
+      "artist": "中島美嘉",
+      "year": 2003,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:ef76625f",
+      "title": "奏",
+      "artist": "スキマスイッチ",
+      "year": 2004,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:591cab44",
+      "title": "3月9日",
+      "artist": "レミオロメン",
+      "year": 2004,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:de39d972",
+      "title": "ハナミズキ",
+      "artist": "一青窈",
+      "year": 2004,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:277ce14e",
+      "title": "Story",
+      "artist": "AI",
+      "year": 2005,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:774705be",
+      "title": "桜",
+      "artist": "コブクロ",
+      "year": 2005,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:7ee7e0e6",
+      "title": "全力少年",
+      "artist": "スキマスイッチ",
+      "year": 2005,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:ea0aa1a0",
+      "title": "粉雪",
+      "artist": "レミオロメン",
+      "year": 2005,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:b144781d",
+      "title": "青春アミーゴ",
+      "artist": "修二と彰",
+      "year": 2005,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:24846cb7",
+      "title": "会いたかった",
+      "artist": "AKB48",
+      "year": 2006,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:37f7de0f",
+      "title": "Real Face",
+      "artist": "KAT-TUN",
+      "year": 2006,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:aa4edae5",
+      "title": "千の風になって",
+      "artist": "秋川雅史",
+      "year": 2006,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:b475c79e",
+      "title": "ポリリズム",
+      "artist": "Perfume",
+      "year": 2007,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:7747e89c",
+      "title": "蕾",
+      "artist": "コブクロ",
+      "year": 2007,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:b874ee15",
+      "title": "Flavor Of Life",
+      "artist": "宇多田ヒカル",
+      "year": 2007,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:d46f2fc5",
+      "title": "キセキ",
+      "artist": "GReeeeN",
+      "year": 2008,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:3b4979a2",
+      "title": "366日",
+      "artist": "HY",
+      "year": 2008,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:cd333064",
+      "title": "HANABI",
+      "artist": "Mr.Children",
+      "year": 2008,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:c2a568c2",
+      "title": "君の知らない物語",
+      "artist": "supercell",
+      "year": 2009,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:d029c885",
+      "title": "Butterfly",
+      "artist": "木村カエラ",
+      "year": 2009,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:4048f35e",
+      "title": "ヘビーローテーション",
+      "artist": "AKB48",
+      "year": 2010,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:e534bbd9",
+      "title": "完全感覚Dreamer",
+      "artist": "ONE OK ROCK",
+      "year": 2010,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s",
+        "rock"
+      ]
+    },
+    {
+      "id": "seed:a70e61a7",
+      "title": "ありがとう",
+      "artist": "いきものがかり",
+      "year": 2010,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:21061f35",
+      "title": "会いたくて 会いたくて",
+      "artist": "西野カナ",
+      "year": 2010,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:3fe789a7",
+      "title": "千本桜",
+      "artist": "黒うさP",
+      "year": 2011,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s",
+        "vocaloid"
+      ]
+    },
+    {
+      "id": "seed:072b8f1e",
+      "title": "家族になろうよ",
+      "artist": "福山雅治",
+      "year": 2011,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:4896a2b2",
+      "title": "恋するフォーチュンクッキー",
+      "artist": "AKB48",
+      "year": 2013,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:d810cf48",
+      "title": "R.Y.U.S.E.I.",
+      "artist": "三代目 J Soul Brothers",
+      "year": 2014,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:877ba94b",
+      "title": "365日の紙飛行機",
+      "artist": "AKB48",
+      "year": 2015,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:b311d198",
+      "title": "海の声",
+      "artist": "浦島太郎",
+      "year": 2015,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:d8e62d48",
+      "title": "トリセツ",
+      "artist": "西野カナ",
+      "year": 2015,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:9d961c39",
+      "title": "前前前世",
+      "artist": "RADWIMPS",
+      "year": 2016,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:7721e86f",
+      "title": "恋",
+      "artist": "星野源",
+      "year": 2016,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:767bb1c6",
+      "title": "打上花火",
+      "artist": "DAOKO×米津玄師",
+      "year": 2017,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:e099103e",
+      "title": "君はロックを聴かない",
+      "artist": "あいみょん",
+      "year": 2017,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:0468003f",
+      "title": "U.S.A.",
+      "artist": "DA PUMP",
+      "year": 2018,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:2b4cf171",
+      "title": "パプリカ",
+      "artist": "Foorin",
+      "year": 2018,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:aa6f83af",
+      "title": "青と夏",
+      "artist": "Mrs. GREEN APPLE",
+      "year": 2018,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:ba1232ea",
+      "title": "マリーゴールド",
+      "artist": "あいみょん",
+      "year": 2018,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:f0ba81b9",
+      "title": "Lemon",
+      "artist": "米津玄師",
+      "year": 2018,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:a326246a",
+      "title": "白日",
+      "artist": "King Gnu",
+      "year": 2019,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:2ca1d576",
+      "title": "紅蓮華",
+      "artist": "LiSA",
+      "year": 2019,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:922c50a6",
+      "title": "Pretender",
+      "artist": "Official髭男dism",
+      "year": 2019,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:9ef3532e",
+      "title": "夜に駆ける",
+      "artist": "YOASOBI",
+      "year": 2019,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:11e28109",
+      "title": "香水",
+      "artist": "瑛人",
+      "year": 2019,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:43c5cdb9",
+      "title": "うっせぇわ",
+      "artist": "Ado",
+      "year": 2020,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s"
+      ]
+    },
+    {
+      "id": "seed:53f168ae",
+      "title": "廻廻奇譚",
+      "artist": "Eve",
+      "year": 2020,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:54ab413c",
+      "title": "炎",
+      "artist": "LiSA",
+      "year": 2020,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:d7a97466",
+      "title": "怪獣の花唄",
+      "artist": "Vaundy",
+      "year": 2020,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s"
+      ]
+    },
+    {
+      "id": "seed:d7173e13",
+      "title": "群青",
+      "artist": "YOASOBI",
+      "year": 2020,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s"
+      ]
+    },
+    {
+      "id": "seed:6f037d28",
+      "title": "ドライフラワー",
+      "artist": "優里",
+      "year": 2020,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s"
+      ]
+    },
+    {
+      "id": "seed:31bf2da4",
+      "title": "踊り子",
+      "artist": "Vaundy",
+      "year": 2021,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s"
+      ]
+    },
+    {
+      "id": "seed:07113b9e",
+      "title": "新時代",
+      "artist": "Ado",
+      "year": 2022,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:553c14ac",
+      "title": "残響散歌",
+      "artist": "Aimer",
+      "year": 2022,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:03f22989",
+      "title": "Subtitle",
+      "artist": "Official髭男dism",
+      "year": 2022,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s"
+      ]
+    },
+    {
+      "id": "seed:48c4290a",
+      "title": "ミックスナッツ",
+      "artist": "Official髭男dism",
+      "year": 2022,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:972bd7bd",
+      "title": "KICK BACK",
+      "artist": "米津玄師",
+      "year": 2022,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:0a1d573e",
+      "title": "唱",
+      "artist": "Ado",
+      "year": 2023,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s"
+      ]
+    },
+    {
+      "id": "seed:b0dfe86b",
+      "title": "ケセラセラ",
+      "artist": "Mrs. GREEN APPLE",
+      "year": 2023,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s"
+      ]
+    },
+    {
+      "id": "seed:22492ee1",
+      "title": "アイドル",
+      "artist": "YOASOBI",
+      "year": 2023,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:1d7d18fe",
+      "title": "Bling-Bang-Bang-Born",
+      "artist": "Creepy Nuts",
+      "year": 2024,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:36054e05",
+      "title": "晴る",
+      "artist": "ヨルシカ",
+      "year": 2024,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "20s",
+        "anime"
+      ]
+    }
+  ]
+}

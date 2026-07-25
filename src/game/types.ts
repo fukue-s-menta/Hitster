@@ -1,0 +1,180 @@
+/**
+ * 音年表 / Year Line — 型定義
+ *
+ * ゲーム状態には「曲のID」しか持たせない。曲のメタデータ（曲名・年など）は
+ * 別管理の TrackIndex から引く。これがネタバレ防止の基礎になる：
+ * 状態を UI にそのまま渡しても曲情報は漏れない。
+ */
+
+// ---------------------------------------------------------------------------
+// 問題プール
+// ---------------------------------------------------------------------------
+
+export type YearSource = 'musicbrainz' | 'itunes' | 'manual';
+export type YearConfidence = 'high' | 'low';
+
+export interface PreviewSource {
+  url: string;
+  durationSec: number;
+  provider: string;
+  verifiedAt?: string;
+}
+
+export interface TrackSources {
+  preview?: PreviewSource;
+  spotify?: { uri: string };
+  youtube?: { videoId: string; startSec?: number };
+  appleMusic?: { id: string };
+}
+
+export interface Track {
+  /** 例: "mb:7a8bcd12-..." （MusicBrainz recording MBID）または "seed:..." */
+  id: string;
+  title: string;
+  artist: string;
+  /** 原曲の初出年。これが正解データ。 */
+  year: number;
+  yearSource: YearSource;
+  yearConfidence: YearConfidence;
+  artworkUrl?: string;
+  sources: TrackSources;
+  tags?: string[];
+}
+
+export interface Pack {
+  id: string;
+  name: string;
+  locale: string;
+  version: string;
+  yearRange: [number, number];
+  tracks: Track[];
+}
+
+/** id -> Track。ゲーム状態の外側に置く。 */
+export type TrackIndex = ReadonlyMap<string, Track>;
+
+// ---------------------------------------------------------------------------
+// 設定
+// ---------------------------------------------------------------------------
+
+export type GameMode = 'original' | 'pro' | 'expert' | 'coop';
+
+/**
+ * `manual` は音源APIを一切使わず、DJが自前の音楽アプリで曲を流す運用モード。
+ * プレビューURLを持たないパックでも遊べるようにするための最終フォールバック。
+ */
+export type ProviderId = 'preview' | 'manual' | 'youtube' | 'spotify' | 'appleMusic';
+
+/** 再生開始の方式（§6.2） */
+export type StartMode = 'countdown' | 'facedown';
+
+export interface GameConfig {
+  mode: GameMode;
+  targetCards: number;
+  provider: ProviderId;
+  packIds: string[];
+  clipSec: number;
+  revealDelaySec: number;
+  startMode: StartMode;
+  tokensEnabled: boolean;
+  stealEnabled: boolean;
+  /** シャッフルの再現性のため */
+  seed: number;
+}
+
+export interface Player {
+  id: string;
+  name: string;
+  /** 年の昇順に並んだトラックID列。 */
+  timeline: string[];
+  tokens: number;
+}
+
+// ---------------------------------------------------------------------------
+// 手番
+// ---------------------------------------------------------------------------
+
+export type Phase =
+  | 'idle'
+  | 'playing'
+  | 'placing'
+  | 'steal_window'
+  | 'revealing'
+  | 'resolved'
+  | 'finished';
+
+export interface Steal {
+  playerId: string;
+  slotIndex: number;
+  /** 宣言順（1始まり）。同一スロットは先着のみ有効。 */
+  order: number;
+}
+
+export interface TurnState {
+  activePlayerIndex: number;
+  currentTrackId: string | null;
+  phase: Phase;
+  /** placing 完了後にセットされる。 */
+  placementIndex: number | null;
+  steals: Steal[];
+}
+
+/** 申告（Pro/Expert のカード獲得条件、Original のトークン獲得条件） */
+export interface Declaration {
+  title: boolean;
+  artist: boolean;
+  year: boolean;
+}
+
+/** 1手番の決着内容。UI 表示用に resolved フェーズで保持する。 */
+export interface TurnOutcome {
+  trackId: string;
+  placementCorrect: boolean;
+  /** 手番プレイヤーの置いたスロット。 */
+  placementIndex: number | null;
+  /** 正解となるスロット（複数あり得る：同年カードがある場合） */
+  correctSlots: number[];
+  /** カードを獲得したプレイヤー。null なら捨て札。 */
+  awardedTo: string | null;
+  /** カードを奪ったプレイヤー（スティール成功時） */
+  stolenBy: string | null;
+  /** 申告条件を満たせずカードを失った場合 true */
+  failedClaim: boolean;
+  tokensGained: number;
+  tokensLost: number;
+  /** 没収されたスティールトークン数 */
+  tokensForfeited: number;
+}
+
+// ---------------------------------------------------------------------------
+// ゲーム状態
+// ---------------------------------------------------------------------------
+
+export type LogEntry =
+  | { t: 'setup'; players: string[]; mode: GameMode }
+  | { t: 'draw'; trackId: string; playerId: string }
+  | { t: 'skip'; playerId: string; trackId: string }
+  | { t: 'freeCard'; playerId: string; trackId: string }
+  | { t: 'place'; playerId: string; slotIndex: number }
+  | { t: 'steal'; playerId: string; slotIndex: number }
+  | { t: 'resolve'; outcome: TurnOutcome }
+  | { t: 'win'; playerIds: string[] }
+  | { t: 'lose'; reason: 'outOfTokens' | 'outOfCards' };
+
+export const SCHEMA_VERSION = 1;
+
+export interface GameState {
+  schemaVersion: number;
+  config: GameConfig;
+  players: Player[];
+  /** 協力モードの共有トークン。それ以外では未使用。 */
+  sharedTokens: number;
+  /** 協力モードの共有タイムライン。それ以外では未使用。 */
+  sharedTimeline: string[];
+  deck: string[];
+  discard: string[];
+  turn: TurnState;
+  outcome: TurnOutcome | null;
+  winnerIds: string[];
+  log: LogEntry[];
+}

@@ -1,0 +1,17 @@
+{
+  "version": "2026-07-25",
+  "packs": [
+    {
+      "id": "jpop-showa-reiwa",
+      "name": "J-POP 昭和〜令和",
+      "locale": "ja-JP",
+      "version": "2026-07-25",
+      "yearRange": [
+        1972,
+        2024
+      ],
+      "trackCount": 168,
+      "providers": []
+    }
+  ]
+}
