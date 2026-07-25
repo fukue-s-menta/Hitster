@@ -11,7 +11,10 @@
         2024
       ],
       "trackCount": 168,
-      "providers": []
+      "providers": [
+        "preview",
+        "appleMusic"
+      ]
     }
   ]
 }
