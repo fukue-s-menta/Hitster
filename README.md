@@ -166,7 +166,17 @@ npm run build:packs:offline
 - ルーティングは `HashRouter`。Pages には SPA フォールバックが無いため、404.html のリダイレクト
   ハックを避けています
 
-リポジトリ設定で **Settings → Pages → Source を "GitHub Actions"** にしてください。
+初回のみ、リポジトリ設定で次の2つが必要です。
+
+1. **Settings → Pages → Source を "GitHub Actions"** にする
+2. **Settings → General → Default branch を `main`** にする
+
+2つめを忘れると、`build` は成功するのに `deploy` ジョブだけがステップを1つも実行せずに
+失敗します。Pages を有効にすると GitHub が `github-pages` という環境を自動で作り、
+**デフォルトブランチからのデプロイしか許可しない**保護ルールが付くためです。
+`main` がデフォルトでないと、環境のゲートで実行前に弾かれます。
+
+同じ理由で、`build-packs.yml` の `schedule` もデフォルトブランチ上の定義でしか起動しません。
 
 ---
 
