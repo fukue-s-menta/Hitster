@@ -2,6 +2,7 @@ import { useState } from 'react';
 
 import type { GameState, TrackIndex } from '../../../game/types';
 import { Timeline } from '../../components/Timeline';
+import { CardBack } from '../../components/Card';
 
 export function PlacePanel({
   game,
@@ -22,6 +23,10 @@ export function PlacePanel({
     <>
       <div className="panel stack center">
         <h2 style={{ margin: 0 }}>{activeName} の番</h2>
+        <div className="place-card">
+          {/* 伏せたまま置く。曲の情報はここにも載せない。 */}
+          <CardBack label="この曲を置く" />
+        </div>
         <p className="muted">今の曲は、いつの曲だと思いますか？ 置きたい位置の「＋」を選んでください。</p>
       </div>
 

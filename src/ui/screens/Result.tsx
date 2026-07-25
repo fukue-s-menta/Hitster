@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { TEAM_ID } from '../../game/engine';
 import { modeRules } from '../../game/rules';
 import { Timeline } from '../components/Timeline';
+import { TokenCoin } from '../components/Card';
 import { Shell } from '../components/Shell';
 import { useStore } from '../../store';
 
@@ -56,8 +57,11 @@ export function Result() {
       ) : (
         game.players.map((p) => (
           <section className="panel stack" key={p.id}>
-            <h2>
-              {p.name} — {p.timeline.length}枚{game.config.tokensEnabled ? ` / 🪙${p.tokens}` : ''}
+            <h2 className="row">
+              <span>
+                {p.name} — {p.timeline.length}枚
+              </span>
+              {game.config.tokensEnabled && <TokenCoin count={p.tokens} />}
             </h2>
             <Timeline trackIds={p.timeline} index={index} />
           </section>

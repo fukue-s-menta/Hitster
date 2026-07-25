@@ -308,56 +308,272 @@ input[type='range'] {
   -webkit-overflow-scrolling: touch;
 }
 
+/* ---------------------------------------------------------------- cards */
+
+/*
+ * カードはトランプに近い 5:7 の比率。ジャケットを全面に敷き、下部のスクリムに
+ * 年・曲名・アーティストを載せる。年はゲームの中心情報なので常に最優先で読める
+ * こと。--card-hue は年代ごとの色相で、ジャケットが無い曲では背景そのものになる。
+ */
 .card {
+  --card-hue: 210;
+  position: relative;
   flex: 0 0 auto;
-  width: 116px;
-  min-height: 132px;
+  width: 120px;
+  height: 168px;
   border-radius: 12px;
-  border: 1px solid var(--line);
-  background: var(--bg-elev-2);
-  padding: 10px;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 50% 0%, hsl(var(--card-hue) 45% 26%), hsl(var(--card-hue) 40% 14%));
+  box-shadow:
+    0 1px 0 hsl(var(--card-hue) 60% 70% / 0.25) inset,
+    0 4px 10px rgb(0 0 0 / 0.45);
+  isolation: isolate;
+}
+
+.card--lg {
+  width: 200px;
+  height: 280px;
+  border-radius: 16px;
+}
+
+.card__art {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+/* ジャケットが無い曲は、年代色のパターンで代用する */
+.card--noart::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    hsl(var(--card-hue) 45% 30% / 0.55) 0 10px,
+    transparent 10px 20px
+  );
+  z-index: 0;
+}
+
+.card__body {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 1;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 1px;
+  padding: 22px 10px 10px;
+  background: linear-gradient(
+    to top,
+    rgb(6 6 10 / 0.94) 0%,
+    rgb(6 6 10 / 0.86) 45%,
+    rgb(6 6 10 / 0) 100%
+  );
 }
 
-.card--new {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 2px rgba(255, 176, 32, 0.25);
-}
-
-.card--hidden {
-  align-items: center;
-  justify-content: center;
-  background: repeating-linear-gradient(45deg, #22222e, #22222e 8px, #1c1c26 8px, #1c1c26 16px);
-  color: var(--fg-dim);
-  font-size: 2rem;
+.card--lg .card__body {
+  padding: 40px 16px 16px;
+  gap: 2px;
 }
 
 .card__year {
-  font-size: 1.5rem;
+  font-size: 1.6rem;
   font-weight: 800;
-  letter-spacing: 0.02em;
-  color: var(--accent);
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  color: hsl(var(--card-hue) 85% 72%);
+  text-shadow: 0 1px 3px rgb(0 0 0 / 0.8);
+}
+
+.card--lg .card__year {
+  font-size: 2.75rem;
 }
 
 .card__title {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  line-height: 1.35;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.3;
   overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card--lg .card__title {
+  font-size: 1rem;
+  -webkit-line-clamp: 3;
 }
 
 .card__artist {
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
   color: var(--fg-dim);
   overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card--lg .card__artist {
+  font-size: 0.875rem;
+  -webkit-line-clamp: 2;
+}
+
+.card--new {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+  box-shadow:
+    0 0 0 3px rgb(255 176 32 / 0.2),
+    0 4px 14px rgb(0 0 0 / 0.5);
+}
+
+.card--unknown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fg-dim);
+}
+
+/* 裏面。曲に関する情報は一切載せない。 */
+.card--back {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background:
+    repeating-linear-gradient(45deg, #1b1b26 0 7px, #171720 7px 14px),
+    var(--bg-elev-2);
+  border: 1px solid var(--line);
+  color: var(--accent);
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.45);
+}
+
+.card__mark {
+  width: 56px;
+  height: 56px;
+}
+
+.card--lg .card__mark {
+  width: 88px;
+  height: 88px;
+}
+
+.card__backlabel {
+  font-size: 0.75rem;
+  color: var(--fg-dim);
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------- flip (reveal) */
+
+.flip {
+  perspective: 1000px;
+  width: 200px;
+  height: 280px;
+  margin: 0 auto;
+}
+
+.flip__inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: rotateY(180deg);
+  transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.flip--revealed .flip__inner {
+  transform: rotateY(0deg);
+}
+
+.flip__face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+}
+
+.flip__face--back {
+  transform: rotateY(180deg);
+}
+
+/*
+ * めくり終わってから続きを出す。JSのタイマーに依存させず CSS の遅延だけで開くので、
+ * タブが非アクティブでも内容が隠れたままになることはない。
+ * 動きを減らす設定では末尾の @media が animation を無効化し、opacity は既定の 1 に戻る。
+ */
+.after-flip {
+  animation: fade-up 0.35s ease 1s both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.place-card {
+  display: flex;
+  justify-content: center;
+  padding: 4px 0;
+}
+
+/* ---------------------------------------------------------------- coins */
+
+.coin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+}
+
+.coin__disc {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffd98a, #e5941a 60%, #a8650c);
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 0.35),
+    0 1px 2px rgb(0 0 0 / 0.5);
+}
+
+.coin__count {
+  position: relative;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  color: #3a2402;
+  font-variant-numeric: tabular-nums;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
 
 .slot {
   flex: 0 0 auto;
-  width: 46px;
-  min-height: 132px;
+  width: 44px;
+  min-height: 168px;
   border-radius: 12px;
   border: 1px dashed var(--line);
   background: transparent;
@@ -381,13 +597,20 @@ input[type='range'] {
   color: var(--accent);
 }
 
-.slot--correct {
+/* 正誤の色は選択中スタイル（aria-pressed）より優先する */
+.slot.slot--correct,
+.slot.slot--correct[aria-pressed='true'] {
+  border-style: solid;
   border-color: var(--good);
+  background: rgb(53 193 122 / 0.12);
   color: var(--good);
 }
 
-.slot--wrong {
+.slot.slot--wrong,
+.slot.slot--wrong[aria-pressed='true'] {
+  border-style: solid;
   border-color: var(--bad);
+  background: rgb(242 85 90 / 0.12);
   color: var(--bad);
 }
 
@@ -439,10 +662,6 @@ input[type='range'] {
   white-space: nowrap;
 }
 
-.badge--token {
-  color: var(--accent);
-}
-
 /* ---------------------------------------------------------------- clock */
 
 .clock {
@@ -490,28 +709,6 @@ input[type='range'] {
 .verdict--bad {
   background: #2f1417;
   color: var(--bad);
-}
-
-.reveal-card {
-  display: flex;
-  gap: 14px;
-  align-items: center;
-}
-
-.reveal-card__art {
-  width: 84px;
-  height: 84px;
-  border-radius: 10px;
-  object-fit: cover;
-  background: var(--bg-elev-2);
-  flex: 0 0 auto;
-}
-
-.reveal-card__year {
-  font-size: 2.5rem;
-  font-weight: 800;
-  color: var(--accent);
-  line-height: 1;
 }
 
 .tracklist {

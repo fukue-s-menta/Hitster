@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import { modeRules, needsDeclaration } from '../../../game/rules';
+import { FlipCard } from '../../components/Card';
 import type { Declaration, GameState, Track, TrackIndex } from '../../../game/types';
 import { Timeline } from '../../components/Timeline';
 import { Notice } from '../../components/Shell';
@@ -33,35 +34,32 @@ export function RevealPanel({
   const [decl, setDecl] = useState<Declaration>({ title: false, artist: false, year: false });
   const ask = needsDeclaration(mode);
 
+  // カードをめくってから結果を出す。ここがこのゲームでいちばん盛り上がる瞬間なので
+  // 少しだけ間を作る。動きを減らす設定なら即座に開く。
+  const [flipped, setFlipped] = useState(false);
+  useEffect(() => {
+    setFlipped(false);
+    const t = window.setTimeout(() => setFlipped(true), 250);
+    return () => window.clearTimeout(t);
+  }, [track.id]);
+
   const toggle = (k: keyof Declaration) => setDecl((d) => ({ ...d, [k]: !d[k] }));
 
   return (
-    <>
-      <div className={`verdict verdict--${placementCorrect ? 'good' : 'bad'}`}>
+    <div className="stack">
+      <FlipCard track={track} flipped={flipped} />
+
+      <div className={`verdict verdict--${placementCorrect ? 'good' : 'bad'} after-flip`}>
         {placementCorrect ? '正解！' : 'はずれ'}
       </div>
 
-      <div className="panel">
-        <div className="reveal-card">
-          {track.artworkUrl ? (
-            <img className="reveal-card__art" src={track.artworkUrl} alt="" loading="lazy" />
-          ) : (
-            <div className="reveal-card__art" aria-hidden="true" />
-          )}
-          <div>
-            <div className="reveal-card__year">{track.year}</div>
-            <div style={{ fontWeight: 700 }}>{track.title}</div>
-            <div className="muted">{track.artist}</div>
-          </div>
-        </div>
-        {track.yearConfidence === 'low' && (
-          <p className="muted" style={{ marginTop: 8 }}>
-            ※ この曲の年は自動取得（{track.yearSource}）で、原曲の初出年とずれている可能性があります。
-          </p>
-        )}
-      </div>
+      {track.yearConfidence === 'low' && (
+        <p className="muted center after-flip">
+          ※ この曲の年は自動取得（{track.yearSource}）で、原曲の初出年とずれている可能性があります。
+        </p>
+      )}
 
-      <div className="panel panel--flat">
+      <div className="panel panel--flat after-flip">
         <p className="muted">◯ が正しい位置。同じ年の曲があるときは複数の位置が正解になります。</p>
         <Timeline
           trackIds={timeline}
@@ -76,7 +74,7 @@ export function RevealPanel({
       </div>
 
       {ask && (
-        <div className="panel stack">
+        <div className="panel stack after-flip">
           <h3>
             {rules.requiresTitleArtist
               ? `${recipientName ?? 'カードを取る人'} は言えましたか？`
@@ -130,11 +128,11 @@ export function RevealPanel({
 
       <button
         type="button"
-        className="btn btn--primary btn--block btn--lg"
+        className="btn btn--primary btn--block btn--lg after-flip"
         onClick={() => onResolve(decl)}
       >
         結果を確定する
       </button>
-    </>
+    </div>
   );
 }

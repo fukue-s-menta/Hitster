@@ -1,5 +1,6 @@
 import { modeRules } from '../../game/rules';
 import type { GameState } from '../../game/types';
+import { TokenCoin } from './Card';
 
 /** 進行中の各プレイヤーの枚数とトークン。曲情報は含まない。 */
 export function PlayerList({ game }: { game: GameState }) {
@@ -11,7 +12,7 @@ export function PlayerList({ game }: { game: GameState }) {
           <span className="player-row__name">チーム全員</span>
           <span className="badge">{game.sharedTimeline.length} 枚</span>
           {game.config.tokensEnabled && (
-            <span className="badge badge--token">🪙 {game.sharedTokens}</span>
+            <TokenCoin count={game.sharedTokens} />
           )}
         </div>
       </div>
@@ -28,7 +29,7 @@ export function PlayerList({ game }: { game: GameState }) {
           <span className="badge">
             {p.timeline.length} / {game.config.targetCards} 枚
           </span>
-          {game.config.tokensEnabled && <span className="badge badge--token">🪙 {p.tokens}</span>}
+          {game.config.tokensEnabled && <TokenCoin count={p.tokens} />}
         </div>
       ))}
     </div>
