@@ -171,12 +171,19 @@ npm run build:packs:offline
 1. **Settings → Pages → Source を "GitHub Actions"** にする
 2. **Settings → General → Default branch を `main`** にする
 
-2つめを忘れると、`build` は成功するのに `deploy` ジョブだけがステップを1つも実行せずに
-失敗します。Pages を有効にすると GitHub が `github-pages` という環境を自動で作り、
-**デフォルトブランチからのデプロイしか許可しない**保護ルールが付くためです。
-`main` がデフォルトでないと、環境のゲートで実行前に弾かれます。
+`build` は成功するのに `deploy` ジョブだけが**ステップを1つも実行せず**（ランナーすら
+割り当てられず）1秒で失敗する場合、原因は環境の保護ルールです。
 
-同じ理由で、`build-packs.yml` の `schedule` もデフォルトブランチ上の定義でしか起動しません。
+Pages を有効にすると GitHub が `github-pages` 環境を自動で作り、「その時点のデフォルト
+ブランチ名」を許可ブランチとして登録します。この登録は**ブランチ名で固定されるため、
+あとからデフォルトブランチを変更しても書き換わりません**。デフォルトブランチを途中で
+変えた場合は、次のどちらかが必要です。
+
+- **Settings → Environments → `github-pages` → Deployment branches and tags** で `main` を追加する
+- 一度 Pages を無効化してから、デフォルトブランチが `main` の状態で有効化し直す
+
+なお `build-packs.yml` の `schedule` は、環境とは無関係に「デフォルトブランチ上の
+ワークフロー定義」でしか起動しません。こちらは `main` をデフォルトにしておけば足ります。
 
 ---
 
