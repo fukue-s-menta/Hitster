@@ -1,0 +1,49 @@
+# id: reiwa
+# name: 令和ヒッツ（年月まで当てる）
+# locale: ja-JP
+# theme-hue: 265
+#
+# year 列に "YYYY-MM" と月まで書くと、月精度で判定される。
+# 同じ年の曲が密集するパックでは年だけだと当てずっぽうでも当たるため、
+# このパックは月まで指定している。
+#
+# 月は人手で入れた値で、未検証。オンライン生成すると iTunes の releaseDate と
+# 突き合わせ、年が一致するのに月が違う曲を public/packs/reiwa.report.md に
+# 警告として出すので、そこを見て seeds/overrides.json で確定させること。
+# 配信日・CD発売日・収録盤の違いで1〜2か月ずれることがある。
+#
+# 月が分からない曲は "YYYY" のまま書けばよい。その曲は「その年のどこか」として
+# 扱われ、月の分かる同年の曲との前後は問われない（どちらに置いても正解）。
+title,artist,year,tags
+まちがいさがし,菅田将暉,2019-05,reiwa
+イエスタデイ,Official髭男dism,2019-08,reiwa
+I LOVE...,Official髭男dism,2020-01,reiwa
+恋人ごっこ,マカロニえんぴつ,2020-01,reiwa
+春を告げる,yama,2020-03,reiwa
+燃えよ,藤井風,2020-05,reiwa
+夜行,ヨルシカ,2020,reiwa
+感電,米津玄師,2020-08,reiwa
+KING,Kanaria,2020-08,reiwa|vocaloid
+グッバイ宣言,Chinozo,2020-12,reiwa|vocaloid
+怪物,YOASOBI,2021-01,reiwa|anime
+阿修羅ちゃん,Ado,2021-02,reiwa
+CITRUS,Da-iCE,2021-05,reiwa
+きらり,藤井風,2021-05,reiwa
+Pale Blue,米津玄師,2021-06,reiwa
+ヴァンパイア,DECO*27,2021-07,reiwa|vocaloid
+W/X/Y,Tani Yuuki,2021-10,reiwa
+三原色,YOASOBI,2021-10,reiwa
+ベテルギウス,優里,2021-11,reiwa
+逆夢,King Gnu,2022-01,reiwa|anime
+M八七,米津玄師,2022-05,reiwa|anime
+私は最強,Ado,2022-08,reiwa|anime
+第ゼロ感,10-FEET,2022-08,reiwa|anime
+一途,King Gnu,2022-10,reiwa|anime
+祝福,YOASOBI,2022-10,reiwa|anime
+CHAINSAW BLOOD,Vaundy,2022,reiwa|anime
+花になって,緑黄色社会,2023-01,reiwa|anime
+青のすみか,キタニタツヤ,2023-07,reiwa|anime
+SPECIALZ,King Gnu,2023-09,reiwa|anime
+勇者,YOASOBI,2023-10,reiwa|anime
+ダーリン,Mrs. GREEN APPLE,2023,reiwa
+ライラック,Mrs. GREEN APPLE,2024-04,reiwa|anime

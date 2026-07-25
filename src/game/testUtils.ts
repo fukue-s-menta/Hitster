@@ -1,4 +1,11 @@
+import type { Span } from './rules';
 import type { GameConfig, Track, TrackIndex } from './types';
+
+/** 年だけ分かっているカードの区間（その年のどこか）。 */
+export const yr = (y: number): Span => ({ min: y * 12, max: y * 12 + 11 });
+export const yrs = (...ys: number[]): Span[] => ys.map(yr);
+/** 発売月まで分かっているカードの区間（幅ゼロ）。 */
+export const ym = (y: number, m: number): Span => ({ min: y * 12 + m - 1, max: y * 12 + m - 1 });
 
 /** 年だけを指定してテスト用のトラックを作る。id は "t<year>-<n>"。 */
 export function makeTracks(years: readonly number[]): Track[] {

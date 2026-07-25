@@ -34,6 +34,12 @@ export interface Track {
   artist: string;
   /** 原曲の初出年。これが正解データ。 */
   year: number;
+  /**
+   * 分かっている場合の発売時期。"YYYY-MM" または "YYYY-MM-DD"。
+   * 年しか分からない曲では省略され、その年のどこか、として扱われる。
+   * 令和パックのように同年の曲が密集するパックで月まで判定するために使う。
+   */
+  releaseDate?: string;
   yearSource: YearSource;
   yearConfidence: YearConfidence;
   artworkUrl?: string;

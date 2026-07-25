@@ -2,6 +2,21 @@
   "version": "2026-07-25",
   "packs": [
     {
+      "id": "anison",
+      "name": "アニメソング",
+      "locale": "ja-JP",
+      "version": "2026-07-25",
+      "yearRange": [
+        1963,
+        2018
+      ],
+      "theme": {
+        "hue": 8
+      },
+      "trackCount": 38,
+      "providers": []
+    },
+    {
       "id": "jpop-showa-reiwa",
       "name": "J-POP 昭和〜令和",
       "locale": "ja-JP",
@@ -10,14 +25,29 @@
         1972,
         2024
       ],
+      "theme": {
+        "hue": 81
+      },
       "trackCount": 168,
       "providers": [
         "preview",
         "appleMusic"
+      ]
+    },
+    {
+      "id": "reiwa",
+      "name": "令和ヒッツ（年月まで当てる）",
+      "locale": "ja-JP",
+      "version": "2026-07-25",
+      "yearRange": [
+        2019,
+        2024
       ],
       "theme": {
-        "hue": 81
-      }
+        "hue": 265
+      },
+      "trackCount": 32,
+      "providers": []
     }
   ]
 }

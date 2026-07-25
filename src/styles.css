@@ -444,6 +444,13 @@ input[type='range'] {
   font-size: 2.75rem;
 }
 
+/* 月が分かる曲だけ、年の後ろに小さく出す（令和パックなど） */
+.card__month {
+  font-size: 0.62em;
+  font-weight: 700;
+  opacity: 0.85;
+}
+
 .card__title {
   font-size: 0.75rem;
   font-weight: 700;

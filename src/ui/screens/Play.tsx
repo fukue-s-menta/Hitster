@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 import { activeTimeline, prospectiveRecipient } from '../../game/engine';
-import { correctSlots, modeRules, yearsOf } from '../../game/rules';
+import { correctSlots, modeRules, spanOf, spansOf } from '../../game/rules';
 import type { Declaration } from '../../game/types';
 import { useFaceDown } from '../../playback/useFaceDown';
 import { usePlayback } from '../../playback/usePlayback';
@@ -175,7 +175,7 @@ export function Play() {
 
       case 'revealing': {
         if (!revealedTrack) return null;
-        const slots = correctSlots(yearsOf(timeline, index), revealedTrack.year);
+        const slots = correctSlots(spansOf(timeline, index), spanOf(revealedTrack));
         const recipient = prospectiveRecipient(game, index);
         return (
           <RevealPanel

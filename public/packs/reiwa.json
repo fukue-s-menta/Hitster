@@ -1,0 +1,444 @@
+{
+  "id": "reiwa",
+  "name": "令和ヒッツ（年月まで当てる）",
+  "locale": "ja-JP",
+  "version": "2026-07-25",
+  "yearRange": [
+    2019,
+    2024
+  ],
+  "theme": {
+    "hue": 265
+  },
+  "tracks": [
+    {
+      "id": "seed:c011b884",
+      "title": "イエスタデイ",
+      "artist": "Official髭男dism",
+      "year": 2019,
+      "releaseDate": "2019-08",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:fed26206",
+      "title": "まちがいさがし",
+      "artist": "菅田将暉",
+      "year": 2019,
+      "releaseDate": "2019-05",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:3f3a1b97",
+      "title": "グッバイ宣言",
+      "artist": "Chinozo",
+      "year": 2020,
+      "releaseDate": "2020-12",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "vocaloid"
+      ]
+    },
+    {
+      "id": "seed:623f5231",
+      "title": "KING",
+      "artist": "Kanaria",
+      "year": 2020,
+      "releaseDate": "2020-08",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "vocaloid"
+      ]
+    },
+    {
+      "id": "seed:6519cc34",
+      "title": "I LOVE...",
+      "artist": "Official髭男dism",
+      "year": 2020,
+      "releaseDate": "2020-01",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:806c9955",
+      "title": "春を告げる",
+      "artist": "yama",
+      "year": 2020,
+      "releaseDate": "2020-03",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:b8a81228",
+      "title": "恋人ごっこ",
+      "artist": "マカロニえんぴつ",
+      "year": 2020,
+      "releaseDate": "2020-01",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:35ed900a",
+      "title": "夜行",
+      "artist": "ヨルシカ",
+      "year": 2020,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:6a53dcbf",
+      "title": "燃えよ",
+      "artist": "藤井風",
+      "year": 2020,
+      "releaseDate": "2020-05",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:b4049838",
+      "title": "感電",
+      "artist": "米津玄師",
+      "year": 2020,
+      "releaseDate": "2020-08",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:cc80930a",
+      "title": "阿修羅ちゃん",
+      "artist": "Ado",
+      "year": 2021,
+      "releaseDate": "2021-02",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:9c713405",
+      "title": "CITRUS",
+      "artist": "Da-iCE",
+      "year": 2021,
+      "releaseDate": "2021-05",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:a9e110bc",
+      "title": "ヴァンパイア",
+      "artist": "DECO*27",
+      "year": 2021,
+      "releaseDate": "2021-07",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "vocaloid"
+      ]
+    },
+    {
+      "id": "seed:cd15f61a",
+      "title": "W/X/Y",
+      "artist": "Tani Yuuki",
+      "year": 2021,
+      "releaseDate": "2021-10",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:d7199246",
+      "title": "怪物",
+      "artist": "YOASOBI",
+      "year": 2021,
+      "releaseDate": "2021-01",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:bae066a1",
+      "title": "三原色",
+      "artist": "YOASOBI",
+      "year": 2021,
+      "releaseDate": "2021-10",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:694949d2",
+      "title": "きらり",
+      "artist": "藤井風",
+      "year": 2021,
+      "releaseDate": "2021-05",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:ab5a049a",
+      "title": "Pale Blue",
+      "artist": "米津玄師",
+      "year": 2021,
+      "releaseDate": "2021-06",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:e6ecc4e6",
+      "title": "ベテルギウス",
+      "artist": "優里",
+      "year": 2021,
+      "releaseDate": "2021-11",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:45d10734",
+      "title": "第ゼロ感",
+      "artist": "10-FEET",
+      "year": 2022,
+      "releaseDate": "2022-08",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:6dd5bdf6",
+      "title": "私は最強",
+      "artist": "Ado",
+      "year": 2022,
+      "releaseDate": "2022-08",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:a31e1e26",
+      "title": "一途",
+      "artist": "King Gnu",
+      "year": 2022,
+      "releaseDate": "2022-10",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:a316c956",
+      "title": "逆夢",
+      "artist": "King Gnu",
+      "year": 2022,
+      "releaseDate": "2022-01",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:9b3015f6",
+      "title": "CHAINSAW BLOOD",
+      "artist": "Vaundy",
+      "year": 2022,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:d7188fb7",
+      "title": "祝福",
+      "artist": "YOASOBI",
+      "year": 2022,
+      "releaseDate": "2022-10",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:340a9199",
+      "title": "M八七",
+      "artist": "米津玄師",
+      "year": 2022,
+      "releaseDate": "2022-05",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:07a1aa09",
+      "title": "SPECIALZ",
+      "artist": "King Gnu",
+      "year": 2023,
+      "releaseDate": "2023-09",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:2dfe649f",
+      "title": "ダーリン",
+      "artist": "Mrs. GREEN APPLE",
+      "year": 2023,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa"
+      ]
+    },
+    {
+      "id": "seed:d71b38e7",
+      "title": "勇者",
+      "artist": "YOASOBI",
+      "year": 2023,
+      "releaseDate": "2023-10",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:fbe26192",
+      "title": "青のすみか",
+      "artist": "キタニタツヤ",
+      "year": 2023,
+      "releaseDate": "2023-07",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:6e65f4b3",
+      "title": "花になって",
+      "artist": "緑黄色社会",
+      "year": 2023,
+      "releaseDate": "2023-01",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    },
+    {
+      "id": "seed:ea5fb012",
+      "title": "ライラック",
+      "artist": "Mrs. GREEN APPLE",
+      "year": 2024,
+      "releaseDate": "2024-04",
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "reiwa",
+        "anime"
+      ]
+    }
+  ]
+}

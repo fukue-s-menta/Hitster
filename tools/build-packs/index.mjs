@@ -23,7 +23,15 @@ import { fileURLToPath } from 'node:url';
 import { createClient } from './http.mjs';
 import { lookupRecording } from './musicbrainz.mjs';
 import { lookupTrack, upscaleArtwork } from './itunes.mjs';
-import { buildPack, formatReport, normalizeKey, parseSeedCsv, pickYear, seedKey } from './normalize.mjs';
+import {
+  buildPack,
+  checkMonth,
+  formatReport,
+  normalizeKey,
+  parseSeedCsv,
+  pickYear,
+  seedKey,
+} from './normalize.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -89,13 +97,44 @@ async function loadOverrides() {
 
 // ---------------------------------------------------------------------------
 
+/**
+ * 既に出力済みのパックから、取得済みの音源とアートワークを読み込む。
+ *
+ * オフラインモードは API を叩かないので、これが無いと再生成のたびに
+ * プレビューURLを全て失う。曲のIDは取得元によって変わりうるため、
+ * アーティスト名＋曲名の正規化キーで突き合わせる。
+ */
+async function loadExistingAssets(outDir, packId) {
+  const p = path.join(outDir, `${packId}.json`);
+  if (!existsSync(p)) return {};
+  try {
+    const prev = JSON.parse(await readFile(p, 'utf8'));
+    const byKey = {};
+    for (const t of prev.tracks ?? []) {
+      byKey[`${normalizeKey(t.artist)} ${normalizeKey(t.title)}`] = {
+        id: t.id,
+        sources: t.sources ?? {},
+        artworkUrl: t.artworkUrl ?? null,
+      };
+    }
+    return byKey;
+  } catch {
+    return {};
+  }
+}
+
 async function buildOne(seedPath, args, overrides) {
   const text = await readFile(seedPath, 'utf8');
   const fallbackId = path.basename(seedPath, '.csv');
   const meta = readMeta(text, fallbackId);
   const seeds = parseSeedCsv(text);
+  const existing = await loadExistingAssets(args.out, meta.id);
 
   console.log(`\n▶ ${meta.id}: ${seeds.length} 曲`);
+  const carried = Object.keys(existing).length;
+  if (args.offline && carried > 0) {
+    console.log(`  取得済みの音源 ${carried} 件を引き継ぎます`);
+  }
 
   const mb = args.offline
     ? null
@@ -156,16 +195,36 @@ async function buildOne(seedPath, args, overrides) {
       continue;
     }
 
-    const sources = {};
-    let previewUrl = ov.previewUrl ?? itResult?.previewUrl ?? null;
+    // 発売月は人が書いたものだけを信用する（iTunes の日付は収録盤のものなので）
+    const month = ov.month ?? seed.month ?? null;
+    for (const w of checkMonth({
+      seedYear: picked.year,
+      seedMonth: month,
+      itunesDate: itResult?.releaseDate ?? null,
+    })) {
+      warnings.push(`${seed.artist} — ${seed.title}: ${w}`);
+    }
+
+    // 前回取得した音源を引き継ぐ。オフラインでは API を引けないので必須だが、
+    // オンラインでも「今回たまたま iTunes が見つけられなかった」だけで音源を
+    // 失わないよう同じ経路を使う。生存確認は下の HEAD で行うので、
+    // 本当に死んだURLはこれまで通り落ちる。
+    const prev = existing[key];
+    const sources = prev ? { ...prev.sources } : {};
+    let previewUrl = ov.previewUrl ?? itResult?.previewUrl ?? prev?.sources?.preview?.url ?? null;
+    const carriedPreview = !itResult?.previewUrl && !ov.previewUrl && previewUrl != null;
     if (previewUrl && args.verify && !args.offline) {
       const alive = await itunes.isAlive(previewUrl);
       if (!alive) {
         warnings.push(`${seed.artist} — ${seed.title}: プレビューURLが死んでいます`);
         previewUrl = null;
+      } else if (carriedPreview) {
+        warnings.push(
+          `${seed.artist} — ${seed.title}: iTunes で再照合できず、前回のプレビューURLを引き継ぎました（生存確認は通過）`,
+        );
       }
     }
-    if (previewUrl) {
+    if (previewUrl && !(carriedPreview && sources.preview)) {
       sources.preview = {
         url: previewUrl,
         durationSec: 30,
@@ -177,25 +236,35 @@ async function buildOne(seedPath, args, overrides) {
     if (ov.youtubeVideoId) {
       sources.youtube = { videoId: ov.youtubeVideoId, startSec: ov.youtubeStartSec ?? 0 };
     }
-    const appleId = ov.appleMusicId ?? itResult?.trackId ?? null;
+    const appleId = ov.appleMusicId ?? itResult?.trackId ?? prev?.sources?.appleMusic?.id ?? null;
     if (appleId) sources.appleMusic = { id: String(appleId) };
 
+    const artworkUrl = itResult?.artworkUrl
+      ? upscaleArtwork(itResult.artworkUrl, 300)
+      : (prev?.artworkUrl ?? null);
+
+    // オフラインでは前回のIDを保ち、保存済みゲームが壊れないようにする
     const id = ov.mbid
       ? `mb:${ov.mbid}`
       : mbResult?.mbid
         ? `mb:${mbResult.mbid}`
-        : appleId
-          ? `itunes:${appleId}`
-          : `seed:${stableHash(key)}`;
+        : prev?.id
+          ? prev.id
+          : appleId
+            ? `itunes:${appleId}`
+            : `seed:${stableHash(key)}`;
 
     tracks.push({
       id,
       title: ov.title ?? seed.title,
       artist: ov.artist ?? seed.artist,
       year: picked.year,
+      ...(month != null
+        ? { releaseDate: `${picked.year}-${String(month).padStart(2, '0')}` }
+        : {}),
       yearSource: picked.yearSource,
       yearConfidence: picked.yearConfidence,
-      ...(itResult?.artworkUrl ? { artworkUrl: upscaleArtwork(itResult.artworkUrl, 300) } : {}),
+      ...(artworkUrl ? { artworkUrl } : {}),
       sources,
       ...(seed.tags.length > 0 ? { tags: seed.tags } : {}),
     });

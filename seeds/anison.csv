@@ -1,0 +1,47 @@
+# id: anison
+# name: アニメソング
+# locale: ja-JP
+# theme-hue: 8
+#
+# 年だけのパック。コード変更は不要で、このCSVを置いて npm run build:packs するだけ。
+# jpop-showa-reiwa と重複する曲があっても、トラックIDが同じなら山札では1枚に
+# まとまるので気にしなくてよい。
+title,artist,year,tags
+鉄腕アトム,上高田少年合唱団,1963,anime|60s
+ゲゲゲの鬼太郎,熊倉一雄,1968,anime|60s
+マジンガーZ,水木一郎,1972,anime|70s
+科学忍者隊ガッチャマン,子門真人,1972,anime|70s
+アルプスの少女ハイジ,伊集加代子,1974,anime|70s
+宇宙戦艦ヤマト,ささきいさお,1974,anime|70s
+秘密戦隊ゴレンジャー,ささきいさお,1975,anime|70s
+キャンディ・キャンディ,堀江美都子,1976,anime|70s
+ガンダーラ,ゴダイゴ,1978,anime|70s
+翔べ! ガンダム,池田鴻,1979,anime|70s
+ドラえもんのうた,大杉久美子,1979,anime|70s
+炎のたからもの,ボビー・コールドウェル,1979,anime|70s
+愛をとりもどせ!!,クリスタルキング,1984,anime|80s
+北斗の拳 TOUGH BOY,TOM★CAT,1987,anime|80s
+アンパンマンのマーチ,ドリーミング,1988,anime|80s
+Get Wild,TM NETWORK,1987,anime|80s
+ムーンライト伝説,DALI,1992,anime|90s
+勇気100%,光GENJI,1993,anime|90s
+そばかす,JUDY AND MARY,1996,anime|90s
+名探偵コナン メイン・テーマ,大野克夫,1996,anime|90s
+謎,小松未歩,1997,anime|90s
+魂のルフラン,高橋洋子,1997,anime|90s
+めざせポケモンマスター,松本梨香,1997,anime|90s
+Butter-Fly,和田光司,1999,anime|90s
+secret base ～君がくれたもの～,ZONE,2001,anime|00s
+創聖のアクエリオン,AKINO,2005,anime|00s
+God knows...,平野綾,2006,anime|00s
+ハレ晴レユカイ,平野綾,2006,anime|00s
+星間飛行,中島愛,2008,anime|00s
+ライオン,May'n×中島愛,2008,anime|00s
+only my railgun,fripSide,2009,anime|00s
+Don't say "lazy",桜高軽音部,2009,anime|00s
+oath sign,LiSA,2011,anime|10s
+紅蓮の弓矢,Linked Horizon,2013,anime|10s
+unravel,TK from 凛として時雨,2014,anime|10s
+Rising Hope,LiSA,2014,anime|10s
+シュガーソングとビターステップ,UNISON SQUARE GARDEN,2015,anime|10s
+Sincerely,TRUE,2018,anime|10s

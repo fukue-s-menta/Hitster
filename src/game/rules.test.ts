@@ -11,60 +11,142 @@ import {
   playableWith,
   resolveStealDeclarations,
   satisfiesClaim,
+  spanOf,
+  spansOf,
   stealWinner,
-  yearsOf,
+  formatRelease,
 } from './rules';
-import { makeIndex, makeTracks } from './testUtils';
+import { makeIndex, makeTracks, ym, yr, yrs } from './testUtils';
 import type { Track } from './types';
 
-describe('isPlacementCorrect', () => {
+describe('isPlacementCorrect（年精度）', () => {
   it('空のタイムラインはスロット0のみ正解', () => {
-    expect(isPlacementCorrect([], 0, 1990)).toBe(true);
-    expect(isPlacementCorrect([], 1, 1990)).toBe(false);
-    expect(isPlacementCorrect([], -1, 1990)).toBe(false);
+    expect(isPlacementCorrect([], 0, yr(1990))).toBe(true);
+    expect(isPlacementCorrect([], 1, yr(1990))).toBe(false);
+    expect(isPlacementCorrect([], -1, yr(1990))).toBe(false);
   });
 
   it('先頭・末尾・間を正しく判定する', () => {
-    const Y = [1980, 1990, 2000];
-    expect(isPlacementCorrect(Y, 0, 1970)).toBe(true);
-    expect(isPlacementCorrect(Y, 0, 1985)).toBe(false);
-    expect(isPlacementCorrect(Y, 1, 1985)).toBe(true);
-    expect(isPlacementCorrect(Y, 2, 1985)).toBe(false);
-    expect(isPlacementCorrect(Y, 3, 2010)).toBe(true);
-    expect(isPlacementCorrect(Y, 3, 1995)).toBe(false);
+    const Y = yrs(1980, 1990, 2000);
+    expect(isPlacementCorrect(Y, 0, yr(1970))).toBe(true);
+    expect(isPlacementCorrect(Y, 0, yr(1985))).toBe(false);
+    expect(isPlacementCorrect(Y, 1, yr(1985))).toBe(true);
+    expect(isPlacementCorrect(Y, 2, yr(1985))).toBe(false);
+    expect(isPlacementCorrect(Y, 3, yr(2010))).toBe(true);
+    expect(isPlacementCorrect(Y, 3, yr(1995))).toBe(false);
   });
 
-  it('境界の等号を含む（同年はどの順でもよい）', () => {
-    const Y = [1980, 1990, 2000];
-    // 1990 は 1980 の後ろ（スロット1）でも 1990 の後ろ（スロット2）でも正解
-    expect(isPlacementCorrect(Y, 1, 1990)).toBe(true);
-    expect(isPlacementCorrect(Y, 2, 1990)).toBe(true);
-    expect(isPlacementCorrect(Y, 0, 1990)).toBe(false);
-    expect(isPlacementCorrect(Y, 3, 1990)).toBe(false);
+  it('同じ年はどの順でもよい', () => {
+    const Y = yrs(1980, 1990, 2000);
+    expect(isPlacementCorrect(Y, 1, yr(1990))).toBe(true);
+    expect(isPlacementCorrect(Y, 2, yr(1990))).toBe(true);
+    expect(isPlacementCorrect(Y, 0, yr(1990))).toBe(false);
+    expect(isPlacementCorrect(Y, 3, yr(1990))).toBe(false);
   });
 
   it('同年カードが連続していても全ての間が正解になる', () => {
-    const Y = [1980, 1990, 1990, 1990, 2000];
-    expect(correctSlots(Y, 1990)).toEqual([1, 2, 3, 4]);
+    expect(correctSlots(yrs(1980, 1990, 1990, 1990, 2000), yr(1990))).toEqual([1, 2, 3, 4]);
+  });
+});
+
+describe('isPlacementCorrect（月精度）', () => {
+  it('同じ年でも月が分かっていれば順序が確定する', () => {
+    const S = [ym(2023, 3), ym(2023, 9)];
+    expect(isPlacementCorrect(S, 1, ym(2023, 6))).toBe(true);
+    expect(isPlacementCorrect(S, 0, ym(2023, 6))).toBe(false);
+    expect(isPlacementCorrect(S, 2, ym(2023, 6))).toBe(false);
+  });
+
+  it('同じ年月ならどの順でもよい', () => {
+    const S = [ym(2023, 3), ym(2023, 9)];
+    expect(correctSlots(S, ym(2023, 3))).toEqual([0, 1]);
+  });
+
+  it('年をまたぐ比較も月で正しく効く', () => {
+    const S = [ym(2022, 11), ym(2023, 2)];
+    expect(isPlacementCorrect(S, 1, ym(2022, 12))).toBe(true);
+    expect(isPlacementCorrect(S, 1, ym(2023, 5))).toBe(false);
+  });
+});
+
+describe('isPlacementCorrect（精度が混ざる場合）', () => {
+  // 年しか分からないカードは「その年のどこか」。月の分かるカードとの前後は
+  // 決められないので、どちらに置いても正解になる。
+  it('年だけのカードと同年の月付きカードは入れ替え自由', () => {
+    expect(correctSlots([yr(1985)], ym(1985, 6))).toEqual([0, 1]);
+    expect(correctSlots([ym(1985, 6)], yr(1985))).toEqual([0, 1]);
+  });
+
+  it('年が違えば精度が混ざっても順序は確定する', () => {
+    const S = [yr(1980), ym(1990, 5)];
+    expect(isPlacementCorrect(S, 1, yr(1985))).toBe(true);
+    expect(isPlacementCorrect(S, 0, yr(1985))).toBe(false);
+    expect(isPlacementCorrect(S, 2, yr(1985))).toBe(false);
+  });
+
+  it('年だけのカードを挟んだ月付き同士は、その年内で自由になる', () => {
+    const S = [ym(2020, 3), yr(2020), ym(2020, 9)];
+    // 2020年のどこか、というカードが間にあるので 2020-06 はどこにでも入る
+    expect(correctSlots(S, ym(2020, 6))).toEqual([1, 2]);
+  });
+});
+
+describe('spanOf / formatRelease', () => {
+  const base = {
+    id: 'x',
+    title: 't',
+    artist: 'a',
+    yearSource: 'manual' as const,
+    yearConfidence: 'high' as const,
+    sources: {},
+  };
+
+  it('年だけならその年の幅を持つ', () => {
+    expect(spanOf({ ...base, year: 1985 })).toEqual({ min: 1985 * 12, max: 1985 * 12 + 11 });
+  });
+
+  it('月が分かれば幅ゼロ', () => {
+    const s = spanOf({ ...base, year: 2023, releaseDate: '2023-04' });
+    expect(s).toEqual({ min: 2023 * 12 + 3, max: 2023 * 12 + 3 });
+  });
+
+  it('日付まであっても月として扱う', () => {
+    expect(spanOf({ ...base, year: 2023, releaseDate: '2023-04-21' })).toEqual(
+      spanOf({ ...base, year: 2023, releaseDate: '2023-04' }),
+    );
+  });
+
+  it('壊れた releaseDate は年だけとして扱う', () => {
+    expect(spanOf({ ...base, year: 2023, releaseDate: '2023' })).toEqual(
+      spanOf({ ...base, year: 2023 }),
+    );
+    expect(spanOf({ ...base, year: 2023, releaseDate: '2023-13' })).toEqual(
+      spanOf({ ...base, year: 2023 }),
+    );
+  });
+
+  it('表示は年、または年月', () => {
+    expect(formatRelease({ ...base, year: 1985 })).toBe('1985');
+    expect(formatRelease({ ...base, year: 2023, releaseDate: '2023-04' })).toBe('2023年4月');
   });
 });
 
 describe('correctSlots', () => {
   it('通常は1つだけ正解', () => {
-    expect(correctSlots([1980, 2000], 1990)).toEqual([1]);
+    expect(correctSlots(yrs(1980, 2000), yr(1990))).toEqual([1]);
   });
   it('同年が1つあれば2スロットが正解', () => {
-    expect(correctSlots([1980, 1990, 2000], 1990)).toEqual([1, 2]);
+    expect(correctSlots(yrs(1980, 1990, 2000), yr(1990))).toEqual([1, 2]);
   });
   it('先頭より古い年は0のみ', () => {
-    expect(correctSlots([1980, 2000], 1970)).toEqual([0]);
+    expect(correctSlots(yrs(1980, 2000), yr(1970))).toEqual([0]);
   });
   it('空タイムラインは常に[0]', () => {
-    expect(correctSlots([], 1999)).toEqual([0]);
+    expect(correctSlots([], yr(1999))).toEqual([0]);
   });
 });
 
-describe('insertSorted / insertAt / yearsOf', () => {
+describe('insertSorted / insertAt / spansOf', () => {
   const tracks = makeTracks([1980, 1990, 2000, 1990]);
   const index = makeIndex(tracks);
   const ids = tracks.map((t) => t.id);
@@ -72,14 +154,14 @@ describe('insertSorted / insertAt / yearsOf', () => {
   it('昇順を保って挿入する', () => {
     const tl = [ids[0]!, ids[2]!]; // 1980, 2000
     const next = insertSorted(tl, ids[1]!, index); // 1990
-    expect(yearsOf(next, index)).toEqual([1980, 1990, 2000]);
+    expect(spansOf(next, index)).toEqual(yrs(1980, 1990, 2000));
   });
 
   it('同年は後ろ側に入る', () => {
     const tl = [ids[0]!, ids[1]!, ids[2]!]; // 1980,1990,2000
     const next = insertSorted(tl, ids[3]!, index); // 1990 (2枚目)
     expect(next[2]).toBe(ids[3]);
-    expect(yearsOf(next, index)).toEqual([1980, 1990, 1990, 2000]);
+    expect(spansOf(next, index)).toEqual(yrs(1980, 1990, 1990, 2000));
   });
 
   it('insertAt は指定位置に入れる', () => {
@@ -88,7 +170,7 @@ describe('insertSorted / insertAt / yearsOf', () => {
   });
 
   it('未知のIDは例外', () => {
-    expect(() => yearsOf(['nope'], index)).toThrow(/unknown track id/);
+    expect(() => spansOf(['nope'], index)).toThrow(/unknown track id/);
   });
 });
 

@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react';
+import { releaseMonth } from '../../game/rules';
 import type { Track } from '../../game/types';
 
 /**
@@ -52,6 +53,7 @@ export function TrackCard({
   const cls = ['card', `card--${size}`, highlight ? 'card--new' : '', track.artworkUrl ? '' : 'card--noart']
     .filter(Boolean)
     .join(' ');
+  const month = releaseMonth(track);
 
   return (
     <div className={cls} style={hueStyle(track.year)}>
@@ -63,7 +65,10 @@ export function TrackCard({
         />
       )}
       <div className="card__body">
-        <span className="card__year">{track.year}</span>
+        <span className="card__year">
+          {track.year}
+          {month != null && <span className="card__month">.{month}</span>}
+        </span>
         <span className="card__title">{track.title}</span>
         <span className="card__artist">{track.artist}</span>
       </div>

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-import { modeRules, needsDeclaration } from '../../../game/rules';
+import { formatRelease, modeRules, needsDeclaration, releaseMonth } from '../../../game/rules';
 import { FlipCard } from '../../components/Card';
 import { sfx } from '../../../playback/sfx';
 import type { Declaration, GameState, Track, TrackIndex } from '../../../game/types';
@@ -128,8 +128,10 @@ export function RevealPanel({
               aria-pressed={decl.year}
               onClick={() => toggle('year')}
             >
-              <span className="choice__label">発売年も言えた</span>
-              <span className="choice__desc">{track.year}年</span>
+              <span className="choice__label">
+                {releaseMonth(track) == null ? '発売年も言えた' : '発売年月も言えた'}
+              </span>
+              <span className="choice__desc">{formatRelease(track)}</span>
             </button>
           )}
           <p className="muted">

@@ -83,59 +83,104 @@ export function earnsToken(mode: GameMode, d: Declaration): boolean {
 // 配置の正誤判定（§5.2）
 // ---------------------------------------------------------------------------
 
-/** タイムライン（トラックID列）を年の配列に変換する。 */
-export function yearsOf(timeline: readonly string[], index: TrackIndex): number[] {
+/**
+ * カードが取りうる時期の範囲。単位は「西暦0年1月からの通し月数」。
+ *
+ * 年しか分からない曲は、その年の1月〜12月のどこか、という幅のある区間になる。
+ * 発売月まで分かっている曲は幅ゼロの区間になる。こうしておくと、精度の違う
+ * カードが同じ盤面に並んでも矛盾なく比較できる。
+ */
+export interface Span {
+  min: number;
+  max: number;
+}
+
+const MONTHS = 12;
+
+/** "2023-04" / "2023-04-21" から月を取る。年だけなら null。 */
+function monthOf(releaseDate: string | undefined): number | null {
+  if (!releaseDate) return null;
+  const m = /^\d{4}-(\d{2})/.exec(releaseDate);
+  if (!m) return null;
+  const month = Number(m[1]);
+  return month >= 1 && month <= MONTHS ? month : null;
+}
+
+export function spanOf(track: Track): Span {
+  const base = track.year * MONTHS;
+  const month = monthOf(track.releaseDate);
+  return month == null
+    ? { min: base, max: base + MONTHS - 1 }
+    : { min: base + month - 1, max: base + month - 1 };
+}
+
+/** 分かっていれば発売月(1-12)、分からなければ null。表示の出し分けに使う。 */
+export function releaseMonth(track: Track): number | null {
+  return monthOf(track.releaseDate);
+}
+
+/** 表示用。"1985" または "2023年4月"。 */
+export function formatRelease(track: Track): string {
+  const month = monthOf(track.releaseDate);
+  return month == null ? String(track.year) : `${track.year}年${month}月`;
+}
+
+/** タイムライン（トラックID列）を区間の配列に変換する。 */
+export function spansOf(timeline: readonly string[], index: TrackIndex): Span[] {
   return timeline.map((id) => {
     const t = index.get(id);
     if (!t) throw new Error(`unknown track id: ${id}`);
-    return t.year;
+    return spanOf(t);
   });
 }
 
 /**
- * 年配列 Y のスロット i に年 y を挿入したとき正しいか。
+ * 区間列 S のスロット i に区間 s を挿入したとき正しいか。
  *
- *   正解 ⟺ (i === 0 または Y[i-1] <= y) かつ (i === n または y <= Y[i])
+ *   正解 ⟺ (i === 0 または S[i-1].min <= s.max) かつ (i === n または s.min <= S[i].max)
  *
- * 等号を含めるのが肝心。「同じ年の曲は月日に関係なくどの順番でもよい」ため、
- * 同年カードが既にある場合は複数のスロットが同時に正解になる。
+ * 「左隣以降であることがあり得る」かつ「右隣以前であることがあり得る」なら正解、
+ * という判定。順序が確定できない組み合わせは、どちらに置いても正解になる。
+ *
+ * 年精度だけの盤面では min === max === 年 なので、これは公式ルールの
+ * 「同じ年の曲は月日に関係なくどの順番でもよい」と完全に一致する。等号を含める
+ * ことが肝心なのも同じ。月精度が混ざると、同年でも月が分かっている曲同士は
+ * 順序が確定し、年しか分からない曲との間だけが入れ替え自由になる。
  */
-export function isPlacementCorrect(years: readonly number[], slotIndex: number, y: number): boolean {
-  const n = years.length;
+export function isPlacementCorrect(
+  spans: readonly Span[],
+  slotIndex: number,
+  span: Span,
+): boolean {
+  const n = spans.length;
   if (slotIndex < 0 || slotIndex > n) return false;
-  const before = slotIndex === 0 ? -Infinity : (years[slotIndex - 1] as number);
-  const after = slotIndex === n ? Infinity : (years[slotIndex] as number);
-  return before <= y && y <= after;
+  const before = slotIndex === 0 ? null : (spans[slotIndex - 1] as Span);
+  const after = slotIndex === n ? null : (spans[slotIndex] as Span);
+  if (before && before.min > span.max) return false;
+  if (after && span.min > after.max) return false;
+  return true;
 }
 
 /** 正解となるスロットを全て返す。 */
-export function correctSlots(years: readonly number[], y: number): number[] {
+export function correctSlots(spans: readonly Span[], span: Span): number[] {
   const out: number[] = [];
-  for (let i = 0; i <= years.length; i++) {
-    if (isPlacementCorrect(years, i, y)) out.push(i);
+  for (let i = 0; i <= spans.length; i++) {
+    if (isPlacementCorrect(spans, i, span)) out.push(i);
   }
   return out;
 }
 
 /**
- * 年の昇順を保ってタイムラインに挿入する。
- * 同年の場合は末尾側（後ろ）に入れる。トークン3枚での無条件獲得や
- * 正解時の確定配置に使う。
+ * 矛盾しない位置に挿入する。入れられる位置が複数あるときは最も後ろを選ぶ
+ * （同年カードは既存の後ろに入る、という従来の挙動を保つ）。
+ * トークン3枚での無条件獲得や、スティール成功時の確定配置に使う。
  */
 export function insertSorted(timeline: readonly string[], trackId: string, index: TrackIndex): string[] {
   const track = index.get(trackId);
   if (!track) throw new Error(`unknown track id: ${trackId}`);
-  const years = yearsOf(timeline, index);
-  let i = years.length;
-  for (let k = 0; k < years.length; k++) {
-    if ((years[k] as number) > track.year) {
-      i = k;
-      break;
-    }
-  }
-  const next = timeline.slice();
-  next.splice(i, 0, trackId);
-  return next;
+  const slots = correctSlots(spansOf(timeline, index), spanOf(track));
+  const at = slots.length > 0 ? (slots[slots.length - 1] as number) : timeline.length;
+  return insertAt(timeline, trackId, at);
 }
 
 /** 指定スロットに挿入する（正解確定後の実配置に使う）。 */

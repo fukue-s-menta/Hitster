@@ -16,8 +16,9 @@ import {
   modeRules,
   resolveStealDeclarations,
   satisfiesClaim,
+  spanOf,
+  spansOf,
   stealWinner,
-  yearsOf,
 } from './rules';
 import {
   SCHEMA_VERSION,
@@ -161,7 +162,7 @@ export function prospectiveRecipient(state: GameState, index: TrackIndex): Playe
   if (turn.currentTrackId == null || turn.placementIndex == null) return null;
   const track = index.get(turn.currentTrackId);
   if (!track) return null;
-  const correct = correctSlots(yearsOf(activeTimeline(state), index), track.year);
+  const correct = correctSlots(spansOf(activeTimeline(state), index), spanOf(track));
   if (correct.includes(turn.placementIndex)) return activePlayer(state);
   const { accepted } = resolveStealDeclarations(turn.steals);
   const winner = stealWinner(accepted, correct);
@@ -380,7 +381,7 @@ function resolve(state: GameState, declaration: Declaration, index: TrackIndex):
 
   const rules = modeRules(config.mode);
   const timeline = activeTimeline(state);
-  const correct = correctSlots(yearsOf(timeline, index), track.year);
+  const correct = correctSlots(spansOf(timeline, index), spanOf(track));
   const placementCorrect = correct.includes(turn.placementIndex);
 
   const outcome: TurnOutcome = {

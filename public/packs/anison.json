@@ -1,0 +1,509 @@
+{
+  "id": "anison",
+  "name": "アニメソング",
+  "locale": "ja-JP",
+  "version": "2026-07-25",
+  "yearRange": [
+    1963,
+    2018
+  ],
+  "theme": {
+    "hue": 8
+  },
+  "tracks": [
+    {
+      "id": "seed:313955e3",
+      "title": "鉄腕アトム",
+      "artist": "上高田少年合唱団",
+      "year": 1963,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "60s"
+      ]
+    },
+    {
+      "id": "seed:e7a6ef26",
+      "title": "ゲゲゲの鬼太郎",
+      "artist": "熊倉一雄",
+      "year": 1968,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "60s"
+      ]
+    },
+    {
+      "id": "seed:657c7de5",
+      "title": "科学忍者隊ガッチャマン",
+      "artist": "子門真人",
+      "year": 1972,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:77f23548",
+      "title": "マジンガーZ",
+      "artist": "水木一郎",
+      "year": 1972,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:c932c81f",
+      "title": "宇宙戦艦ヤマト",
+      "artist": "ささきいさお",
+      "year": 1974,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:c3739802",
+      "title": "アルプスの少女ハイジ",
+      "artist": "伊集加代子",
+      "year": 1974,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:7589214d",
+      "title": "秘密戦隊ゴレンジャー",
+      "artist": "ささきいさお",
+      "year": 1975,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:1d5faef9",
+      "title": "キャンディ・キャンディ",
+      "artist": "堀江美都子",
+      "year": 1976,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:e2e8546b",
+      "title": "ガンダーラ",
+      "artist": "ゴダイゴ",
+      "year": 1978,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:091babe0",
+      "title": "炎のたからもの",
+      "artist": "ボビー・コールドウェル",
+      "year": 1979,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:b704d9de",
+      "title": "ドラえもんのうた",
+      "artist": "大杉久美子",
+      "year": 1979,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:1fbb94fc",
+      "title": "翔べ! ガンダム",
+      "artist": "池田鴻",
+      "year": 1979,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:45968658",
+      "title": "愛をとりもどせ!!",
+      "artist": "クリスタルキング",
+      "year": 1984,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:49786f62",
+      "title": "Get Wild",
+      "artist": "TM NETWORK",
+      "year": 1987,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:e74ada08",
+      "title": "北斗の拳 TOUGH BOY",
+      "artist": "TOM★CAT",
+      "year": 1987,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:51e1b595",
+      "title": "アンパンマンのマーチ",
+      "artist": "ドリーミング",
+      "year": 1988,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:23ce9b1e",
+      "title": "ムーンライト伝説",
+      "artist": "DALI",
+      "year": 1992,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:ceff6f27",
+      "title": "勇気100%",
+      "artist": "光GENJI",
+      "year": 1993,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:499fc754",
+      "title": "そばかす",
+      "artist": "JUDY AND MARY",
+      "year": 1996,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:aeb5346e",
+      "title": "名探偵コナン メイン・テーマ",
+      "artist": "大野克夫",
+      "year": 1996,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:9924f565",
+      "title": "魂のルフラン",
+      "artist": "高橋洋子",
+      "year": 1997,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:da269c39",
+      "title": "謎",
+      "artist": "小松未歩",
+      "year": 1997,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:20ba43d3",
+      "title": "めざせポケモンマスター",
+      "artist": "松本梨香",
+      "year": 1997,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:79c1711b",
+      "title": "Butter-Fly",
+      "artist": "和田光司",
+      "year": 1999,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:3edb153f",
+      "title": "secret base ～君がくれたもの～",
+      "artist": "ZONE",
+      "year": 2001,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:6b019d9c",
+      "title": "創聖のアクエリオン",
+      "artist": "AKINO",
+      "year": 2005,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:652a2004",
+      "title": "God knows...",
+      "artist": "平野綾",
+      "year": 2006,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:46009a74",
+      "title": "ハレ晴レユカイ",
+      "artist": "平野綾",
+      "year": 2006,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:3cc5189d",
+      "title": "ライオン",
+      "artist": "May'n×中島愛",
+      "year": 2008,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:bbb321be",
+      "title": "星間飛行",
+      "artist": "中島愛",
+      "year": 2008,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:2b0c1c59",
+      "title": "only my railgun",
+      "artist": "fripSide",
+      "year": 2009,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:c637dbb3",
+      "title": "Don't say \"lazy\"",
+      "artist": "桜高軽音部",
+      "year": 2009,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:9e18c6b3",
+      "title": "oath sign",
+      "artist": "LiSA",
+      "year": 2011,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:6ad52a17",
+      "title": "紅蓮の弓矢",
+      "artist": "Linked Horizon",
+      "year": 2013,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:59170228",
+      "title": "Rising Hope",
+      "artist": "LiSA",
+      "year": 2014,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:900d6f93",
+      "title": "unravel",
+      "artist": "TK from 凛として時雨",
+      "year": 2014,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:79513a90",
+      "title": "シュガーソングとビターステップ",
+      "artist": "UNISON SQUARE GARDEN",
+      "year": 2015,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:b29412e3",
+      "title": "Sincerely",
+      "artist": "TRUE",
+      "year": 2018,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    }
+  ]
+}

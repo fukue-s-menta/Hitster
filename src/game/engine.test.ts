@@ -9,7 +9,7 @@ import {
   type Action,
 } from './engine';
 import { FULL_DECLARATION, NO_DECLARATION, makeIndex, makeTracks, testConfig } from './testUtils';
-import type { Declaration, GameMode, GameState } from './types';
+import type { Declaration, GameMode, GameState, Track } from './types';
 
 const YEARS = [1970, 1975, 1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 1990];
 const TRACKS = makeTracks(YEARS);
@@ -610,6 +610,60 @@ describe('勝利判定', () => {
     s = run(s, ...PLAY, place(1), resolveWith(NO_DECLARATION), { type: 'NEXT_TURN' });
     expect(s.turn.phase).toBe('finished');
     expect(s.winnerIds).toEqual(['p1']);
+  });
+});
+
+describe('月精度のパック', () => {
+  // 令和パックのように同年の曲が密集する場合、年だけでは当てずっぽうでも当たる。
+  // releaseDate に月まで入っていれば順序が確定する。
+  const REIWA: Track[] = [
+    { id: 'r1', title: 'A', artist: 'X', year: 2023, releaseDate: '2023-01', yearSource: 'manual', yearConfidence: 'high', sources: {} },
+    { id: 'r2', title: 'B', artist: 'X', year: 2023, releaseDate: '2023-06', yearSource: 'manual', yearConfidence: 'high', sources: {} },
+    { id: 'r3', title: 'C', artist: 'X', year: 2023, releaseDate: '2023-11', yearSource: 'manual', yearConfidence: 'high', sources: {} },
+    { id: 'r4', title: 'D', artist: 'X', year: 2023, yearSource: 'manual', yearConfidence: 'high', sources: {} },
+  ];
+  const RIDX = makeIndex(REIWA);
+
+  function reiwaGame(timeline: string[], current: string): GameState {
+    const base = createGame({
+      config: testConfig({ stealEnabled: false }),
+      playerNames: ['A', 'B'],
+      trackIds: REIWA.map((t) => t.id),
+      index: RIDX,
+    });
+    return {
+      ...base,
+      players: base.players.map((p, i) => ({ ...p, timeline: i === 0 ? timeline : [] })),
+      deck: REIWA.map((t) => t.id).filter((id) => id !== current),
+      turn: { ...base.turn, currentTrackId: current, phase: 'idle' },
+    };
+  }
+
+  const play = (s: GameState, ...a: Action[]) => a.reduce((x, y) => reduce(x, y, RIDX), s);
+
+  it('同じ年でも月が違えば置く位置は1つに決まる', () => {
+    const s0 = reiwaGame(['r1', 'r3'], 'r2'); // 1月 と 11月 の間に 6月
+    const ok = play(s0, ...PLAY, place(1), resolveWith(NO_DECLARATION));
+    expect(ok.outcome?.placementCorrect).toBe(true);
+    expect(ok.outcome?.correctSlots).toEqual([1]);
+
+    const ng = play(s0, ...PLAY, place(0), resolveWith(NO_DECLARATION));
+    expect(ng.outcome?.placementCorrect).toBe(false);
+  });
+
+  it('月の分からない曲は同年のどこに置いても正解になる', () => {
+    const s0 = reiwaGame(['r1', 'r3'], 'r4'); // 月不明の2023年
+    const s = play(s0, ...PLAY, place(0), resolveWith(NO_DECLARATION));
+    expect(s.outcome?.correctSlots).toEqual([0, 1, 2]);
+    expect(s.outcome?.placementCorrect).toBe(true);
+  });
+
+  it('月不明の曲が並びに入っていても、月の分かる曲の判定は壊れない', () => {
+    // [1月, 月不明, 11月] に 6月 を置く。月不明が緩衝になるので 1〜2 が正解。
+    const s0 = reiwaGame(['r1', 'r4', 'r3'], 'r2');
+    const s = play(s0, ...PLAY, place(1), resolveWith(NO_DECLARATION));
+    expect(s.outcome?.correctSlots).toEqual([1, 2]);
+    expect(s.outcome?.placementCorrect).toBe(true);
   });
 });
 
