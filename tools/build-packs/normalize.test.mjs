@@ -101,7 +101,7 @@ describe('pickYear', () => {
     expect(r.warnings[0]).toMatch(/MusicBrainz/);
   });
 
-  it('MusicBrainz を正とする', () => {
+  it('シードに年が無ければ MusicBrainz を使う', () => {
     const r = pickYear({ musicbrainzYear: 1975, itunesYear: 2011 });
     expect(r).toMatchObject({ year: 1975, yearSource: 'musicbrainz', yearConfidence: 'high' });
   });
@@ -111,10 +111,27 @@ describe('pickYear', () => {
     expect(r.warnings.join()).toMatch(/リマスター盤/);
   });
 
-  it('シードの年と食い違えば警告する', () => {
-    const r = pickYear({ musicbrainzYear: 1985, seedYear: 1986 });
-    expect(r.year).toBe(1985);
-    expect(r.warnings.join()).toMatch(/食い違/);
+  // MusicBrainz の recording 検索はベスト盤・再録音を引き当てることがあるため、
+  // 人間が書いたシードの年より優先させてはいけない（実測で31/168曲が壊れた）。
+  it('シードの年は MusicBrainz より優先される', () => {
+    const r = pickYear({ seedYear: 1983, musicbrainzYear: 2022 });
+    expect(r).toMatchObject({ year: 1983, yearSource: 'manual', yearConfidence: 'high' });
+  });
+
+  it('大きく食い違うときは別録音の可能性を警告する', () => {
+    expect(pickYear({ seedYear: 1983, musicbrainzYear: 2022 }).warnings.join()).toMatch(
+      /別録音・ベスト盤/,
+    );
+  });
+
+  it('僅差の食い違いは要確認として警告する', () => {
+    const r = pickYear({ seedYear: 1986, musicbrainzYear: 1985 });
+    expect(r.year).toBe(1986);
+    expect(r.warnings.join()).toMatch(/要確認/);
+  });
+
+  it('シードと MusicBrainz が一致すれば警告は出ない', () => {
+    expect(pickYear({ seedYear: 1990, musicbrainzYear: 1990 }).warnings).toEqual([]);
   });
 
   it('MusicBrainz が無ければシードCSVの年を使う', () => {
