@@ -12,6 +12,8 @@
   --info: #57a6ff;
   --radius: 14px;
   --tap: 44px;
+  /* 選択中のパックのアクセント色相。store が実行時に差し替える。 */
+  --pack-hue: 40;
   color-scheme: dark;
 }
 
@@ -81,6 +83,7 @@ a {
   gap: 8px;
   min-height: 52px;
   padding: 8px 0;
+  border-bottom: 2px solid hsl(var(--pack-hue) 70% 55% / 0.4);
 }
 
 .topbar__title {
@@ -289,6 +292,17 @@ input[type='range'] {
   display: block;
 }
 
+/* パック選択に色見本を出す */
+.pack-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 6px;
+  vertical-align: baseline;
+  background: hsl(var(--swatch-hue, 40) 70% 58%);
+}
+
 .choice__desc {
   display: block;
   font-size: 0.75rem;
@@ -298,14 +312,51 @@ input[type='range'] {
 
 /* ------------------------------------------------------------- timeline */
 
+/*
+ * 「年表」に見せるため、カードの下にレールを1本通す。background-attachment: local に
+ * すると背景の基準がスクロール内容側になるので、線が横スクロール全体に伸びる。
+ */
 .timeline {
   display: flex;
-  align-items: stretch;
+  align-items: flex-start;
   gap: 6px;
   overflow-x: auto;
-  padding: 8px 2px 14px;
+  padding: 8px 2px 26px;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
+  background-image: linear-gradient(var(--line), var(--line));
+  background-size: 100% 2px;
+  background-position: 0 calc(100% - 13px);
+  background-repeat: no-repeat;
+  background-attachment: local;
+}
+
+.tl-item {
+  --card-hue: 210;
+  position: relative;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* レールに刺さる目盛り。年代色をカードと共有する。 */
+.tl-item__tick {
+  width: 2px;
+  height: 12px;
+  margin-top: 2px;
+  background: hsl(var(--card-hue) 70% 60%);
+}
+
+.tl-item__tick::after {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin: 10px 0 0 -3px;
+  background: hsl(var(--card-hue) 75% 62%);
+  box-shadow: 0 0 0 3px var(--bg);
 }
 
 /* ---------------------------------------------------------------- cards */
@@ -450,7 +501,7 @@ input[type='range'] {
     repeating-linear-gradient(45deg, #1b1b26 0 7px, #171720 7px 14px),
     var(--bg-elev-2);
   border: 1px solid var(--line);
-  color: var(--accent);
+  color: hsl(var(--pack-hue) 80% 62%);
   box-shadow: 0 4px 10px rgb(0 0 0 / 0.45);
 }
 
@@ -572,6 +623,7 @@ input[type='range'] {
 
 .slot {
   flex: 0 0 auto;
+  align-self: flex-start;
   width: 44px;
   min-height: 168px;
   border-radius: 12px;

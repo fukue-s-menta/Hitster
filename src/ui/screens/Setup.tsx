@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 import { randomSeed } from '../../game/deck';
@@ -6,6 +6,7 @@ import { DEFAULT_TARGET_CARDS, modeRules } from '../../game/rules';
 import type { GameConfig, GameMode, ProviderId, StartMode } from '../../game/types';
 import { loadPackIndex, type PackSummary } from '../../packs/loader';
 import { PROVIDERS } from '../../playback/providers';
+import { isSfxEnabled, setSfxEnabled, sfx } from '../../playback/sfx';
 import { useStore } from '../../store';
 import { Notice, Shell } from '../components/Shell';
 
@@ -33,6 +34,8 @@ export function Setup() {
   const [revealDelaySec, setRevealDelaySec] = useState(3);
   const [tokensEnabled, setTokensEnabled] = useState(true);
   const [stealEnabled, setStealEnabled] = useState(true);
+  // 効果音はゲームのルールではなく端末の好みなので、config ではなく localStorage に持つ
+  const [sfxOn, setSfxOn] = useState(isSfxEnabled);
 
   const [packs, setPacks] = useState<PackSummary[] | null>(null);
   const [packError, setPackError] = useState<string | null>(null);
@@ -188,7 +191,13 @@ export function Setup() {
               )
             }
           >
-            <span className="choice__label">{p.name}</span>
+            <span className="choice__label">
+              <span
+                className="pack-swatch"
+                style={{ '--swatch-hue': p.theme?.hue ?? 40 } as CSSProperties}
+              />
+              {p.name}
+            </span>
             <span className="choice__desc">
               {p.trackCount}曲 / {p.yearRange[0]}–{p.yearRange[1]} /{' '}
               {p.providers.length > 0 ? `音源: ${p.providers.join(', ')}` : '音源URLなし（手動再生向け）'}
@@ -274,6 +283,23 @@ export function Setup() {
             />
           </div>
         )}
+
+        <button
+          type="button"
+          className="choice__item"
+          aria-pressed={sfxOn}
+          onClick={() => {
+            const next = !sfxOn;
+            setSfxOn(next);
+            setSfxEnabled(next);
+            if (next) sfx.correct();
+          }}
+        >
+          <span className="choice__label">効果音: {sfxOn ? 'あり' : 'なし'}</span>
+          <span className="choice__desc">
+            正解・不正解・カウントダウンで音が鳴ります。曲の再生とは別の音量です。
+          </span>
+        </button>
 
         <button
           type="button"

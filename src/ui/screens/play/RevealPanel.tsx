@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 
 import { modeRules, needsDeclaration } from '../../../game/rules';
 import { FlipCard } from '../../components/Card';
+import { sfx } from '../../../playback/sfx';
 import type { Declaration, GameState, Track, TrackIndex } from '../../../game/types';
 import { Timeline } from '../../components/Timeline';
 import { Notice } from '../../components/Shell';
@@ -39,9 +40,20 @@ export function RevealPanel({
   const [flipped, setFlipped] = useState(false);
   useEffect(() => {
     setFlipped(false);
-    const t = window.setTimeout(() => setFlipped(true), 250);
-    return () => window.clearTimeout(t);
-  }, [track.id]);
+    const flip = window.setTimeout(() => {
+      setFlipped(true);
+      sfx.flip();
+    }, 250);
+    // めくり終わりに合わせて正誤を鳴らす
+    const verdict = window.setTimeout(() => {
+      if (placementCorrect) sfx.correct();
+      else sfx.wrong();
+    }, 900);
+    return () => {
+      window.clearTimeout(flip);
+      window.clearTimeout(verdict);
+    };
+  }, [track.id, placementCorrect]);
 
   const toggle = (k: keyof Declaration) => setDecl((d) => ({ ...d, [k]: !d[k] }));
 

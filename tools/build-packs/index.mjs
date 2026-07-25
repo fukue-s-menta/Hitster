@@ -15,7 +15,7 @@
  * 出力: <out>/<id>.json と <out>/<id>.report.md
  */
 
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -58,11 +58,11 @@ function readFileSyncHelp() {
 
 /** CSV 先頭のコメント行 `# name: ...` からパックのメタ情報を読む。 */
 function readMeta(text, fallbackId) {
-  const meta = { id: fallbackId, name: fallbackId, locale: 'ja-JP' };
+  const meta = { id: fallbackId, name: fallbackId, locale: 'ja-JP', themeHue: null };
   for (const line of text.split(/\r?\n/)) {
     if (!line.startsWith('#')) break;
-    const m = /^#\s*(id|name|locale)\s*:\s*(.+?)\s*$/.exec(line);
-    if (m) meta[m[1]] = m[2];
+    const m = /^#\s*(id|name|locale|theme-hue)\s*:\s*(.+?)\s*$/.exec(line);
+    if (m) meta[m[1] === 'theme-hue' ? 'themeHue' : m[1]] = m[2];
   }
   return meta;
 }
@@ -220,9 +220,11 @@ async function buildOne(seedPath, args, overrides) {
     name: meta.name,
     locale: meta.locale,
     version: new Date().toISOString().slice(0, 10),
+    themeHue: meta.themeHue == null ? null : Number(meta.themeHue),
     tracks: deduped,
   });
 
+  await mkdir(args.out, { recursive: true });
   const outJson = path.join(args.out, `${pack.id}.json`);
   const outReport = path.join(args.out, `${pack.id}.report.md`);
   await writeFile(outJson, `${JSON.stringify(pack, null, 2)}\n`, 'utf8');
@@ -267,6 +269,7 @@ async function main() {
           locale: p.locale,
           version: p.version,
           yearRange: p.yearRange,
+          theme: p.theme,
           trackCount: p.tracks.length,
           providers: ['preview', 'youtube', 'spotify', 'appleMusic'].filter((k) =>
             p.tracks.some((t) => t.sources[k]),

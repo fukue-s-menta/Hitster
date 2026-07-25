@@ -14,7 +14,10 @@
       "providers": [
         "preview",
         "appleMusic"
-      ]
+      ],
+      "theme": {
+        "hue": 81
+      }
     }
   ]
 }

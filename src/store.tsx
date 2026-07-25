@@ -12,7 +12,7 @@ import {
 import { createGame, reduce, type Action } from './game/engine';
 import { HISTORY_LIMIT, clearGame, loadGame, saveGame } from './game/persist';
 import type { GameConfig, GameState, Track, TrackIndex } from './game/types';
-import { buildIndex, loadPacks, playableTrackIds } from './packs/loader';
+import { applyPackTheme, buildIndex, loadPacks, playableTrackIds } from './packs/loader';
 
 interface StoreValue {
   game: GameState | null;
@@ -63,6 +63,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
           clearGame();
           setError('保存されたゲームのパックが更新されています。新しく始めてください。');
         } else {
+          applyPackTheme(packs);
           setIndex(idx);
           setGame(saved.game);
           setHistory(saved.history);
@@ -111,6 +112,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       const idx = buildIndex(packs);
       const ids = playableTrackIds(idx, config.provider);
       const next = createGame({ config, playerNames, trackIds: ids, index: idx });
+      applyPackTheme(packs);
       setIndex(idx);
       setHistory([]);
       setGame(next);
@@ -124,6 +126,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const abandon = useCallback(() => {
+    applyPackTheme([]);
     clearGame();
     setGame(null);
     setHistory([]);

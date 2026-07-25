@@ -41,12 +41,18 @@ export interface Track {
   tags?: string[];
 }
 
+export interface PackTheme {
+  /** アクセントの色相 (0-359)。パックごとの見分けに使う。 */
+  hue: number;
+}
+
 export interface Pack {
   id: string;
   name: string;
   locale: string;
   version: string;
   yearRange: [number, number];
+  theme?: PackTheme;
   tracks: Track[];
 }
 

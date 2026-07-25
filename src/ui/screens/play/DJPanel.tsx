@@ -1,9 +1,12 @@
+import { useEffect, useRef } from 'react';
+
 import { FREE_CARD_COST, SKIP_COST, modeRules } from '../../../game/rules';
 import type { GameState } from '../../../game/types';
 import type { Playback } from '../../../playback/usePlayback';
 import { providerInfo } from '../../../playback/providers';
 import type { FaceDownSupport } from '../../../playback/useFaceDown';
 import { Notice } from '../../components/Shell';
+import { sfx } from '../../../playback/sfx';
 
 export interface DJPanelProps {
   game: GameState;
@@ -40,6 +43,22 @@ export function DJPanel({
 }: DJPanelProps) {
   const { config } = game;
   const info = providerInfo(config.provider);
+
+  // カウントダウンの秒が変わるたびに刻む。0 になる瞬間だけ音を変える。
+  const lastCount = useRef<number | null>(null);
+  useEffect(() => {
+    if (playback.status !== 'countdown') {
+      lastCount.current = null;
+      return;
+    }
+    if (lastCount.current === playback.countdown) return;
+    lastCount.current = playback.countdown;
+    if (playback.countdown > 0) sfx.tick();
+  }, [playback.status, playback.countdown]);
+
+  useEffect(() => {
+    if (playback.status === 'playing') sfx.go();
+  }, [playback.status]);
   const rules = modeRules(config.mode);
   const idle = playback.status === 'idle';
   const counting = playback.status === 'countdown';

@@ -3,6 +3,7 @@ import {
   bestMatch,
   buildPack,
   decadeHistogram,
+  packHue,
   normalizeKey,
   parseCsv,
   parseSeedCsv,
@@ -180,5 +181,26 @@ describe('レポート', () => {
     const pack = buildPack({ id: 'x', name: 'X', locale: 'ja-JP', version: '2026-07-25', tracks });
     expect(pack.yearRange).toEqual([1982, 1995]);
     expect(pack.tracks[0].year).toBe(1982);
+  });
+
+  it('パックの色相はIDから決まり、再実行しても変わらない', () => {
+    expect(packHue('jpop-showa-reiwa')).toBe(packHue('jpop-showa-reiwa'));
+    expect(packHue('anison')).not.toBe(packHue('jpop-showa-reiwa'));
+    for (const id of ['a', 'anison', 'jpop-showa-reiwa', 'reiwa']) {
+      expect(packHue(id)).toBeGreaterThanOrEqual(0);
+      expect(packHue(id)).toBeLessThan(360);
+    }
+  });
+
+  it('theme-hue を明示すればそれが使われる', () => {
+    const pack = buildPack({
+      id: 'x',
+      name: 'X',
+      locale: 'ja-JP',
+      version: '2026-07-25',
+      themeHue: 280,
+      tracks,
+    });
+    expect(pack.theme).toEqual({ hue: 280 });
   });
 });

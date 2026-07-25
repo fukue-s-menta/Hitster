@@ -1,4 +1,4 @@
-import type { Pack, ProviderId, Track, TrackIndex } from '../game/types';
+import type { Pack, PackTheme, ProviderId, Track, TrackIndex } from '../game/types';
 import { playableWith } from '../game/rules';
 
 export interface PackSummary {
@@ -9,6 +9,7 @@ export interface PackSummary {
   yearRange: [number, number];
   trackCount: number;
   providers: string[];
+  theme?: PackTheme;
 }
 
 export interface PackIndexFile {
@@ -45,6 +46,17 @@ export function loadPack(id: string): Promise<Pack> {
 
 export async function loadPacks(ids: readonly string[]): Promise<Pack[]> {
   return Promise.all(ids.map(loadPack));
+}
+
+/**
+ * パックのアクセント色を CSS 変数に反映する。複数選んだ場合は先頭のパックを採用する。
+ * 色相だけを渡し、明度・彩度は CSS 側で固定しているのでコントラストは崩れない。
+ */
+export function applyPackTheme(packs: readonly Pack[]): void {
+  const hue = packs[0]?.theme?.hue;
+  const root = document.documentElement;
+  if (hue == null) root.style.removeProperty('--pack-hue');
+  else root.style.setProperty('--pack-hue', String(hue));
 }
 
 export function buildIndex(packs: readonly Pack[]): TrackIndex {

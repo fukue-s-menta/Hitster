@@ -1,6 +1,6 @@
-import { Fragment } from 'react';
+import { Fragment, type CSSProperties } from 'react';
 import type { TrackIndex } from '../../game/types';
-import { TrackCard } from './Card';
+import { TrackCard, decadeHue } from './Card';
 
 export interface StealMarker {
   slotIndex: number;
@@ -76,12 +76,23 @@ export function Timeline({
   return (
     <div className="timeline" role="group" aria-label="タイムライン">
       {slot(0)}
-      {trackIds.map((id, i) => (
-        <Fragment key={id}>
-          <TrackCard track={index.get(id)} highlight={highlightTrackId === id} />
-          {slot(i + 1)}
-        </Fragment>
-      ))}
+      {trackIds.map((id, i) => {
+        const track = index.get(id);
+        return (
+          <Fragment key={id}>
+            <div
+              className="tl-item"
+              style={
+                track ? ({ '--card-hue': decadeHue(track.year) } as CSSProperties) : undefined
+              }
+            >
+              <TrackCard track={track} highlight={highlightTrackId === id} />
+              <span className="tl-item__tick" aria-hidden="true" />
+            </div>
+            {slot(i + 1)}
+          </Fragment>
+        );
+      })}
     </div>
   );
 }
