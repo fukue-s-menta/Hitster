@@ -15,6 +15,7 @@ import {
   spansOf,
   stealWinner,
   formatRelease,
+  secondClaim,
 } from './rules';
 import { makeIndex, makeTracks, ym, yr, yrs } from './testUtils';
 import type { Track } from './types';
@@ -281,5 +282,41 @@ describe('playableWith', () => {
   });
   it('未知のプロバイダは false', () => {
     expect(playableWith(base, 'amazonMusic')).toBe(false);
+  });
+});
+
+describe('secondClaim', () => {
+  const base = {
+    id: 'x',
+    year: 1995,
+    yearSource: 'manual' as const,
+    yearConfidence: 'high' as const,
+    sources: {},
+  };
+
+  // アニソンでアーティスト名を当てるのは、当てにくいわりに盛り上がらない
+  it('作品名があれば作品名を訊く', () => {
+    expect(
+      secondClaim({ ...base, title: '残酷な天使のテーゼ', artist: '高橋洋子', work: '新世紀エヴァンゲリオン' }),
+    ).toEqual({ key: 'work', label: '作品名', value: '新世紀エヴァンゲリオン' });
+  });
+
+  it('作品名が無ければアーティスト名を訊く', () => {
+    expect(secondClaim({ ...base, title: 'そばかす', artist: 'JUDY AND MARY' })).toEqual({
+      key: 'artist',
+      label: 'アーティスト名',
+      value: 'JUDY AND MARY',
+    });
+  });
+
+  // 「鉄腕アトム」のように曲名がそのまま作品名だと、当てる要素にならない
+  it('曲名と作品名が同じならアーティスト名に倒す', () => {
+    expect(
+      secondClaim({ ...base, title: '鉄腕アトム', artist: '上高田少年合唱団', work: '鉄腕アトム' }).key,
+    ).toBe('artist');
+  });
+
+  it('空白だけの作品名は無視する', () => {
+    expect(secondClaim({ ...base, title: 'A', artist: 'B', work: '  ' }).key).toBe('artist');
   });
 });

@@ -17,322 +17,329 @@
 # だけ使う。年間チャートは前年12月発売の曲を翌年に押し上げるので窓は2年ぶん。
 # ベスト盤や再録音を拾った年は窓から外れるため、これで事故を機械的に弾ける。
 #
+# work: その曲が使われた作品名。アニソンでアーティスト名を当てるのは、当てにくい
+# わりに盛り上がらない。何のアニメの曲かを当てる方が面白いので、これがある曲では
+# 申告の2つめを作品名にする。曲名がそのまま作品名の曲（「鉄腕アトム」など）は
+# 当てる要素にならないので空のままにする。作品に紐づかない声優のソロ曲も同じで、
+# その場合は従来どおりアーティスト名を訊く。
+#
 # komucha タグの145曲は「こむちゃっとカウントダウン 年間ベストヒット10」
 # （2002-2017）から。投票で選ばれた実績のある選曲。特撮（仮面ライダー電王、
 # 特命戦隊ゴーバスターズ）は方針どおり除外し、既存曲との重複も除いてある。
-title,artist,year,yearHint,tags
-鉄腕アトム,上高田少年合唱団,1963,,anime|60s
-ゲゲゲの鬼太郎,熊倉一雄,1968,,anime|60s
-ゆけゆけ飛雄馬,アンサンブル・ボッカ,1968,,anime|60s
-サザエさん,宇野ゆう子,1969,,anime|60s
-元祖天才バカボンの春,アイドル・フォー,1971,,anime|70s
-マジンガーZ,水木一郎,1972,,anime|70s
-科学忍者隊ガッチャマン,子門真人,1972,,anime|70s
-デビルマンのうた,十田敬三,1972,,anime|70s
-ど根性ガエル,石川進,1972,,anime|70s
-侍ジャイアンツ,新井忠男,1973,,anime|70s
-キューティーハニー,前川陽子,1973,,anime|70s
-エースをねらえ!,大杉久美子,1973,,anime|70s
-アルプスの少女ハイジ,伊集加代子,1974,,anime|70s
-宇宙戦艦ヤマト,ささきいさお,1974,,anime|70s
-やつらの足音のバラード,かまやつひろし,1974,,anime|70s
-とべ! グレンダイザー,ささきいさお,1975,,anime|70s
-とんちんかんちん一休さん,相内恵,1975,,anime|70s
-タイムボカン,山本正之,1975,,anime|70s
-キャンディ・キャンディ,堀江美都子,1976,,anime|70s
-草原のマルコ,大杉久美子,1976,,anime|70s
-超電磁ロボ コン・バトラーV,水木一郎,1976,,anime|70s
-ヤッターマンの歌,山本正之,1977,,anime|70s
-ガンダーラ,ゴダイゴ,1978,,anime|70s
-ペリーヌものがたり,大杉久美子,1978,,anime|70s
-翔べ! ガンダム,池田鴻,1979,,anime|70s
-ドラえもんのうた,大杉久美子,1979,,anime|70s
-炎のたからもの,ボビー・コールドウェル,1979,,anime|70s
-花の子ルンルン,堀江美都子,1979,,anime|70s
-薔薇は美しく散る,鈴木宏子,1979,,anime|70s
-誰がために,成田賢,1979,,anime|70s
-ラムのラブソング,松谷祐子,1981,,anime|80s
-宇宙大帝ゴッドマーズ,樋浦一帆,1981,,anime|80s
-疾風ザブングル,串田アキラ,1982,,anime|80s
-風の谷のナウシカ,安田成美,1984,,anime|80s
-愛をとりもどせ!!,クリスタルキング,1984,,anime|80s
-Ζ・刻をこえて,鮎川麻弥,1985,,anime|80s
-水の星へ愛をこめて,森口博子,1985,,anime|80s
-うしろゆびさされ組,うしろゆびさされ組,1985,,anime|80s
-君をのせて,井上あずみ,1986,,anime|80s
-摩訶不思議アドベンチャー!,高橋洋樹,1986,,anime|80s
-ペガサス幻想,MAKE-UP,1986,,anime|80s
-悲しみよこんにちは,斉藤由貴,1986,,anime|80s
-Get Wild,TM NETWORK,1987,,anime|80s
-TOUGH BOY,TOM★CAT,1987,,anime|80s
-夏のミラージュ,和田加奈子,1987,,anime|80s
-となりのトトロ,井上あずみ,1988,,anime|80s
-アンパンマンのマーチ,ドリーミング,1988,,anime|80s
-アクティブ・ハート,日高のり子,1988,,anime|80s
-じゃじゃ馬にさせないで,西尾えつ子,1989,,anime|80s
-ムーンライト伝説,DALI,1992,,anime|90s
-微笑みの爆弾,馬渡松子,1992,,anime|90s
-君が好きだと叫びたい,BAAD,1993,,anime|90s
-勇気100%,光GENJI,1993,,anime|90s
-Get along,林原めぐみ,1995,,anime|90s
-そばかす,JUDY AND MARY,1996,,anime|90s
-名探偵コナン メイン・テーマ,大野克夫,1996,,anime|90s
-約束はいらない,坂本真綾,1996,,anime|90s
-YOU GET TO BURNING,松澤由美,1996,,anime|90s
-謎,小松未歩,1997,,anime|90s
-魂のルフラン,高橋洋子,1997,,anime|90s
-めざせポケモンマスター,松本梨香,1997,,anime|90s
-輪舞-revolution,奥井雅美,1997,,anime|90s
-Tank!,SEATBELTS,1998,,anime|90s
-1/3の純情な感情,SIAM SHADE,1998,,anime|90s
-Catch You Catch Me,グミ,1998,,anime|90s
-Butter-Fly,和田光司,1999,,anime|90s
-ウィーアー!,きただにひろし,1999,,anime|90s
-鳥の詩,Lia,2000,,anime|00s
-Believe,Folder5,2000,,anime|00s
-secret base ～君がくれたもの～,ZONE,2001,,anime|00s
-inner universe,Origa,2002,,anime|00s
-INVOKE,T.M.Revolution,2002,,anime|00s
-*～アスタリスク～,ORANGE RANGE,2004,,anime|00s
-GO!!!,FLOW,2004,,anime|00s
-創聖のアクエリオン,AKINO,2005,,anime|00s
-緋色の空,川田まみ,2005,,anime|00s
-God knows...,平野綾,2006,,anime|00s
-ハレ晴レユカイ,平野綾,2006,,anime|00s
-COLORS,FLOW,2006,,anime|00s
-メグメル,eufonius,2007,,anime|00s
-もってけ! セーラーふく,泉こなた,2007,,anime|00s
-星間飛行,中島愛,2008,,anime|00s
-ライオン,May'n×中島愛,2008,,anime|00s
-resonance,T.M.Revolution,2008,,anime|00s
-プレパレード,釘宮理恵,2008,,anime|00s
-only my railgun,fripSide,2009,,anime|00s
-Don't say "lazy",桜高軽音部,2009,,anime|00s
-Cagayake!GIRLS,桜高軽音部,2009,,anime|00s
-恋愛サーキュレーション,花澤香菜,2009,,anime|00s
-曇天,DOES,2009,,anime|00s
-again,YUI,2009,,anime|00s
-コネクト,ClariS,2011,,anime|10s
-Magia,Kalafina,2011,,anime|10s
-oath sign,LiSA,2011,,anime|10s
-My Dearest,supercell,2011,,anime|10s
-オリオンをなぞる,UNISON SQUARE GARDEN,2011,,anime|10s
-crossing field,LiSA,2012,,anime|10s
-紅蓮の弓矢,Linked Horizon,2013,,anime|10s
-自由の翼,Linked Horizon,2013,,anime|10s
-unravel,TK from 凛として時雨,2014,,anime|10s
-Rising Hope,LiSA,2014,,anime|10s
-光るなら,Goose house,2014,,anime|10s
-ideal white,綾野ましろ,2014,,anime|10s
-イマジネーション,SPYAIR,2014,,anime|10s
-シュガーソングとビターステップ,UNISON SQUARE GARDEN,2015,,anime|10s
-THE HERO!! ～怒れる拳に火をつけろ～,JAM Project,2015,,anime|10s
-Redo,鈴木このみ,2016,,anime|10s
-fantastic dreamer,Machico,2016,,anime|10s
-THE DAY,ポルノグラフィティ,2016,,anime|10s
-ようこそジャパリパークへ,どうぶつビスケッツ×PPP,2017,,anime|10s
-Peace Sign,米津玄師,2017,,anime|10s
-Deal with the devil,Tia,2017,,anime|10s
-POP TEAM EPIC,上坂すみれ,2018,,anime|10s
-KISS OF DEATH,中島美嘉,2018,,anime|10s
-Sincerely,TRUE,2018,,anime|10s
-Touch off,UVERworld,2019,anime|10sエイトマン,克美しげる,1963,,anime|60s
-鉄人28号,デューク・エイセス,1963,,anime|60s
-オバケのQ太郎,石川進,1965,,anime|60s
-魔法使いサリー,スリー・グレイセス,1966,,anime|60s
-リボンの騎士,前川陽子,1967,,anime|60s
-サイボーグ009,マイスタージンガー,1968,,anime|60s
-ひみつのアッコちゃん,岡田恭子,1969,,anime|60s
-タイガーマスク,新田洋,1969,,anime|60s
-あしたのジョー,尾藤イサオ,1970,,anime|70s
-ルパン三世 主題歌I,チャーリー・コーセイ,1971,,anime|70s
-海のトリトン,ヒデ夕樹,1972,,anime|70s
-バビル2世,水木一郎,1973,,anime|70s
-ミクロイドS,ヒデ夕樹,1973,,anime|70s
-グレートマジンガー,水木一郎,1974,,anime|70s
-ゲッターロボ!,ささきいさお,1974,,anime|70s
-勇者ライディーン,子門真人,1975,,anime|70s
-大空魔竜ガイキング,ささきいさお,1976,,anime|70s
-まんが日本昔ばなし,花頭巾,1976,,anime|70s
-ボルテスVの歌,堀江美都子,1977,,anime|70s
-無敵鋼人ダイターン3,水木一郎,1978,,anime|70s
-闘将ダイモス,ささきいさお,1978,,anime|70s
-Dr.スランプ アラレちゃん,水森亜土,1981,,anime|80s
-魔法のプリンセス ミンキーモモ,小山茉美,1982,,anime|80s
-キン肉マン Go Fight!,串田アキラ,1983,,anime|80s
-デリケートに好きして,太田貴子,1983,,anime|80s
-炎のさだめ,鮎川麻弥,1985,,anime|80s
-アニメじゃない,新井正人,1986,,anime|80s
-星空のBelieve,森口博子,1986,,anime|80s
-鏡の中のアクトレス,中原めいこ,1987,,anime|80s
-CHA-LA HEAD-CHA-LA,影山ヒロノブ,1989,,anime|80s
-おどるポンポコリン,B.B.クィーンズ,1990,,anime|90s
-アンバランスなKissをして,高橋ひろ,1994,,anime|90s
-世界が終るまでは…,WANDS,1994,,anime|90s
-残酷な天使のテーゼ,高橋洋子,1995,,anime|90s
-Fly Me to the Moon,CLAIRE,1995,,anime|90s
-Just Communication,TWO-MIX,1995,,anime|90s
-RHYTHM EMOTION,TWO-MIX,1995,,anime|90s
-Give a reason,林原めぐみ,1996,,anime|90s
-ブレイブハート,宮崎歩,1999,,anime|90s
-The Biggest Dreamer,和田光司,2000,,anime|00s
-Mysterious Eyes,GARNET CROW,2000,,anime|00s
-Grip!,Every Little Thing,2001,,anime|00s
-Ready Steady Go,L'Arc～en～Ciel,2004,,anime|00s
-Rise,Origa,2004,,anime|00s
-冒険でしょでしょ?,平野綾,2006,,anime|00s
-アンインストール,石川智晶,2007,,anime|00s
-ハヤテのごとく!,KOTOKO,2007,,anime|00s
-トライアングラー,坂本真綾,2008,,anime|00s
-君の知らない物語,supercell,2009,,anime|00s
-INNOCENCE,藍井エイル,2012,,anime|10s
-Bloody Stream,Coda,2012,,anime|10s
-This game,鈴木このみ,2014,,anime|10s
-Ambiguous,GARNiDELiA,2014,,anime|10s
-紅蓮華,LiSA,2019,,anime|10s
-INFERNO,Mrs. GREEN APPLE,2019,,anime|10s
-POWER GATE,水樹奈々,,2002,anime|komucha
-ヘミソフィア,坂本真綾,,2002,anime|komucha
-Love parade,田村ゆかり,,2002,anime|komucha
-Northern lights,林原めぐみ,,2002,anime|komucha
-ALL MY LOVE,堀江由衣,,2002,anime|komucha
-Sakura Revolution,Prits,,2002,anime|komucha
-Shooting Star,KOTOKO,,2002,anime|komucha
-For フルーツバスケット,堀江由衣,,2002,anime|komucha
-キラリ☆宝物,堀江由衣,,2002,anime|komucha
-Baby's Breath,田村ゆかり,,2002,anime|komucha
-君がいた物語,See-Saw,,2003,anime|komucha
-サクラサクミライコイユメ,yozuca*,,2003,anime|komucha
-1st Priority,メロキュア,,2003,anime|komucha
-Lovely Magic,田村ゆかり,,2003,anime|komucha
-明日へのbrilliant road,angela,,2003,anime|komucha
-白夜～True Light～,宮本駿一,,2003,anime|komucha
-メリッサ,ポルノグラフィティ,,2003,anime|komucha
-still in the groove,水樹奈々,,2003,anime|komucha
-おめっとサンバ,キャプと瓶,,2003,anime|komucha
-tune the rainbow,坂本真綾,,2003,anime|komucha
-心晴れて 夜も明けて,堀江由衣,,2004,anime|komucha
-翼はPleasure Line,栗林みな実,,2004,anime|komucha
-夢見月のアリス,田村ゆかり,,2004,anime|komucha
-センチメンタル,CooRie,,2004,anime|komucha
-Wonderful days,プルタブと缶,,2004,anime|komucha
-Angelic Symphony,佐藤裕美,,2004,anime|komucha
-パノラマ-Panorama-,水樹奈々,,2004,anime|komucha
-Shangri-La,angela,,2004,anime|komucha
-innocent starter,水樹奈々,,2004,anime|komucha
-瞳の中の迷宮,嘉陽愛子,,2004,anime|komucha
-サクライロノキセツ,yozuca*,,2005,anime|komucha
-未来という名の答え,angela,,2005,anime|komucha
-恋せよ女の子,田村ゆかり,,2005,anime|komucha
-Shining Tears,保志総一朗,,2005,anime|komucha
-君は僕に似ている,See-Saw,,2005,anime|komucha
-ETERNAL BLAZE,水樹奈々,,2005,anime|komucha
-大事 Da.I.Ji,佐伯美愛と白石涼子,,2005,anime|komucha
-阿修羅姫,ALI PROJECT,,2005,anime|komucha
-聖少女領域,ALI PROJECT,,2005,anime|komucha
-ヒカリ,堀江由衣,,2006,anime|komucha
-童話迷宮,田村ゆかり,,2006,anime|komucha
-SUPER GENERATION,水樹奈々,,2006,anime|komucha
-明日のプリズム,平野綾,,2006,anime|komucha
-Crystal Energy,栗林みな実,,2006,anime|komucha
-ビオライト,渋谷有利,,2006,anime|komucha
-being,KOTOKO,,2006,anime|komucha
-Love Power,Aice5,,2006,anime|komucha
-MASSIVE WONDERS,水樹奈々,,2007,anime|komucha
-Princess Rose,田村ゆかり,,2007,anime|komucha
-純白サンクチュアリィ,茅原実里,,2007,anime|komucha
-SECRET AMBITION,水樹奈々,,2007,anime|komucha
-君がくれたあの日,茅原実里,,2007,anime|komucha
-Justice to Believe,水樹奈々,,2007,anime|komucha
-恋する天気図,堀江由衣,,2007,anime|komucha
-Beautiful Amulet,田村ゆかり,,2007,anime|komucha
-星空のSpica,田村ゆかり,,2007,anime|komucha
-Astrogation,水樹奈々,,2008,anime|komucha
-君＝花,pigstar,,2008,anime|komucha
-Discovery,宮野真守,,2008,anime|komucha
-バンビーノ・バンビーナ,田村ゆかり,,2008,anime|komucha
-Trickster,水樹奈々,,2008,anime|komucha
-Doubt&Trust ～ダウト＆トラスト～,access,,2008,anime|komucha
-深愛,水樹奈々,,2009,anime|komucha
-ミトコンドリア,鈴村健一,,2009,anime|komucha
-silky heart,堀江由衣,,2009,anime|komucha
-tRANCE,GRANRODEO,,2009,anime|komucha
-キンモクセイ,小野大輔,,2009,anime|komucha
-禁忌の薔薇～Aphrodisiac～,フェロ☆メン,,2009,anime|komucha
-...君へ,宮野真守,,2009,anime|komucha
-modern strange cowboy,GRANRODEO,,2009,anime|komucha
-"NO,Thank You!",放課後ティータイム,,2010,anime|komucha
-おしえて A to Z,田村ゆかり,,2010,anime|komucha
-いろは唄,フェロ☆メン,,2010,anime|komucha
-Silent Bible,水樹奈々,,2010,anime|komucha
-"My Soul, Your Beats!",Lia,,2010,anime|komucha
-Dear Girlは眠らない,神谷浩史+小野大輔,,2010,anime|komucha
-LEVEL5-judgelight-,fripSide,,2010,anime|komucha
-熱愛S・O・S!,神谷浩史+小野大輔,,2010,anime|komucha
-in my space,鈴村健一,,2010,anime|komucha
-and Becoming,鈴村健一,,2010,anime|komucha
-Party-Life!!,櫻井孝宏・井口裕香,,2011,anime|komucha
-あすなろ,鈴村健一,,2011,anime|komucha
-マジLOVE1000%,ST☆RISH,,2011,anime|komucha
-PRESENTER,堀江由衣,,2011,anime|komucha
-Endless Story,田村ゆかり,,2011,anime|komucha
-SCARLET KNIGHT,水樹奈々,,2011,anime|komucha
-インモラリスト,堀江由衣,,2011,anime|komucha
-純潔パラドックス,水樹奈々,,2011,anime|komucha
-BRIGHT STREAM,水樹奈々,,2012,anime|komucha
-METRO BAROQUE,水樹奈々,,2012,anime|komucha
-to the beginning,Kalafina,,2012,anime|komucha
-Lunar Maria,小野大輔,,2012,anime|komucha
-Synchrogazer,水樹奈々,,2012,anime|komucha
-太陽曰く燃えよカオス,後ろから這いより隊G,,2012,anime|komucha
-ナイショの話,ClariS,,2012,anime|komucha
-夏の約束,堀江由衣,,2012,anime|komucha
-微笑みのプルマージュ,田村ゆかり,,2012,anime|komucha
-W:Wonder tale,田村ゆかり,,2013,anime|komucha
-Preserved Roses,T.M.Revolution×水樹奈々,,2013,anime|komucha
-SPLASH FREE,STYLE FIVE,,2013,anime|komucha
-マジLOVE2000%,ST☆RISH,,2013,anime|komucha
-Shining Star-☆-LOVE Letter,井口裕香,,2013,anime|komucha
-Grow Slowly,井口裕香,,2013,anime|komucha
-Vitalization,水樹奈々,,2013,anime|komucha
-名前のない怪物,EGOIST,,2013,anime|komucha
-IMMORAL WEDDING,フェロ☆メン,,2013,anime|komucha
-秘密の扉から会いに来て,田村ゆかり,,2014,anime|komucha
-Radio Prayer,櫻井孝宏・井口裕香,,2014,anime|komucha
-FUTURE FISH,STYLE FIVE,,2014,anime|komucha
-抱きよせてTONIGHT,フェロ☆メン,,2014,anime|komucha
-禁断のレジスタンス,水樹奈々,,2014,anime|komucha
-The♡World's♡End,堀江由衣,,2014,anime|komucha
-Dried Up Youthful Fame,OLDCODEX,,2014,anime|komucha
-Ace of Asia,MASOCHISTIC ONO BAND,,2014,anime|komucha
-それは僕たちの奇跡,μ's,,2014,anime|komucha
-Hey World,井口裕香,,2015,anime|komucha
-Shine!!,CINDERELLA PROJECT,,2015,anime|komucha
-Angel Blossom,水樹奈々,,2015,anime|komucha
-マジLOVEレボリューションズ,ST☆RISH,,2015,anime|komucha
-Exterminate,水樹奈々,,2015,anime|komucha
-Bravely you,Lia,,2015,anime|komucha
-Star!!,CINDERELLA PROJECT,,2015,anime|komucha
-エデン,水樹奈々,,2015,anime|komucha
-あのね Love me Do,田村ゆかり,,2015,anime|komucha
-MURASAKI,蒼井翔太,,2015,anime|komucha
-青空Jumping Heart,Aqours,,2016,anime|komucha
-リアル-REAL-,下野紘,,2016,anime|komucha
-SIX SAME FACES ～今夜は最高!!!!!!～,おそ松さん,,2016,anime|komucha
-一度だけの恋なら,ワルキューレ,,2016,anime|komucha
-ONE CHANCE,下野紘,,2016,anime|komucha
-SIX SHAME FACES ～今夜も最高!!!!!!～,おそ松さん,,2016,anime|komucha
-HOW CLOSE YOU ARE,宮野真守,,2016,anime|komucha
-KABANERI OF THE IRON FORTRESS,EGOIST,,2016,anime|komucha
-マジLOVEレジェンドスター,ST☆RISH,,2016,anime|komucha
-MOMENT RING,μ's,,2016,anime|komucha
-TESTAMENT,水樹奈々,,2017,anime|komucha
-God's S.T.A.R.,QUARTET NIGHT,,2017,anime|komucha
-Catch the Moment,LiSA,,2017,anime|komucha
-KEEP GOING ON!,福山潤,,2017,anime|komucha
-Happiness Countdown,櫻井孝宏・井口裕香,,2017,anime|komucha
-トコナツウェーブ,柿原徹也,,2017,anime|komucha
-Running High,下野紘,,2017,anime|komucha
-ON the AIR,神谷浩史+小野大輔,,2017,anime|komucha
-だってアタシのヒーロー。,LiSA,,2017,anime|komucha
-ROSA ～Blue Ocean～,小野大輔,,2017,anime|komucha
+title,artist,year,yearHint,work,tags
+鉄腕アトム,上高田少年合唱団,1963,,,anime|60s
+ゲゲゲの鬼太郎,熊倉一雄,1968,,,anime|60s
+ゆけゆけ飛雄馬,アンサンブル・ボッカ,1968,,巨人の星,anime|60s
+サザエさん,宇野ゆう子,1969,,,anime|60s
+元祖天才バカボンの春,アイドル・フォー,1971,,元祖天才バカボン,anime|70s
+マジンガーZ,水木一郎,1972,,,anime|70s
+科学忍者隊ガッチャマン,子門真人,1972,,,anime|70s
+デビルマンのうた,十田敬三,1972,,デビルマン,anime|70s
+ど根性ガエル,石川進,1972,,,anime|70s
+侍ジャイアンツ,新井忠男,1973,,,anime|70s
+キューティーハニー,前川陽子,1973,,,anime|70s
+エースをねらえ!,大杉久美子,1973,,,anime|70s
+アルプスの少女ハイジ,伊集加代子,1974,,,anime|70s
+宇宙戦艦ヤマト,ささきいさお,1974,,,anime|70s
+やつらの足音のバラード,かまやつひろし,1974,,はじめ人間ギャートルズ,anime|70s
+とべ! グレンダイザー,ささきいさお,1975,,UFOロボ グレンダイザー,anime|70s
+とんちんかんちん一休さん,相内恵,1975,,一休さん,anime|70s
+タイムボカン,山本正之,1975,,,anime|70s
+キャンディ・キャンディ,堀江美都子,1976,,,anime|70s
+草原のマルコ,大杉久美子,1976,,母をたずねて三千里,anime|70s
+超電磁ロボ コン・バトラーV,水木一郎,1976,,,anime|70s
+ヤッターマンの歌,山本正之,1977,,ヤッターマン,anime|70s
+ガンダーラ,ゴダイゴ,1978,,西遊記,anime|70s
+ペリーヌものがたり,大杉久美子,1978,,,anime|70s
+翔べ! ガンダム,池田鴻,1979,,機動戦士ガンダム,anime|70s
+ドラえもんのうた,大杉久美子,1979,,ドラえもん,anime|70s
+炎のたからもの,ボビー・コールドウェル,1979,,ルパン三世 カリオストロの城,anime|70s
+花の子ルンルン,堀江美都子,1979,,,anime|70s
+薔薇は美しく散る,鈴木宏子,1979,,ベルサイユのばら,anime|70s
+誰がために,成田賢,1979,,,anime|70s
+ラムのラブソング,松谷祐子,1981,,うる星やつら,anime|80s
+宇宙大帝ゴッドマーズ,樋浦一帆,1981,,六神合体ゴッドマーズ,anime|80s
+疾風ザブングル,串田アキラ,1982,,戦闘メカ ザブングル,anime|80s
+風の谷のナウシカ,安田成美,1984,,,anime|80s
+愛をとりもどせ!!,クリスタルキング,1984,,北斗の拳,anime|80s
+Ζ・刻をこえて,鮎川麻弥,1985,,機動戦士Ζガンダム,anime|80s
+水の星へ愛をこめて,森口博子,1985,,機動戦士Ζガンダム,anime|80s
+うしろゆびさされ組,うしろゆびさされ組,1985,,ハイスクール！奇面組,anime|80s
+君をのせて,井上あずみ,1986,,天空の城ラピュタ,anime|80s
+摩訶不思議アドベンチャー!,高橋洋樹,1986,,ドラゴンボール,anime|80s
+ペガサス幻想,MAKE-UP,1986,,聖闘士星矢,anime|80s
+悲しみよこんにちは,斉藤由貴,1986,,めぞん一刻,anime|80s
+Get Wild,TM NETWORK,1987,,シティーハンター,anime|80s
+TOUGH BOY,TOM★CAT,1987,,北斗の拳2,anime|80s
+夏のミラージュ,和田加奈子,1987,,,anime|80s
+となりのトトロ,井上あずみ,1988,,,anime|80s
+アンパンマンのマーチ,ドリーミング,1988,,それいけ！アンパンマン,anime|80s
+アクティブ・ハート,日高のり子,1988,,,anime|80s
+じゃじゃ馬にさせないで,西尾えつ子,1989,,シティーハンター3,anime|80s
+ムーンライト伝説,DALI,1992,,美少女戦士セーラームーン,anime|90s
+微笑みの爆弾,馬渡松子,1992,,幽☆遊☆白書,anime|90s
+君が好きだと叫びたい,BAAD,1993,,SLAM DUNK,anime|90s
+勇気100%,光GENJI,1993,,忍たま乱太郎,anime|90s
+Get along,林原めぐみ,1995,,スレイヤーズ,anime|90s
+そばかす,JUDY AND MARY,1996,,るろうに剣心,anime|90s
+名探偵コナン メイン・テーマ,大野克夫,1996,,,anime|90s
+約束はいらない,坂本真綾,1996,,天空のエスカフローネ,anime|90s
+YOU GET TO BURNING,松澤由美,1996,,機動戦艦ナデシコ,anime|90s
+謎,小松未歩,1997,,名探偵コナン,anime|90s
+魂のルフラン,高橋洋子,1997,,新世紀エヴァンゲリオン,anime|90s
+めざせポケモンマスター,松本梨香,1997,,ポケットモンスター,anime|90s
+輪舞-revolution,奥井雅美,1997,,少女革命ウテナ,anime|90s
+Tank!,SEATBELTS,1998,,カウボーイビバップ,anime|90s
+1/3の純情な感情,SIAM SHADE,1998,,るろうに剣心,anime|90s
+Catch You Catch Me,グミ,1998,,カードキャプターさくら,anime|90s
+Butter-Fly,和田光司,1999,,デジモンアドベンチャー,anime|90s
+ウィーアー!,きただにひろし,1999,,ONE PIECE,anime|90s
+鳥の詩,Lia,2000,,AIR,anime|00s
+Believe,Folder5,2000,,デジモンアドベンチャー02,anime|00s
+secret base ～君がくれたもの～,ZONE,2001,,,anime|00s
+inner universe,Origa,2002,,攻殻機動隊 STAND ALONE COMPLEX,anime|00s
+INVOKE,T.M.Revolution,2002,,機動戦士ガンダムSEED,anime|00s
+*～アスタリスク～,ORANGE RANGE,2004,,BLEACH,anime|00s
+GO!!!,FLOW,2004,,NARUTO,anime|00s
+創聖のアクエリオン,AKINO,2005,,,anime|00s
+緋色の空,川田まみ,2005,,灼眼のシャナ,anime|00s
+God knows...,平野綾,2006,,涼宮ハルヒの憂鬱,anime|00s
+ハレ晴レユカイ,平野綾,2006,,涼宮ハルヒの憂鬱,anime|00s
+COLORS,FLOW,2006,,コードギアス 反逆のルルーシュ,anime|00s
+メグメル,eufonius,2007,,CLANNAD,anime|00s
+もってけ! セーラーふく,泉こなた,2007,,らき☆すた,anime|00s
+星間飛行,中島愛,2008,,マクロスF,anime|00s
+ライオン,May'n×中島愛,2008,,マクロスF,anime|00s
+resonance,T.M.Revolution,2008,,ソウルイーター,anime|00s
+プレパレード,釘宮理恵,2008,,とらドラ!,anime|00s
+only my railgun,fripSide,2009,,とある科学の超電磁砲,anime|00s
+Don't say "lazy",桜高軽音部,2009,,けいおん！,anime|00s
+Cagayake!GIRLS,桜高軽音部,2009,,けいおん！,anime|00s
+恋愛サーキュレーション,花澤香菜,2009,,化物語,anime|00s
+曇天,DOES,2009,,銀魂,anime|00s
+again,YUI,2009,,鋼の錬金術師 FULLMETAL ALCHEMIST,anime|00s
+コネクト,ClariS,2011,,魔法少女まどか☆マギカ,anime|10s
+Magia,Kalafina,2011,,魔法少女まどか☆マギカ,anime|10s
+oath sign,LiSA,2011,,Fate/Zero,anime|10s
+My Dearest,supercell,2011,,ギルティクラウン,anime|10s
+オリオンをなぞる,UNISON SQUARE GARDEN,2011,,TIGER & BUNNY,anime|10s
+crossing field,LiSA,2012,,ソードアート・オンライン,anime|10s
+紅蓮の弓矢,Linked Horizon,2013,,進撃の巨人,anime|10s
+自由の翼,Linked Horizon,2013,,進撃の巨人,anime|10s
+unravel,TK from 凛として時雨,2014,,東京喰種トーキョーグール,anime|10s
+Rising Hope,LiSA,2014,,魔法科高校の劣等生,anime|10s
+光るなら,Goose house,2014,,四月は君の嘘,anime|10s
+ideal white,綾野ましろ,2014,,Fate/stay night [Unlimited Blade Works],anime|10s
+イマジネーション,SPYAIR,2014,,ハイキュー!!,anime|10s
+シュガーソングとビターステップ,UNISON SQUARE GARDEN,2015,,血界戦線,anime|10s
+THE HERO!! ～怒れる拳に火をつけろ～,JAM Project,2015,,ワンパンマン,anime|10s
+Redo,鈴木このみ,2016,,Re:ゼロから始める異世界生活,anime|10s
+fantastic dreamer,Machico,2016,,この素晴らしい世界に祝福を！,anime|10s
+THE DAY,ポルノグラフィティ,2016,,僕のヒーローアカデミア,anime|10s
+ようこそジャパリパークへ,どうぶつビスケッツ×PPP,2017,,けものフレンズ,anime|10s
+Peace Sign,米津玄師,2017,,僕のヒーローアカデミア,anime|10s
+Deal with the devil,Tia,2017,,賭ケグルイ,anime|10s
+POP TEAM EPIC,上坂すみれ,2018,,ポプテピピック,anime|10s
+KISS OF DEATH,中島美嘉,2018,,ダーリン・イン・ザ・フランキス,anime|10s
+Sincerely,TRUE,2018,,ヴァイオレット・エヴァーガーデン,anime|10s
+Touch off,UVERworld,2019,,約束のネバーランド,anime|10s
+エイトマン,克美しげる,1963,,,anime|60s
+鉄人28号,デューク・エイセス,1963,,,anime|60s
+オバケのQ太郎,石川進,1965,,,anime|60s
+魔法使いサリー,スリー・グレイセス,1966,,,anime|60s
+リボンの騎士,前川陽子,1967,,,anime|60s
+サイボーグ009,マイスタージンガー,1968,,,anime|60s
+ひみつのアッコちゃん,岡田恭子,1969,,,anime|60s
+タイガーマスク,新田洋,1969,,,anime|60s
+あしたのジョー,尾藤イサオ,1970,,,anime|70s
+ルパン三世 主題歌I,チャーリー・コーセイ,1971,,ルパン三世,anime|70s
+海のトリトン,ヒデ夕樹,1972,,,anime|70s
+バビル2世,水木一郎,1973,,,anime|70s
+ミクロイドS,ヒデ夕樹,1973,,,anime|70s
+グレートマジンガー,水木一郎,1974,,,anime|70s
+ゲッターロボ!,ささきいさお,1974,,ゲッターロボ,anime|70s
+勇者ライディーン,子門真人,1975,,,anime|70s
+大空魔竜ガイキング,ささきいさお,1976,,,anime|70s
+まんが日本昔ばなし,花頭巾,1976,,,anime|70s
+ボルテスVの歌,堀江美都子,1977,,超電磁マシーン ボルテスV,anime|70s
+無敵鋼人ダイターン3,水木一郎,1978,,,anime|70s
+闘将ダイモス,ささきいさお,1978,,,anime|70s
+Dr.スランプ アラレちゃん,水森亜土,1981,,,anime|80s
+魔法のプリンセス ミンキーモモ,小山茉美,1982,,,anime|80s
+キン肉マン Go Fight!,串田アキラ,1983,,キン肉マン,anime|80s
+デリケートに好きして,太田貴子,1983,,魔法の天使クリィミーマミ,anime|80s
+炎のさだめ,鮎川麻弥,1985,,蒼き流星SPTレイズナー,anime|80s
+アニメじゃない,新井正人,1986,,機動戦士ガンダムZZ,anime|80s
+星空のBelieve,森口博子,1986,,,anime|80s
+鏡の中のアクトレス,中原めいこ,1987,,,anime|80s
+CHA-LA HEAD-CHA-LA,影山ヒロノブ,1989,,ドラゴンボールZ,anime|80s
+おどるポンポコリン,B.B.クィーンズ,1990,,ちびまる子ちゃん,anime|90s
+アンバランスなKissをして,高橋ひろ,1994,,幽☆遊☆白書,anime|90s
+世界が終るまでは…,WANDS,1994,,SLAM DUNK,anime|90s
+残酷な天使のテーゼ,高橋洋子,1995,,新世紀エヴァンゲリオン,anime|90s
+Fly Me to the Moon,CLAIRE,1995,,新世紀エヴァンゲリオン,anime|90s
+Just Communication,TWO-MIX,1995,,新機動戦記ガンダムW,anime|90s
+RHYTHM EMOTION,TWO-MIX,1995,,新機動戦記ガンダムW,anime|90s
+Give a reason,林原めぐみ,1996,,スレイヤーズNEXT,anime|90s
+ブレイブハート,宮崎歩,1999,,デジモンアドベンチャー,anime|90s
+The Biggest Dreamer,和田光司,2000,,デジモンテイマーズ,anime|00s
+Mysterious Eyes,GARNET CROW,2000,,名探偵コナン,anime|00s
+Grip!,Every Little Thing,2001,,犬夜叉,anime|00s
+Ready Steady Go,L'Arc～en～Ciel,2004,,鋼の錬金術師,anime|00s
+Rise,Origa,2004,,攻殻機動隊 S.A.C. 2nd GIG,anime|00s
+冒険でしょでしょ?,平野綾,2006,,涼宮ハルヒの憂鬱,anime|00s
+アンインストール,石川智晶,2007,,ぼくらの,anime|00s
+ハヤテのごとく!,KOTOKO,2007,,,anime|00s
+トライアングラー,坂本真綾,2008,,マクロスF,anime|00s
+君の知らない物語,supercell,2009,,化物語,anime|00s
+INNOCENCE,藍井エイル,2012,,ソードアート・オンライン,anime|10s
+Bloody Stream,Coda,2012,,ジョジョの奇妙な冒険,anime|10s
+This game,鈴木このみ,2014,,ノーゲーム・ノーライフ,anime|10s
+Ambiguous,GARNiDELiA,2014,,キルラキル,anime|10s
+紅蓮華,LiSA,2019,,鬼滅の刃,anime|10s
+INFERNO,Mrs. GREEN APPLE,2019,,炎炎ノ消防隊,anime|10s
+POWER GATE,水樹奈々,,2002,,anime|komucha
+ヘミソフィア,坂本真綾,,2002,ラーゼフォン,anime|komucha
+Love parade,田村ゆかり,,2002,,anime|komucha
+Northern lights,林原めぐみ,,2002,シャーマンキング,anime|komucha
+ALL MY LOVE,堀江由衣,,2002,陸上防衛隊まおちゃん,anime|komucha
+Sakura Revolution,Prits,,2002,,anime|komucha
+Shooting Star,KOTOKO,,2002,おねがい☆ティーチャー,anime|komucha
+For フルーツバスケット,堀江由衣,,2002,フルーツバスケット,anime|komucha
+キラリ☆宝物,堀江由衣,,2002,ラブひな Again,anime|komucha
+Baby's Breath,田村ゆかり,,2002,,anime|komucha
+君がいた物語,See-Saw,,2003,,anime|komucha
+サクラサクミライコイユメ,yozuca*,,2003,D.C.～ダ・カーポ～,anime|komucha
+1st Priority,メロキュア,,2003,ストラトス・フォー,anime|komucha
+Lovely Magic,田村ゆかり,,2003,,anime|komucha
+明日へのbrilliant road,angela,,2003,宇宙のステルヴィア,anime|komucha
+白夜～True Light～,宮本駿一,,2003,D・N・ANGEL,anime|komucha
+メリッサ,ポルノグラフィティ,,2003,鋼の錬金術師,anime|komucha
+still in the groove,水樹奈々,,2003,,anime|komucha
+おめっとサンバ,キャプと瓶,,2003,,anime|komucha
+tune the rainbow,坂本真綾,,2003,ラーゼフォン 多元変奏曲,anime|komucha
+心晴れて 夜も明けて,堀江由衣,,2004,十兵衛ちゃん2 ～シベリア柳生の逆襲～,anime|komucha
+翼はPleasure Line,栗林みな実,,2004,クロノクルセイド,anime|komucha
+夢見月のアリス,田村ゆかり,,2004,,anime|komucha
+センチメンタル,CooRie,,2004,美鳥の日々,anime|komucha
+Wonderful days,プルタブと缶,,2004,テニスの王子様,anime|komucha
+Angelic Symphony,佐藤裕美,,2004,,anime|komucha
+パノラマ-Panorama-,水樹奈々,,2004,ロスト・アヤ・ソフィア,anime|komucha
+Shangri-La,angela,,2004,蒼穹のファフナー,anime|komucha
+innocent starter,水樹奈々,,2004,魔法少女リリカルなのは,anime|komucha
+瞳の中の迷宮,嘉陽愛子,,2004,ヤミと帽子と本の旅人,anime|komucha
+サクライロノキセツ,yozuca*,,2005,D.C.S.S. ～ダ・カーポ セカンドシーズン～,anime|komucha
+未来という名の答え,angela,,2005,,anime|komucha
+恋せよ女の子,田村ゆかり,,2005,極上生徒会,anime|komucha
+Shining Tears,保志総一朗,,2005,,anime|komucha
+君は僕に似ている,See-Saw,,2005,機動戦士ガンダムSEED DESTINY,anime|komucha
+ETERNAL BLAZE,水樹奈々,,2005,魔法少女リリカルなのはA's,anime|komucha
+大事 Da.I.Ji,佐伯美愛と白石涼子,,2005,,anime|komucha
+阿修羅姫,ALI PROJECT,,2005,舞-HiME 運命の系統樹,anime|komucha
+聖少女領域,ALI PROJECT,,2005,ローゼンメイデン トロイメント,anime|komucha
+ヒカリ,堀江由衣,,2006,いぬかみっ！,anime|komucha
+童話迷宮,田村ゆかり,,2006,おとぎ銃士 赤ずきん,anime|komucha
+SUPER GENERATION,水樹奈々,,2006,,anime|komucha
+明日のプリズム,平野綾,,2006,,anime|komucha
+Crystal Energy,栗林みな実,,2006,舞-乙HiME,anime|komucha
+ビオライト,渋谷有利,,2006,,anime|komucha
+being,KOTOKO,,2006,灼眼のシャナ,anime|komucha
+Love Power,Aice5,,2006,乙女はお姉さまに恋してる,anime|komucha
+MASSIVE WONDERS,水樹奈々,,2007,魔法少女リリカルなのはStrikerS,anime|komucha
+Princess Rose,田村ゆかり,,2007,おとぎ銃士 赤ずきん,anime|komucha
+純白サンクチュアリィ,茅原実里,,2007,,anime|komucha
+SECRET AMBITION,水樹奈々,,2007,魔法少女リリカルなのはStrikerS,anime|komucha
+君がくれたあの日,茅原実里,,2007,,anime|komucha
+Justice to Believe,水樹奈々,,2007,WILD ARMS the Vth Vanguard,anime|komucha
+恋する天気図,堀江由衣,,2007,ながされて藍蘭島,anime|komucha
+Beautiful Amulet,田村ゆかり,,2007,魔法少女リリカルなのはStrikerS,anime|komucha
+星空のSpica,田村ゆかり,,2007,魔法少女リリカルなのはStrikerS,anime|komucha
+Astrogation,水樹奈々,,2008,,anime|komucha
+君＝花,pigstar,,2008,純情ロマンチカ,anime|komucha
+Discovery,宮野真守,,2008,,anime|komucha
+バンビーノ・バンビーナ,田村ゆかり,,2008,,anime|komucha
+Trickster,水樹奈々,,2008,,anime|komucha
+Doubt&Trust ～ダウト＆トラスト～,access,,2008,D.Gray-man,anime|komucha
+深愛,水樹奈々,,2009,WHITE ALBUM,anime|komucha
+ミトコンドリア,鈴村健一,,2009,,anime|komucha
+silky heart,堀江由衣,,2009,とらドラ!,anime|komucha
+tRANCE,GRANRODEO,,2009,黒神 The Animation,anime|komucha
+キンモクセイ,小野大輔,,2009,,anime|komucha
+禁忌の薔薇～Aphrodisiac～,フェロ☆メン,,2009,,anime|komucha
+...君へ,宮野真守,,2009,,anime|komucha
+modern strange cowboy,GRANRODEO,,2009,NEEDLESS,anime|komucha
+"NO,Thank You!",放課後ティータイム,,2010,けいおん！！,anime|komucha
+おしえて A to Z,田村ゆかり,,2010,B型H系,anime|komucha
+いろは唄,フェロ☆メン,,2010,,anime|komucha
+Silent Bible,水樹奈々,,2010,魔法少女リリカルなのはA's PORTABLE,anime|komucha
+"My Soul, Your Beats!",Lia,,2010,,anime|komucha
+Dear Girlは眠らない,神谷浩史+小野大輔,,2010,,anime|komucha
+LEVEL5-judgelight-,fripSide,,2010,とある科学の超電磁砲,anime|komucha
+熱愛S・O・S!,神谷浩史+小野大輔,,2010,,anime|komucha
+in my space,鈴村健一,,2010,,anime|komucha
+and Becoming,鈴村健一,,2010,,anime|komucha
+Party-Life!!,櫻井孝宏・井口裕香,,2011,,anime|komucha
+あすなろ,鈴村健一,,2011,,anime|komucha
+マジLOVE1000%,ST☆RISH,,2011,うたの☆プリンスさまっ♪ マジLOVE1000%,anime|komucha
+PRESENTER,堀江由衣,,2011,DOG DAYS,anime|komucha
+Endless Story,田村ゆかり,,2011,C3 -シーキューブ-,anime|komucha
+SCARLET KNIGHT,水樹奈々,,2011,DOG DAYS,anime|komucha
+インモラリスト,堀江由衣,,2011,,anime|komucha
+純潔パラドックス,水樹奈々,,2011,BLOOD-C,anime|komucha
+BRIGHT STREAM,水樹奈々,,2012,魔法少女リリカルなのは The MOVIE 2nd A's,anime|komucha
+METRO BAROQUE,水樹奈々,,2012,,anime|komucha
+to the beginning,Kalafina,,2012,Fate/Zero,anime|komucha
+Lunar Maria,小野大輔,,2012,神々の悪戯,anime|komucha
+Synchrogazer,水樹奈々,,2012,戦姫絶唱シンフォギア,anime|komucha
+太陽曰く燃えよカオス,後ろから這いより隊G,,2012,這いよれ！ニャル子さん,anime|komucha
+ナイショの話,ClariS,,2012,偽物語,anime|komucha
+夏の約束,堀江由衣,,2012,DOG DAYS',anime|komucha
+微笑みのプルマージュ,田村ゆかり,,2012,魔法少女リリカルなのは The MOVIE 2nd A's,anime|komucha
+W:Wonder tale,田村ゆかり,,2013,俺の彼女と幼なじみが修羅場すぎる,anime|komucha
+Preserved Roses,T.M.Revolution×水樹奈々,,2013,革命機ヴァルヴレイヴ,anime|komucha
+SPLASH FREE,STYLE FIVE,,2013,Free!,anime|komucha
+マジLOVE2000%,ST☆RISH,,2013,うたの☆プリンスさまっ♪ マジLOVE2000%,anime|komucha
+Shining Star-☆-LOVE Letter,井口裕香,,2013,,anime|komucha
+Grow Slowly,井口裕香,,2013,とある科学の超電磁砲S,anime|komucha
+Vitalization,水樹奈々,,2013,戦姫絶唱シンフォギアG,anime|komucha
+名前のない怪物,EGOIST,,2013,PSYCHO-PASS,anime|komucha
+IMMORAL WEDDING,フェロ☆メン,,2013,,anime|komucha
+秘密の扉から会いに来て,田村ゆかり,,2014,,anime|komucha
+Radio Prayer,櫻井孝宏・井口裕香,,2014,,anime|komucha
+FUTURE FISH,STYLE FIVE,,2014,Free!-Eternal Summer-,anime|komucha
+抱きよせてTONIGHT,フェロ☆メン,,2014,,anime|komucha
+禁断のレジスタンス,水樹奈々,,2014,クロスアンジュ 天使と竜の輪舞,anime|komucha
+The♡World's♡End,堀江由衣,,2014,ゴールデンタイム,anime|komucha
+Dried Up Youthful Fame,OLDCODEX,,2014,Free!-Eternal Summer-,anime|komucha
+Ace of Asia,MASOCHISTIC ONO BAND,,2014,,anime|komucha
+それは僕たちの奇跡,μ's,,2014,ラブライブ！,anime|komucha
+Hey World,井口裕香,,2015,ダンジョンに出会いを求めるのは間違っているだろうか,anime|komucha
+Shine!!,CINDERELLA PROJECT,,2015,,anime|komucha
+Angel Blossom,水樹奈々,,2015,魔法少女リリカルなのはViVid,anime|komucha
+マジLOVEレボリューションズ,ST☆RISH,,2015,うたの☆プリンスさまっ♪ マジLOVEレボリューションズ,anime|komucha
+Exterminate,水樹奈々,,2015,戦姫絶唱シンフォギアGX,anime|komucha
+Bravely you,Lia,,2015,,anime|komucha
+Star!!,CINDERELLA PROJECT,,2015,,anime|komucha
+エデン,水樹奈々,,2015,,anime|komucha
+あのね Love me Do,田村ゆかり,,2015,,anime|komucha
+MURASAKI,蒼井翔太,,2015,,anime|komucha
+青空Jumping Heart,Aqours,,2016,ラブライブ！サンシャイン!!,anime|komucha
+リアル-REAL-,下野紘,,2016,,anime|komucha
+SIX SAME FACES ～今夜は最高!!!!!!～,おそ松さん,,2016,おそ松さん,anime|komucha
+一度だけの恋なら,ワルキューレ,,2016,マクロスΔ,anime|komucha
+ONE CHANCE,下野紘,,2016,,anime|komucha
+SIX SHAME FACES ～今夜も最高!!!!!!～,おそ松さん,,2016,,anime|komucha
+HOW CLOSE YOU ARE,宮野真守,,2016,亜人,anime|komucha
+KABANERI OF THE IRON FORTRESS,EGOIST,,2016,甲鉄城のカバネリ,anime|komucha
+マジLOVEレジェンドスター,ST☆RISH,,2016,うたの☆プリンスさまっ♪ マジLOVEレジェンドスター,anime|komucha
+MOMENT RING,μ's,,2016,,anime|komucha
+TESTAMENT,水樹奈々,,2017,戦姫絶唱シンフォギアAXZ,anime|komucha
+God's S.T.A.R.,QUARTET NIGHT,,2017,うたの☆プリンスさまっ♪ マジLOVEレジェンドスター,anime|komucha
+Catch the Moment,LiSA,,2017,劇場版 ソードアート・オンライン -オーディナル・スケール-,anime|komucha
+KEEP GOING ON!,福山潤,,2017,,anime|komucha
+Happiness Countdown,櫻井孝宏・井口裕香,,2017,,anime|komucha
+トコナツウェーブ,柿原徹也,,2017,,anime|komucha
+Running High,下野紘,,2017,,anime|komucha
+ON the AIR,神谷浩史+小野大輔,,2017,,anime|komucha
+だってアタシのヒーロー。,LiSA,,2017,僕のヒーローアカデミア,anime|komucha
+ROSA ～Blue Ocean～,小野大輔,,2017,,anime|komucha

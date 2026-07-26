@@ -286,6 +286,7 @@ async function buildOne(seedPath, args, overrides) {
       id,
       title: ov.title ?? seed.title,
       artist: ov.artist ?? seed.artist,
+      ...((ov.work ?? seed.work) ? { work: ov.work ?? seed.work } : {}),
       year: picked.year,
       ...(month != null
         ? { releaseDate: `${picked.year}-${String(month).padStart(2, '0')}` }

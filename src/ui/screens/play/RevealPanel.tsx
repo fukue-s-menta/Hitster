@@ -1,6 +1,12 @@
 import { useEffect, useState } from 'react';
 
-import { formatRelease, modeRules, needsDeclaration, releaseMonth } from '../../../game/rules';
+import {
+  formatRelease,
+  modeRules,
+  needsDeclaration,
+  releaseMonth,
+  secondClaim,
+} from '../../../game/rules';
 import { FlipCard } from '../../components/Card';
 import { sfx } from '../../../playback/sfx';
 import type { Declaration, GameState, Track, TrackIndex } from '../../../game/types';
@@ -34,6 +40,8 @@ export function RevealPanel({
   const rules = modeRules(mode);
   const [decl, setDecl] = useState<Declaration>({ title: false, artist: false, year: false });
   const ask = needsDeclaration(mode);
+  // 2つめに何を訊くかは曲による。アニソンなら作品名の方が面白い。
+  const second = secondClaim(track);
 
   // カードをめくってから結果を出す。ここがこのゲームでいちばん盛り上がる瞬間なので
   // 少しだけ間を作る。動きを減らす設定なら即座に開く。
@@ -60,6 +68,9 @@ export function RevealPanel({
   return (
     <div className="stack">
       <FlipCard track={track} flipped={flipped} />
+
+      {/* 何の作品の曲だったかは、申告を出さないモードでも知りたい情報なので常に出す */}
+      {second.key === 'work' && <p className="center after-flip">『{second.value}』</p>}
 
       <div className={`verdict verdict--${placementCorrect ? 'good' : 'bad'} after-flip`}>
         {placementCorrect ? '正解！' : 'はずれ'}
@@ -95,12 +106,14 @@ export function RevealPanel({
           {rules.requiresTitleArtist ? (
             <Notice kind="info">
               このモードでは、
-              {rules.requiresYear ? '曲名・アーティスト名・発売年' : '曲名とアーティスト名'}
+              {rules.requiresYear
+                ? `曲名・${second.label}・発売年`
+                : `曲名と${second.label}`}
               を全て言えないとカードを獲得できません。
             </Notice>
           ) : (
             <Notice kind="info">
-              曲名とアーティスト名を両方言えていれば、置いた位置が外れていてもトークンを1枚もらえます。
+              曲名と{second.label}を両方言えていれば、置いた位置が外れていてもトークンを1枚もらえます。
             </Notice>
           )}
           <button
@@ -118,8 +131,8 @@ export function RevealPanel({
             aria-pressed={decl.artist}
             onClick={() => toggle('artist')}
           >
-            <span className="choice__label">アーティスト名を言えた</span>
-            <span className="choice__desc">{track.artist}</span>
+            <span className="choice__label">{second.label}を言えた</span>
+            <span className="choice__desc">{second.value}</span>
           </button>
           {rules.requiresYear && (
             <button

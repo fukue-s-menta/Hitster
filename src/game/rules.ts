@@ -125,6 +125,24 @@ export function formatRelease(track: Track): string {
   return month == null ? String(track.year) : `${track.year}年${month}月`;
 }
 
+/**
+ * 申告の2つめに何を訊くか。
+ *
+ * アニソンで「アーティスト名」を訊くのは、当てにくいわりに盛り上がらない。
+ * 何のアニメの曲かを当てる方が面白いので、作品名を持つ曲ではそちらを訊く。
+ * 声優のソロ曲のように作品に紐づかない曲は work を持たないので、従来どおり
+ * アーティスト名になる。パック単位ではなく曲単位で切り替わるため、パックを
+ * 混ぜて遊んでも破綻しない。
+ *
+ * 曲名と作品名が同じ曲（「鉄腕アトム」など）では作品名が当てる要素にならない
+ * ので、アーティスト名に倒す。
+ */
+export function secondClaim(track: Track): { key: 'work' | 'artist'; label: string; value: string } {
+  const work = track.work?.trim();
+  if (work && work !== track.title.trim()) return { key: 'work', label: '作品名', value: work };
+  return { key: 'artist', label: 'アーティスト名', value: track.artist };
+}
+
 /** タイムライン（トラックID列）を区間の配列に変換する。 */
 export function spansOf(timeline: readonly string[], index: TrackIndex): Span[] {
   return timeline.map((id) => {

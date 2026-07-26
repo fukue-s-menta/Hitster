@@ -64,6 +64,18 @@ describe('parseSeedCsv', () => {
   it('必須列が無ければ例外', () => {
     expect(() => parseSeedCsv('song,who\nA,B')).toThrow(/title \/ artist/);
   });
+
+  it('work 列を読む', () => {
+    const seeds = parseSeedCsv('title,artist,work\n残酷な天使のテーゼ,高橋洋子,新世紀エヴァンゲリオン');
+    expect(seeds[0].work).toBe('新世紀エヴァンゲリオン');
+  });
+
+  // 改行が1つ抜けて2曲が1行に混ざると、片方が丸ごと消えたうえ列がずれるのに
+  // 値としては読めてしまう。実際にそれで1曲が4コミットのあいだ失われた。
+  it('列数がヘッダと違う行があれば例外', () => {
+    const csv = 'title,artist,year,tags\nTouch off,UVERworld,2019,anime|10sエイトマン,克美しげる,1963,anime|60s';
+    expect(() => parseSeedCsv(csv)).toThrow(/2行目: 列が 7 個/);
+  });
 });
 
 describe('normalizeKey', () => {
