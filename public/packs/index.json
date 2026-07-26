@@ -3,7 +3,7 @@
   "packs": [
     {
       "id": "anison",
-      "name": "アニメ・特撮ソング",
+      "name": "アニメソング",
       "locale": "ja-JP",
       "version": "2026-07-26",
       "yearRange": [
@@ -13,7 +13,7 @@
       "theme": {
         "hue": 8
       },
-      "trackCount": 120,
+      "trackCount": 170,
       "providers": []
     },
     {

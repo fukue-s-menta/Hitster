@@ -1,6 +1,6 @@
 {
   "id": "anison",
-  "name": "アニメ・特撮ソング",
+  "name": "アニメソング",
   "locale": "ja-JP",
   "version": "2026-07-26",
   "yearRange": [
@@ -11,6 +11,19 @@
     "hue": 8
   },
   "tracks": [
+    {
+      "id": "seed:1acc5cd9",
+      "title": "鉄人28号",
+      "artist": "デューク・エイセス",
+      "year": 1963,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "60s"
+      ]
+    },
     {
       "id": "seed:313955e3",
       "title": "鉄腕アトム",
@@ -25,37 +38,61 @@
       ]
     },
     {
-      "id": "seed:367c63b5",
-      "title": "ウルトラマンの歌",
-      "artist": "みすず児童合唱団",
+      "id": "seed:a64d0949",
+      "title": "オバケのQ太郎",
+      "artist": "石川進",
+      "year": 1965,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "60s"
+      ]
+    },
+    {
+      "id": "seed:cdf88f09",
+      "title": "魔法使いサリー",
+      "artist": "スリー・グレイセス",
       "year": 1966,
       "yearSource": "manual",
       "yearConfidence": "high",
       "sources": {},
       "tags": [
         "anime",
-        "60s",
-        "tokusatsu"
+        "60s"
       ]
     },
     {
-      "id": "seed:cf9816f0",
-      "title": "ウルトラセブンの歌",
-      "artist": "ジ・エコーズ",
+      "id": "seed:4c39c3b6",
+      "title": "リボンの騎士",
+      "artist": "前川陽子",
       "year": 1967,
       "yearSource": "manual",
       "yearConfidence": "high",
       "sources": {},
       "tags": [
         "anime",
-        "60s",
-        "tokusatsu"
+        "60s"
       ]
     },
     {
       "id": "seed:97b34268",
       "title": "ゆけゆけ飛雄馬",
       "artist": "アンサンブル・ボッカ",
+      "year": 1968,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "60s"
+      ]
+    },
+    {
+      "id": "seed:08881b66",
+      "title": "サイボーグ009",
+      "artist": "マイスタージンガー",
       "year": 1968,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -92,6 +129,45 @@
       ]
     },
     {
+      "id": "seed:a29fc48d",
+      "title": "ひみつのアッコちゃん",
+      "artist": "岡田恭子",
+      "year": 1969,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "60s"
+      ]
+    },
+    {
+      "id": "seed:a23ea02d",
+      "title": "タイガーマスク",
+      "artist": "新田洋",
+      "year": 1969,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "60s"
+      ]
+    },
+    {
+      "id": "seed:792ab883",
+      "title": "あしたのジョー",
+      "artist": "尾藤イサオ",
+      "year": 1970,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
       "id": "seed:e2b7306f",
       "title": "元祖天才バカボンの春",
       "artist": "アイドル・フォー",
@@ -105,17 +181,29 @@
       ]
     },
     {
-      "id": "seed:a154d19b",
-      "title": "レッツゴー!! ライダーキック",
-      "artist": "藤浩一",
+      "id": "seed:694aa099",
+      "title": "ルパン三世 主題歌I",
+      "artist": "チャーリー・コーセイ",
       "year": 1971,
       "yearSource": "manual",
       "yearConfidence": "high",
       "sources": {},
       "tags": [
         "anime",
-        "70s",
-        "tokusatsu"
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:cf10afdc",
+      "title": "海のトリトン",
+      "artist": "ヒデ夕樹",
+      "year": 1972,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
       ]
     },
     {
@@ -171,9 +259,35 @@
       ]
     },
     {
+      "id": "seed:56040d9f",
+      "title": "ミクロイドS",
+      "artist": "ヒデ夕樹",
+      "year": 1973,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
       "id": "seed:24291050",
       "title": "侍ジャイアンツ",
       "artist": "新井忠男",
+      "year": 1973,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:96ba0d9b",
+      "title": "バビル2世",
+      "artist": "水木一郎",
       "year": 1973,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -223,6 +337,19 @@
       ]
     },
     {
+      "id": "seed:ca3c67f0",
+      "title": "ゲッターロボ!",
+      "artist": "ささきいさお",
+      "year": 1974,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
       "id": "seed:c932c81f",
       "title": "宇宙戦艦ヤマト",
       "artist": "ささきいさお",
@@ -249,6 +376,19 @@
       ]
     },
     {
+      "id": "seed:b48c125a",
+      "title": "グレートマジンガー",
+      "artist": "水木一郎",
+      "year": 1974,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
       "id": "seed:49203523",
       "title": "とべ! グレンダイザー",
       "artist": "ささきいさお",
@@ -259,20 +399,6 @@
       "tags": [
         "anime",
         "70s"
-      ]
-    },
-    {
-      "id": "seed:7589214d",
-      "title": "秘密戦隊ゴレンジャー",
-      "artist": "ささきいさお",
-      "year": 1975,
-      "yearSource": "manual",
-      "yearConfidence": "high",
-      "sources": {},
-      "tags": [
-        "anime",
-        "70s",
-        "tokusatsu"
       ]
     },
     {
@@ -289,10 +415,49 @@
       ]
     },
     {
+      "id": "seed:ce3efdf4",
+      "title": "勇者ライディーン",
+      "artist": "子門真人",
+      "year": 1975,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
       "id": "seed:e49e0bb9",
       "title": "とんちんかんちん一休さん",
       "artist": "相内恵",
       "year": 1975,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:e5a75780",
+      "title": "大空魔竜ガイキング",
+      "artist": "ささきいさお",
+      "year": 1976,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:82faddf6",
+      "title": "まんが日本昔ばなし",
+      "artist": "花頭巾",
+      "year": 1976,
       "yearSource": "manual",
       "yearConfidence": "high",
       "sources": {},
@@ -354,9 +519,48 @@
       ]
     },
     {
+      "id": "seed:37fb0465",
+      "title": "ボルテスVの歌",
+      "artist": "堀江美都子",
+      "year": 1977,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
       "id": "seed:e2e8546b",
       "title": "ガンダーラ",
       "artist": "ゴダイゴ",
+      "year": 1978,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:0f6176d2",
+      "title": "闘将ダイモス",
+      "artist": "ささきいさお",
+      "year": 1978,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "70s"
+      ]
+    },
+    {
+      "id": "seed:b3f20942",
+      "title": "無敵鋼人ダイターン3",
+      "artist": "水木一郎",
       "year": 1978,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -471,6 +675,19 @@
       ]
     },
     {
+      "id": "seed:679d18a8",
+      "title": "Dr.スランプ アラレちゃん",
+      "artist": "水森亜土",
+      "year": 1981,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
       "id": "seed:03012a0c",
       "title": "宇宙大帝ゴッドマーズ",
       "artist": "樋浦一帆",
@@ -488,6 +705,45 @@
       "title": "疾風ザブングル",
       "artist": "串田アキラ",
       "year": 1982,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:d78347e2",
+      "title": "魔法のプリンセス ミンキーモモ",
+      "artist": "小山茉美",
+      "year": 1982,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:031ebb47",
+      "title": "キン肉マン Go Fight!",
+      "artist": "串田アキラ",
+      "year": 1983,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:dec398b9",
+      "title": "デリケートに好きして",
+      "artist": "太田貴子",
+      "year": 1983,
       "yearSource": "manual",
       "yearConfidence": "high",
       "sources": {},
@@ -526,6 +782,19 @@
       "id": "seed:0f3e8085",
       "title": "うしろゆびさされ組",
       "artist": "うしろゆびさされ組",
+      "year": 1985,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:b504dd5c",
+      "title": "炎のさだめ",
+      "artist": "鮎川麻弥",
       "year": 1985,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -601,6 +870,32 @@
       ]
     },
     {
+      "id": "seed:d64560a4",
+      "title": "アニメじゃない",
+      "artist": "新井正人",
+      "year": 1986,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:afc3e83d",
+      "title": "星空のBelieve",
+      "artist": "森口博子",
+      "year": 1986,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
       "id": "seed:07c6145a",
       "title": "悲しみよこんにちは",
       "artist": "斉藤由貴",
@@ -630,6 +925,19 @@
       "id": "seed:a14f8575",
       "title": "TOUGH BOY",
       "artist": "TOM★CAT",
+      "year": 1987,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
+      "id": "seed:752f6e3d",
+      "title": "鏡の中のアクトレス",
+      "artist": "中原めいこ",
       "year": 1987,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -692,6 +1000,19 @@
       ]
     },
     {
+      "id": "seed:5fc528ea",
+      "title": "CHA-LA HEAD-CHA-LA",
+      "artist": "影山ヒロノブ",
+      "year": 1989,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "80s"
+      ]
+    },
+    {
       "id": "seed:b92d89b8",
       "title": "じゃじゃ馬にさせないで",
       "artist": "西尾えつ子",
@@ -702,6 +1023,19 @@
       "tags": [
         "anime",
         "80s"
+      ]
+    },
+    {
+      "id": "seed:a43a07ed",
+      "title": "おどるポンポコリン",
+      "artist": "B.B.クィーンズ",
+      "year": 1990,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
       ]
     },
     {
@@ -748,6 +1082,84 @@
       "title": "勇気100%",
       "artist": "光GENJI",
       "year": 1993,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:a60d75a3",
+      "title": "世界が終るまでは…",
+      "artist": "WANDS",
+      "year": 1994,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:dcd440c0",
+      "title": "アンバランスなKissをして",
+      "artist": "高橋ひろ",
+      "year": 1994,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:f521992f",
+      "title": "Fly Me to the Moon",
+      "artist": "CLAIRE",
+      "year": 1995,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:a9cebdad",
+      "title": "Just Communication",
+      "artist": "TWO-MIX",
+      "year": 1995,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:e821db7c",
+      "title": "RHYTHM EMOTION",
+      "artist": "TWO-MIX",
+      "year": 1995,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:59d571e5",
+      "title": "残酷な天使のテーゼ",
+      "artist": "高橋洋子",
+      "year": 1995,
       "yearSource": "manual",
       "yearConfidence": "high",
       "sources": {},
@@ -812,6 +1224,19 @@
       "id": "seed:aeb5346e",
       "title": "名探偵コナン メイン・テーマ",
       "artist": "大野克夫",
+      "year": 1996,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
+      "id": "seed:a2dec1bb",
+      "title": "Give a reason",
+      "artist": "林原めぐみ",
       "year": 1996,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -926,6 +1351,19 @@
       ]
     },
     {
+      "id": "seed:23994abf",
+      "title": "ブレイブハート",
+      "artist": "宮崎歩",
+      "year": 1999,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "90s"
+      ]
+    },
+    {
       "id": "seed:79c1711b",
       "title": "Butter-Fly",
       "artist": "和田光司",
@@ -952,10 +1390,49 @@
       ]
     },
     {
+      "id": "seed:dad0a969",
+      "title": "Mysterious Eyes",
+      "artist": "GARNET CROW",
+      "year": 2000,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
       "id": "seed:ea9cfbe3",
       "title": "鳥の詩",
       "artist": "Lia",
       "year": 2000,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:f7fdfe30",
+      "title": "The Biggest Dreamer",
+      "artist": "和田光司",
+      "year": 2000,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:25f73d84",
+      "title": "Grip!",
+      "artist": "Every Little Thing",
+      "year": 2001,
       "yearSource": "manual",
       "yearConfidence": "high",
       "sources": {},
@@ -1017,9 +1494,35 @@
       ]
     },
     {
+      "id": "seed:36cd542c",
+      "title": "Ready Steady Go",
+      "artist": "L'Arc～en～Ciel",
+      "year": 2004,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
       "id": "seed:32a5f452",
       "title": "*～アスタリスク～",
       "artist": "ORANGE RANGE",
+      "year": 2004,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:cec72f5a",
+      "title": "Rise",
+      "artist": "Origa",
       "year": 2004,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -1095,9 +1598,48 @@
       ]
     },
     {
+      "id": "seed:6a511a4e",
+      "title": "冒険でしょでしょ?",
+      "artist": "平野綾",
+      "year": 2006,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
       "id": "seed:749ca906",
       "title": "メグメル",
       "artist": "eufonius",
+      "year": 2007,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:f8bca50e",
+      "title": "ハヤテのごとく!",
+      "artist": "KOTOKO",
+      "year": 2007,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:68efbdc7",
+      "title": "アンインストール",
+      "artist": "石川智晶",
       "year": 2007,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -1137,6 +1679,19 @@
       "id": "seed:0255723b",
       "title": "resonance",
       "artist": "T.M.Revolution",
+      "year": 2008,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:6dd0d33b",
+      "title": "トライアングラー",
+      "artist": "坂本真綾",
       "year": 2008,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -1189,6 +1744,19 @@
       "id": "seed:2b0c1c59",
       "title": "only my railgun",
       "artist": "fripSide",
+      "year": 2009,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "00s"
+      ]
+    },
+    {
+      "id": "seed:176d71a2",
+      "title": "君の知らない物語",
+      "artist": "supercell",
       "year": 2009,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -1316,9 +1884,35 @@
       ]
     },
     {
+      "id": "seed:bcae8ae3",
+      "title": "Bloody Stream",
+      "artist": "Coda",
+      "year": 2012,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
       "id": "seed:912c976e",
       "title": "crossing field",
       "artist": "LiSA",
+      "year": 2012,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:daefbe92",
+      "title": "INNOCENCE",
+      "artist": "藍井エイル",
       "year": 2012,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -1346,6 +1940,19 @@
       "title": "自由の翼",
       "artist": "Linked Horizon",
       "year": 2013,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:19f7ab4f",
+      "title": "Ambiguous",
+      "artist": "GARNiDELiA",
+      "year": 2014,
       "yearSource": "manual",
       "yearConfidence": "high",
       "sources": {},
@@ -1410,6 +2017,19 @@
       "id": "seed:c7e86753",
       "title": "ideal white",
       "artist": "綾野ましろ",
+      "year": 2014,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:4a8b1cd3",
+      "title": "This game",
+      "artist": "鈴木このみ",
       "year": 2014,
       "yearSource": "manual",
       "yearConfidence": "high",
@@ -1563,6 +2183,32 @@
       ]
     },
     {
+      "id": "seed:2cd25956",
+      "title": "紅蓮華",
+      "artist": "LiSA",
+      "year": 2019,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
+      "id": "seed:3171f96d",
+      "title": "INFERNO",
+      "artist": "Mrs. GREEN APPLE",
+      "year": 2019,
+      "yearSource": "manual",
+      "yearConfidence": "high",
+      "sources": {},
+      "tags": [
+        "anime",
+        "10s"
+      ]
+    },
+    {
       "id": "seed:befa6f19",
       "title": "Touch off",
       "artist": "UVERworld",
@@ -1572,7 +2218,7 @@
       "sources": {},
       "tags": [
         "anime",
-        "10s"
+        "10sエイトマン"
       ]
     }
   ]

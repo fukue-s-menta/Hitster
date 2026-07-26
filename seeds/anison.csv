@@ -1,5 +1,5 @@
 # id: anison
-# name: アニメ・特撮ソング
+# name: アニメソング
 # locale: ja-JP
 # theme-hue: 8
 #
@@ -7,17 +7,16 @@
 # jpop-showa-reiwa と重複する曲があっても、トラックIDが同じなら山札では1枚に
 # まとまるので気にしなくてよい。
 #
-# 年は「その主題歌が最初に世に出た年」。放送開始年とずれることがあるので、
-# オンライン生成で MusicBrainz と食い違ったものは report.md の警告を見て、
-# 必要なら seeds/overrides.json で確定させること。
+# 年は「その主題歌が最初に世に出た年」。放送開始年と発売年がずれることがある。
+# シードの年は MusicBrainz より優先され、そのまま正解データになるので、
+# 確信が持てない曲をここに推測で書かないこと。曲だけ増やしたい場合は year を
+# 空にすれば MusicBrainz が埋め、yearConfidence が下がって答え合わせ画面に
+# 注記が出る（そのうえで report.md を見て overrides.json で確定させる）。
 title,artist,year,tags
 鉄腕アトム,上高田少年合唱団,1963,anime|60s
-ウルトラマンの歌,みすず児童合唱団,1966,anime|60s|tokusatsu
-ウルトラセブンの歌,ジ・エコーズ,1967,anime|60s|tokusatsu
 ゲゲゲの鬼太郎,熊倉一雄,1968,anime|60s
 ゆけゆけ飛雄馬,アンサンブル・ボッカ,1968,anime|60s
 サザエさん,宇野ゆう子,1969,anime|60s
-レッツゴー!! ライダーキック,藤浩一,1971,anime|70s|tokusatsu
 元祖天才バカボンの春,アイドル・フォー,1971,anime|70s
 マジンガーZ,水木一郎,1972,anime|70s
 科学忍者隊ガッチャマン,子門真人,1972,anime|70s
@@ -29,7 +28,6 @@ title,artist,year,tags
 アルプスの少女ハイジ,伊集加代子,1974,anime|70s
 宇宙戦艦ヤマト,ささきいさお,1974,anime|70s
 やつらの足音のバラード,かまやつひろし,1974,anime|70s
-秘密戦隊ゴレンジャー,ささきいさお,1975,anime|70s|tokusatsu
 とべ! グレンダイザー,ささきいさお,1975,anime|70s
 とんちんかんちん一休さん,相内恵,1975,anime|70s
 タイムボカン,山本正之,1975,anime|70s
@@ -130,4 +128,58 @@ Deal with the devil,Tia,2017,anime|10s
 POP TEAM EPIC,上坂すみれ,2018,anime|10s
 KISS OF DEATH,中島美嘉,2018,anime|10s
 Sincerely,TRUE,2018,anime|10s
-Touch off,UVERworld,2019,anime|10s
+Touch off,UVERworld,2019,anime|10sエイトマン,克美しげる,1963,anime|60s
+鉄人28号,デューク・エイセス,1963,anime|60s
+オバケのQ太郎,石川進,1965,anime|60s
+魔法使いサリー,スリー・グレイセス,1966,anime|60s
+リボンの騎士,前川陽子,1967,anime|60s
+サイボーグ009,マイスタージンガー,1968,anime|60s
+ひみつのアッコちゃん,岡田恭子,1969,anime|60s
+タイガーマスク,新田洋,1969,anime|60s
+あしたのジョー,尾藤イサオ,1970,anime|70s
+ルパン三世 主題歌I,チャーリー・コーセイ,1971,anime|70s
+海のトリトン,ヒデ夕樹,1972,anime|70s
+バビル2世,水木一郎,1973,anime|70s
+ミクロイドS,ヒデ夕樹,1973,anime|70s
+グレートマジンガー,水木一郎,1974,anime|70s
+ゲッターロボ!,ささきいさお,1974,anime|70s
+勇者ライディーン,子門真人,1975,anime|70s
+大空魔竜ガイキング,ささきいさお,1976,anime|70s
+まんが日本昔ばなし,花頭巾,1976,anime|70s
+ボルテスVの歌,堀江美都子,1977,anime|70s
+無敵鋼人ダイターン3,水木一郎,1978,anime|70s
+闘将ダイモス,ささきいさお,1978,anime|70s
+Dr.スランプ アラレちゃん,水森亜土,1981,anime|80s
+魔法のプリンセス ミンキーモモ,小山茉美,1982,anime|80s
+キン肉マン Go Fight!,串田アキラ,1983,anime|80s
+デリケートに好きして,太田貴子,1983,anime|80s
+炎のさだめ,鮎川麻弥,1985,anime|80s
+アニメじゃない,新井正人,1986,anime|80s
+星空のBelieve,森口博子,1986,anime|80s
+鏡の中のアクトレス,中原めいこ,1987,anime|80s
+CHA-LA HEAD-CHA-LA,影山ヒロノブ,1989,anime|80s
+おどるポンポコリン,B.B.クィーンズ,1990,anime|90s
+アンバランスなKissをして,高橋ひろ,1994,anime|90s
+世界が終るまでは…,WANDS,1994,anime|90s
+残酷な天使のテーゼ,高橋洋子,1995,anime|90s
+Fly Me to the Moon,CLAIRE,1995,anime|90s
+Just Communication,TWO-MIX,1995,anime|90s
+RHYTHM EMOTION,TWO-MIX,1995,anime|90s
+Give a reason,林原めぐみ,1996,anime|90s
+ブレイブハート,宮崎歩,1999,anime|90s
+The Biggest Dreamer,和田光司,2000,anime|00s
+Mysterious Eyes,GARNET CROW,2000,anime|00s
+Grip!,Every Little Thing,2001,anime|00s
+Ready Steady Go,L'Arc～en～Ciel,2004,anime|00s
+Rise,Origa,2004,anime|00s
+冒険でしょでしょ?,平野綾,2006,anime|00s
+アンインストール,石川智晶,2007,anime|00s
+ハヤテのごとく!,KOTOKO,2007,anime|00s
+トライアングラー,坂本真綾,2008,anime|00s
+君の知らない物語,supercell,2009,anime|00s
+INNOCENCE,藍井エイル,2012,anime|10s
+Bloody Stream,Coda,2012,anime|10s
+This game,鈴木このみ,2014,anime|10s
+Ambiguous,GARNiDELiA,2014,anime|10s
+紅蓮華,LiSA,2019,anime|10s
+INFERNO,Mrs. GREEN APPLE,2019,anime|10s

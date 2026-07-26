@@ -148,6 +148,16 @@ async function buildOne(seedPath, args, overrides) {
         minIntervalMs: 3200, // 約20 req/分
         userAgent: `YearLinePackBuilder/1.0 ( ${args.contact} )`,
       });
+  // プレビューURLの生存確認は audio-ssl.itunes.apple.com（静的配信）宛てで、
+  // Search API の 20req/分 とは別物。同じ絞りをかけると1曲あたり3.2秒余計に
+  // かかるだけなので、別クライアントで軽く回す。
+  const cdn = args.offline
+    ? null
+    : createClient({
+        minIntervalMs: 120,
+        userAgent: `YearLinePackBuilder/1.0 ( ${args.contact} )`,
+        maxRetries: 2,
+      });
 
   const tracks = [];
   const warnings = [];
@@ -165,16 +175,15 @@ async function buildOne(seedPath, args, overrides) {
     let itResult = null;
     if (!args.offline) {
       process.stdout.write(`  [${i + 1}/${seeds.length}] ${seed.artist} — ${seed.title} ... `);
-      try {
-        mbResult = await lookupRecording(mb, seed);
-      } catch (e) {
-        warnings.push(`${seed.artist} — ${seed.title}: MusicBrainz 失敗 (${e.message})`);
-      }
-      try {
-        itResult = await lookupTrack(itunes, seed, args.country);
-      } catch (e) {
-        warnings.push(`${seed.artist} — ${seed.title}: iTunes 失敗 (${e.message})`);
-      }
+      // 別ホストで絞りも独立しているので同時に投げる。直列だと待ち時間が足し算になる。
+      const [mbSettled, itSettled] = await Promise.allSettled([
+        lookupRecording(mb, seed),
+        lookupTrack(itunes, seed, args.country),
+      ]);
+      if (mbSettled.status === 'fulfilled') mbResult = mbSettled.value;
+      else warnings.push(`${seed.artist} — ${seed.title}: MusicBrainz 失敗 (${mbSettled.reason?.message})`);
+      if (itSettled.status === 'fulfilled') itResult = itSettled.value;
+      else warnings.push(`${seed.artist} — ${seed.title}: iTunes 失敗 (${itSettled.reason?.message})`);
       console.log(`mb=${mbResult?.year ?? '-'} itunes=${itResult?.previewUrl ? 'preview' : '-'}`);
     }
 
@@ -214,7 +223,7 @@ async function buildOne(seedPath, args, overrides) {
     let previewUrl = ov.previewUrl ?? itResult?.previewUrl ?? prev?.sources?.preview?.url ?? null;
     const carriedPreview = !itResult?.previewUrl && !ov.previewUrl && previewUrl != null;
     if (previewUrl && args.verify && !args.offline) {
-      const alive = await itunes.isAlive(previewUrl);
+      const alive = await cdn.isAlive(previewUrl);
       if (!alive) {
         warnings.push(`${seed.artist} — ${seed.title}: プレビューURLが死んでいます`);
         previewUrl = null;
