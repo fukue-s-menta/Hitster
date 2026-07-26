@@ -98,7 +98,7 @@ async function assertNoSpoiler(where) {
   }
 }
 
-const seen = { steal: 0, reveal: 0, freeCard: 0, skip: 0, handoff: 0 };
+const seen = { steal: 0, reveal: 0, freeCard: 0, skip: 0, handoff: 0, secondLabels: new Set() };
 let turns = 0;
 let finished = false;
 /** 再生中の目星が配置画面へ引き継がれるかの確認状況 */
@@ -189,9 +189,13 @@ for (turns = 0; turns < 900; turns++) {
   }
   if (await page.getByRole('button', { name: '結果を確定する' }).count()) {
     seen.reveal++;
+    // 申告の2つめはアーティスト名だったり作品名だったりする（曲による）。
+    // ボタンの読み上げ名には値（曲名など）も含まれるので、前方一致で拾う。
+    const second = page.getByRole('button', { name: /(アーティスト名|作品名)を言えた/ });
     if (seen.reveal % 2 === 0 && (await page.getByRole('button', { name: /曲名を言えた/ }).count())) {
       await page.getByRole('button', { name: /曲名を言えた/ }).click();
-      await page.getByRole('button', { name: /アーティスト名を言えた/ }).click();
+      await second.click();
+      seen.secondLabels.add((await second.innerText()).split('\n')[0]);
     }
     await page.getByRole('button', { name: '結果を確定する' }).click();
     continue;
@@ -214,8 +218,10 @@ for (turns = 0; turns < 900; turns++) {
   }
 }
 
-console.log('--- 統計 ---', { turns, finished, ...seen });
+console.log('--- 統計 ---', { turns, finished, ...seen, secondLabels: [...seen.secondLabels] });
 if (!plan.carried) errors.push('再生中に目星をつける導線を確認できなかった');
+// 申告の導線を一度も通っていなければ、検査そのものが空振りしている
+if (seen.secondLabels.size === 0) errors.push('申告（曲名・2つめ）の導線を一度も確認できなかった');
 if (finished) {
   const t = await page.locator('.screen').innerText();
   console.log('--- 結果画面(冒頭) ---\n' + t.split('\n').slice(0, 6).join('\n'));
