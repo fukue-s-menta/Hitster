@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   bestMatch,
   buildPack,
+  checkMonth,
   decadeHistogram,
   packHue,
   normalizeKey,
@@ -97,49 +98,87 @@ describe('similarity / bestMatch', () => {
 
 describe('pickYear', () => {
   it('overrides が最優先', () => {
-    const r = pickYear({ override: 1975, wikipediaYear: 2011, musicbrainzYear: 2011 });
+    const r = pickYear({ override: 1975, wikipediaYear: 2011, singleYear: 2011 });
     expect(r).toMatchObject({ year: 1975, yearSource: 'manual', yearConfidence: 'high' });
   });
 
-  // 人が書いた年 > 自動取得。実測で Wikipedia 96.3% / MusicBrainz 84.7% だったため、
-  // どちらも人手の年を覆さない。
+  // 人が書いた年 > 自動取得。実測でどのソースも100%ではなかったため、
+  // 自動取得が人手の年を覆すことはない。
   it('シードの年は自動取得より優先される', () => {
-    const r = pickYear({ seedYear: 1983, wikipediaYear: 1984, musicbrainzYear: 2022 });
+    const r = pickYear({ seedYear: 1983, wikipediaYear: 1984, singleYear: 2022 });
     expect(r).toMatchObject({ year: 1983, yearSource: 'manual', yearConfidence: 'high' });
   });
 
   it('シードと食い違ったソースは名前つきで警告する', () => {
-    const w = pickYear({ seedYear: 1983, wikipediaYear: 1984, musicbrainzYear: 2022 }).warnings.join();
+    const w = pickYear({ seedYear: 1983, wikipediaYear: 1984, singleYear: 2022 }).warnings.join();
     expect(w).toMatch(/Wikipedia は 1984。要確認/);
-    expect(w).toMatch(/MusicBrainz は 2022 で \+39 年。別録音・ベスト盤/);
+    expect(w).toMatch(/MusicBrainz シングル は 2022 で \+39 年。別録音・ベスト盤/);
   });
 
   it('シードと一致すれば警告は出ない', () => {
-    expect(pickYear({ seedYear: 1990, wikipediaYear: 1990, musicbrainzYear: 1990 }).warnings).toEqual(
-      [],
-    );
+    expect(pickYear({ seedYear: 1990, wikipediaYear: 1990, singleYear: 1990 }).warnings).toEqual([]);
   });
 
-  it('シードが無ければ Wikipedia を採用し、信頼度は high', () => {
-    const r = pickYear({ wikipediaYear: 1979, musicbrainzYear: 2003 });
-    expect(r).toMatchObject({ year: 1979, yearSource: 'wikipedia', yearConfidence: 'high' });
-    expect(r.warnings.join()).toMatch(/MusicBrainz は 2003/);
+  // 実測の要点: 両方が答えて一致した24曲は全て正解だった
+  it('2ソースが一致すれば high で採用する', () => {
+    const r = pickYear({ wikipediaYear: 1978, singleYear: 1978 });
+    expect(r).toMatchObject({ year: 1978, yearSource: 'wikipedia', yearConfidence: 'high' });
+    expect(r.warnings).toEqual([]);
   });
 
-  // 日本の楽曲では原盤ではなくベスト盤を拾うことがあるので low に落とす
-  it('MusicBrainz しか無ければ採用するが信頼度は low', () => {
-    const r = pickYear({ musicbrainzYear: 1985 });
-    expect(r).toMatchObject({ year: 1985, yearSource: 'musicbrainz', yearConfidence: 'low' });
-    expect(r.warnings.join()).toMatch(/要目視確認/);
+  // 食い違った3曲は必ずどちらかが誤りだった。機械には選べないので採用しない
+  it('2ソースが食い違えば採用せず、両方の年を添えて人に回す', () => {
+    const r = pickYear({ wikipediaYear: 2007, singleYear: 1989 });
+    expect(r.year).toBeNull();
+    expect(r.warnings.join()).toMatch(/Wikipedia は 2007、MusicBrainz シングルは 1989 で食い違う/);
+    expect(r.warnings.join()).toMatch(/overrides\.json/);
   });
 
-  it('最後の手段が iTunes、そのときも low', () => {
-    const r = pickYear({ itunesYear: 2011 });
-    expect(r).toMatchObject({ year: 2011, yearSource: 'itunes', yearConfidence: 'low' });
+  it('片方しか答えなければ medium で採用する', () => {
+    expect(pickYear({ wikipediaYear: 1979 })).toMatchObject({
+      year: 1979,
+      yearSource: 'wikipedia',
+      yearConfidence: 'medium',
+    });
+    expect(pickYear({ singleYear: 1984 })).toMatchObject({
+      year: 1984,
+      yearSource: 'musicbrainz',
+      yearConfidence: 'medium',
+    });
+  });
+
+  // レコーディング検索はアニソンで完全一致57.4%。年の決定には使わない
+  it('レコーディングと iTunes は年の決定に使わず、参考値として警告に出す', () => {
+    const r = pickYear({ recordingYear: 2003, itunesYear: 2011 });
+    expect(r.year).toBeNull();
+    expect(r.warnings.join()).toMatch(/MusicBrainz レコーディングは 2003、iTunes は 2011/);
+    expect(r.warnings.join()).toMatch(/原盤とは限らない/);
+  });
+
+  it('それらがあっても、決定に使うソースが1つあればそちらを採る', () => {
+    expect(pickYear({ wikipediaYear: 1979, recordingYear: 2003, itunesYear: 2011 }).year).toBe(1979);
   });
 
   it('何も無ければ null', () => {
     expect(pickYear({}).year).toBeNull();
+  });
+});
+
+describe('checkMonth', () => {
+  it('年が同じで月だけ違えば警告する', () => {
+    const w = checkMonth({ seedYear: 2023, seedMonth: 4, itunesDate: '2023-06-01' });
+    expect(w.join()).toMatch(/4月 は iTunes の 6月/);
+  });
+  it('月が一致すれば黙る', () => {
+    expect(checkMonth({ seedYear: 2023, seedMonth: 4, itunesDate: '2023-04-12' })).toEqual([]);
+  });
+  // 年がずれている時点で別の盤を見ているので、月を比べても意味がない
+  it('年が違えば月は比べない', () => {
+    expect(checkMonth({ seedYear: 2023, seedMonth: 4, itunesDate: '2009-06-01' })).toEqual([]);
+  });
+  it('月が無い／日付が無ければ何もしない', () => {
+    expect(checkMonth({ seedYear: 2023, seedMonth: null, itunesDate: '2023-06-01' })).toEqual([]);
+    expect(checkMonth({ seedYear: 2023, seedMonth: 4, itunesDate: null })).toEqual([]);
   });
 });
 

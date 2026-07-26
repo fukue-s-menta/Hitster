@@ -21,7 +21,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { createClient } from './http.mjs';
-import { lookupRecording } from './musicbrainz.mjs';
+import { lookupRecording, lookupSingle } from './musicbrainz.mjs';
 import { lookupRelease } from './wikipedia.mjs';
 import { lookupTrack, upscaleArtwork } from './itunes.mjs';
 import {
@@ -180,24 +180,28 @@ async function buildOne(seedPath, args, overrides) {
     }
 
     let wpResult = null;
+    let sglResult = null;
     let mbResult = null;
     let itResult = null;
     if (!args.offline) {
       process.stdout.write(`  [${i + 1}/${seeds.length}] ${seed.artist} — ${seed.title} ... `);
       // 別ホストで絞りも独立しているので同時に投げる。直列だと待ち時間が足し算になる。
-      const [wpSettled, mbSettled, itSettled] = await Promise.allSettled([
+      // MusicBrainz への2本は同じクライアントを共有するので 1req/秒 は守られる。
+      const settled = await Promise.allSettled([
         lookupRelease(wiki, seed),
+        lookupSingle(mb, seed),
         lookupRecording(mb, seed),
         lookupTrack(itunes, seed, args.country),
       ]);
-      if (wpSettled.status === 'fulfilled') wpResult = wpSettled.value;
-      else warnings.push(`${seed.artist} — ${seed.title}: Wikipedia 失敗 (${wpSettled.reason?.message})`);
-      if (mbSettled.status === 'fulfilled') mbResult = mbSettled.value;
-      else warnings.push(`${seed.artist} — ${seed.title}: MusicBrainz 失敗 (${mbSettled.reason?.message})`);
-      if (itSettled.status === 'fulfilled') itResult = itSettled.value;
-      else warnings.push(`${seed.artist} — ${seed.title}: iTunes 失敗 (${itSettled.reason?.message})`);
+      const names = ['Wikipedia', 'MusicBrainz シングル', 'MusicBrainz レコーディング', 'iTunes'];
+      const values = settled.map((s, n) => {
+        if (s.status === 'fulfilled') return s.value;
+        warnings.push(`${seed.artist} — ${seed.title}: ${names[n]} 失敗 (${s.reason?.message})`);
+        return null;
+      });
+      [wpResult, sglResult, mbResult, itResult] = values;
       console.log(
-        `wiki=${wpResult?.year ?? '-'} mb=${mbResult?.year ?? '-'} itunes=${itResult?.previewUrl ? 'preview' : '-'}`,
+        `wiki=${wpResult?.year ?? '-'} single=${sglResult?.year ?? '-'} rec=${mbResult?.year ?? '-'} itunes=${itResult?.previewUrl ? 'preview' : '-'}`,
       );
     }
 
@@ -205,17 +209,16 @@ async function buildOne(seedPath, args, overrides) {
       override: ov.year ?? null,
       seedYear: seed.year,
       wikipediaYear: wpResult?.year ?? null,
-      musicbrainzYear: mbResult?.year ?? null,
+      singleYear: sglResult?.year ?? null,
+      recordingYear: mbResult?.year ?? null,
       itunesYear: itResult?.releaseDate ? Number(itResult.releaseDate.slice(0, 4)) : null,
     });
-    for (const w of picked.warnings) {
-      // オフラインモードでは MusicBrainz を引かないのが当たり前なので警告しない
-      if (args.offline && /で見つからず/.test(w)) continue;
-      warnings.push(`${seed.artist} — ${seed.title}: ${w}`);
-    }
+    // オフラインでは照合相手がいないので、シードに年がある限り警告は出ない
+    for (const w of picked.warnings) warnings.push(`${seed.artist} — ${seed.title}: ${w}`);
 
     if (picked.year == null) {
-      missing.push({ ...seed, reason: '年を決定できませんでした' });
+      // 推測で埋めるくらいなら落とす。理由（食い違い／裏が取れない）はそのまま残す。
+      missing.push({ ...seed, reason: picked.warnings[picked.warnings.length - 1] ?? '年が不明' });
       continue;
     }
 

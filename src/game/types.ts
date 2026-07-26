@@ -11,7 +11,13 @@
 // ---------------------------------------------------------------------------
 
 export type YearSource = 'manual' | 'wikipedia' | 'musicbrainz' | 'itunes';
-export type YearConfidence = 'high' | 'low';
+/**
+ * 年の裏取りの度合い。
+ *   high   … 人が書いた年、または独立した2ソースが一致した年
+ *   medium … 1ソースでしか確認できていない年
+ *   low    … 裏が取れていない年（生成時に落とすので、通常はパックに入らない）
+ */
+export type YearConfidence = 'high' | 'medium' | 'low';
 
 export interface PreviewSource {
   url: string;
