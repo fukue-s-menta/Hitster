@@ -97,50 +97,43 @@ describe('similarity / bestMatch', () => {
 
 describe('pickYear', () => {
   it('overrides が最優先', () => {
-    const r = pickYear({ override: 1975, musicbrainzYear: 2011, itunesYear: 2011 });
+    const r = pickYear({ override: 1975, wikipediaYear: 2011, musicbrainzYear: 2011 });
     expect(r).toMatchObject({ year: 1975, yearSource: 'manual', yearConfidence: 'high' });
-    expect(r.warnings[0]).toMatch(/MusicBrainz/);
   });
 
-  it('シードに年が無ければ MusicBrainz を使う', () => {
-    const r = pickYear({ musicbrainzYear: 1975, itunesYear: 2011 });
-    expect(r).toMatchObject({ year: 1975, yearSource: 'musicbrainz', yearConfidence: 'high' });
-  });
-
-  it('リマスター盤で iTunes とずれたら警告する', () => {
-    const r = pickYear({ musicbrainzYear: 1975, itunesYear: 2011 });
-    expect(r.warnings.join()).toMatch(/リマスター盤/);
-  });
-
-  // MusicBrainz の recording 検索はベスト盤・再録音を引き当てることがあるため、
-  // 人間が書いたシードの年より優先させてはいけない（実測で31/168曲が壊れた）。
-  it('シードの年は MusicBrainz より優先される', () => {
-    const r = pickYear({ seedYear: 1983, musicbrainzYear: 2022 });
+  // 人が書いた年 > 自動取得。実測で Wikipedia 96.3% / MusicBrainz 84.7% だったため、
+  // どちらも人手の年を覆さない。
+  it('シードの年は自動取得より優先される', () => {
+    const r = pickYear({ seedYear: 1983, wikipediaYear: 1984, musicbrainzYear: 2022 });
     expect(r).toMatchObject({ year: 1983, yearSource: 'manual', yearConfidence: 'high' });
   });
 
-  it('大きく食い違うときは別録音の可能性を警告する', () => {
-    expect(pickYear({ seedYear: 1983, musicbrainzYear: 2022 }).warnings.join()).toMatch(
-      /別録音・ベスト盤/,
+  it('シードと食い違ったソースは名前つきで警告する', () => {
+    const w = pickYear({ seedYear: 1983, wikipediaYear: 1984, musicbrainzYear: 2022 }).warnings.join();
+    expect(w).toMatch(/Wikipedia は 1984。要確認/);
+    expect(w).toMatch(/MusicBrainz は 2022 で \+39 年。別録音・ベスト盤/);
+  });
+
+  it('シードと一致すれば警告は出ない', () => {
+    expect(pickYear({ seedYear: 1990, wikipediaYear: 1990, musicbrainzYear: 1990 }).warnings).toEqual(
+      [],
     );
   });
 
-  it('僅差の食い違いは要確認として警告する', () => {
-    const r = pickYear({ seedYear: 1986, musicbrainzYear: 1985 });
-    expect(r.year).toBe(1986);
-    expect(r.warnings.join()).toMatch(/要確認/);
+  it('シードが無ければ Wikipedia を採用し、信頼度は high', () => {
+    const r = pickYear({ wikipediaYear: 1979, musicbrainzYear: 2003 });
+    expect(r).toMatchObject({ year: 1979, yearSource: 'wikipedia', yearConfidence: 'high' });
+    expect(r.warnings.join()).toMatch(/MusicBrainz は 2003/);
   });
 
-  it('シードと MusicBrainz が一致すれば警告は出ない', () => {
-    expect(pickYear({ seedYear: 1990, musicbrainzYear: 1990 }).warnings).toEqual([]);
+  // 日本の楽曲では原盤ではなくベスト盤を拾うことがあるので low に落とす
+  it('MusicBrainz しか無ければ採用するが信頼度は low', () => {
+    const r = pickYear({ musicbrainzYear: 1985 });
+    expect(r).toMatchObject({ year: 1985, yearSource: 'musicbrainz', yearConfidence: 'low' });
+    expect(r.warnings.join()).toMatch(/要目視確認/);
   });
 
-  it('MusicBrainz が無ければシードCSVの年を使う', () => {
-    const r = pickYear({ seedYear: 1990, itunesYear: 2005 });
-    expect(r).toMatchObject({ year: 1990, yearSource: 'manual' });
-  });
-
-  it('最後の手段が iTunes、そのときは信頼度 low', () => {
+  it('最後の手段が iTunes、そのときも low', () => {
     const r = pickYear({ itunesYear: 2011 });
     expect(r).toMatchObject({ year: 2011, yearSource: 'itunes', yearConfidence: 'low' });
   });

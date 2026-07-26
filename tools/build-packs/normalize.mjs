@@ -170,24 +170,35 @@ export function bestMatch(seed, candidates, threshold = 0.72) {
 
 /**
  * 年の採用ルール:
- *   overrides.json > シードCSVの year > MusicBrainz first-release-date > iTunes releaseDate
+ *   overrides.json > シードCSVの year > Wikipedia > MusicBrainz > iTunes
  *
- * 仕様書 §3.2 は「MusicBrainz を正とする」としていたが、実測でこれは日本の楽曲に
- * 対して成立しないことが分かったため、人間が明示した年を上に置いている。
+ * この順序は推測ではなく実測で決めている。人手で検証した J-POP 60曲を正解データ
+ * として各ソースの一致率を測った結果（tools/build-packs/audit.mjs, 2026-07-26）:
  *
- * 2026-07-25 の実測（J-POP 168曲）: MusicBrainz を優先すると 31曲で年が変わり、
- * その多くが誤りだった。recording 検索が原盤ではなくベスト盤・再録音・セルフカバーの
- * first-release-date を引き当てるためで、「め組のひと」1983→2022、
- * 「ダンシング・オールナイト」1980→2007、「赤いスイートピー」1982→2004 のように
- * 数十年ずれる。昭和歌謡ほど顕著。
+ *   Wikipedia   回答 90.0%  完全一致 96.3%   ← 外れ2件も「どの版か」の解釈違いで実質誤りなし
+ *   MusicBrainz 回答 98.3%  完全一致 84.7%   ← 銀河鉄道999 +24年 など致命的な外れが残る
+ *   (release group 経由)    完全一致 94.2%   ← 回答率が86.7%と低く、外れ2件が+33年/+14年
  *
- * よって MusicBrainz は「シードに年が書かれていない曲を補完する」役に回す。
- * 食い違いは警告として必ず残し、人間がどちらの誤りかを判断できるようにする。
+ * よって Wikipedia を自動取得の主ソースとし、MusicBrainz はその補助に降格する。
+ * MusicBrainz の recording 検索は原盤ではなくベスト盤・再録音を拾うことがあり、
+ * 日本の楽曲では信頼できない（limit を10→50に増やしても84.7%止まりだった）。
+ *
+ * 人が明示した年（overrides / シードCSV）は引き続き最優先。
+ * 自動取得に頼った年は yearConfidence を下げ、答え合わせ画面に注記を出す。
  *
  * iTunes の releaseDate は「その音源が収録された盤」の日付なので、リマスター盤だと
- * 原曲の年からずれる。最後の手段としてのみ使い、必ず low 信頼度を付ける。
+ * 原曲の年からずれる。最後の手段としてのみ使う。
+ *
+ * なお Wikipedia は発売月も取れるが、ここでは年しか採用しない。月精度を全パックに
+ * 広げるとゲームの難易度が大きく変わるため、月はシードCSVでの明示に限る。
  */
-export function pickYear({ override = null, musicbrainzYear = null, itunesYear = null, seedYear = null }) {
+export function pickYear({
+  override = null,
+  seedYear = null,
+  wikipediaYear = null,
+  musicbrainzYear = null,
+  itunesYear = null,
+}) {
   const warnings = [];
 
   if (override != null) {
@@ -198,49 +209,44 @@ export function pickYear({ override = null, musicbrainzYear = null, itunesYear =
   }
 
   if (seedYear != null) {
-    if (musicbrainzYear != null && musicbrainzYear !== seedYear) {
-      const gap = musicbrainzYear - seedYear;
+    // 人手の年を採用しつつ、自動取得と食い違ったら見直しの材料として残す
+    for (const [name, got] of [
+      ['Wikipedia', wikipediaYear],
+      ['MusicBrainz', musicbrainzYear],
+    ]) {
+      if (got == null || got === seedYear) continue;
+      const gap = got - seedYear;
       warnings.push(
         Math.abs(gap) >= 5
-          ? `シードの ${seedYear} を採用（MusicBrainz は ${musicbrainzYear} で ${gap > 0 ? '+' : ''}${gap} 年。別録音・ベスト盤を拾っている可能性が高い）`
-          : `シードの ${seedYear} を採用（MusicBrainz は ${musicbrainzYear}。要確認）`,
+          ? `シードの ${seedYear} を採用（${name} は ${got} で ${gap > 0 ? '+' : ''}${gap} 年。別録音・ベスト盤を拾っている可能性が高い）`
+          : `シードの ${seedYear} を採用（${name} は ${got}。要確認）`,
       );
     }
     return { year: seedYear, yearSource: 'manual', yearConfidence: 'high', warnings };
   }
 
-  if (musicbrainzYear != null) {
-    if (itunesYear != null && Math.abs(itunesYear - musicbrainzYear) >= 2) {
+  if (wikipediaYear != null) {
+    if (musicbrainzYear != null && Math.abs(musicbrainzYear - wikipediaYear) >= 5) {
       warnings.push(
-        `iTunes の ${itunesYear} と ${itunesYear - musicbrainzYear} 年ずれています（リマスター盤の可能性）`,
+        `Wikipedia の ${wikipediaYear} を採用（MusicBrainz は ${musicbrainzYear}。要確認）`,
       );
     }
-    return { year: musicbrainzYear, yearSource: 'musicbrainz', yearConfidence: 'high', warnings };
+    return { year: wikipediaYear, yearSource: 'wikipedia', yearConfidence: 'high', warnings };
+  }
+
+  if (musicbrainzYear != null) {
+    warnings.push(
+      `Wikipedia で見つからず、MusicBrainz の ${musicbrainzYear} を採用しました（日本の楽曲では誤りやすいので要目視確認）`,
+    );
+    return { year: musicbrainzYear, yearSource: 'musicbrainz', yearConfidence: 'low', warnings };
   }
 
   if (itunesYear != null) {
-    warnings.push('MusicBrainz で見つからず、iTunes の年を採用しました（要目視確認）');
+    warnings.push('Wikipedia / MusicBrainz で見つからず、iTunes の年を採用しました（要目視確認）');
     return { year: itunesYear, yearSource: 'itunes', yearConfidence: 'low', warnings };
   }
 
   return { year: null, yearSource: null, yearConfidence: 'low', warnings: ['年を決定できませんでした'] };
-}
-
-/**
- * 発売月の妥当性チェック。年が一致しているのに月が食い違う場合だけ警告する。
- * iTunes の releaseDate は「その音源が収録された盤」の日付なので月も当てにならない。
- * あくまで人が書いた月を見直すためのヒントとして扱い、採用はしない。
- */
-export function checkMonth({ seedYear = null, seedMonth = null, itunesDate = null }) {
-  if (seedMonth == null || !itunesDate) return [];
-  const m = /^(\d{4})-(\d{2})/.exec(itunesDate);
-  if (!m) return [];
-  if (Number(m[1]) !== seedYear) return [];
-  const itunesMonth = Number(m[2]);
-  if (itunesMonth === seedMonth) return [];
-  return [
-    `発売月 ${seedMonth}月 は iTunes の ${itunesMonth}月 と異なります（配信/CD/収録盤の違いかもしれません。要確認）`,
-  ];
 }
 
 /** "1985-04-24" / "1985" / "" -> 1985 | null */

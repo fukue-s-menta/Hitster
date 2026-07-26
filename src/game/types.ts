@@ -10,7 +10,7 @@
 // 問題プール
 // ---------------------------------------------------------------------------
 
-export type YearSource = 'musicbrainz' | 'itunes' | 'manual';
+export type YearSource = 'manual' | 'wikipedia' | 'musicbrainz' | 'itunes';
 export type YearConfidence = 'high' | 'low';
 
 export interface PreviewSource {

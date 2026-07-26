@@ -22,6 +22,7 @@ import { fileURLToPath } from 'node:url';
 
 import { createClient } from './http.mjs';
 import { lookupRecording } from './musicbrainz.mjs';
+import { lookupRelease } from './wikipedia.mjs';
 import { lookupTrack, upscaleArtwork } from './itunes.mjs';
 import {
   buildPack,
@@ -151,6 +152,13 @@ async function buildOne(seedPath, args, overrides) {
   // プレビューURLの生存確認は audio-ssl.itunes.apple.com（静的配信）宛てで、
   // Search API の 20req/分 とは別物。同じ絞りをかけると1曲あたり3.2秒余計に
   // かかるだけなので、別クライアントで軽く回す。
+  // Wikipedia は年の主ソース。Wikimedia の方針に従い連絡先入りUAで、直列＋間隔で回す。
+  const wiki = args.offline
+    ? null
+    : createClient({
+        minIntervalMs: 250,
+        userAgent: `YearLinePackBuilder/1.0 ( ${args.contact} )`,
+      });
   const cdn = args.offline
     ? null
     : createClient({
@@ -171,31 +179,38 @@ async function buildOne(seedPath, args, overrides) {
       continue;
     }
 
+    let wpResult = null;
     let mbResult = null;
     let itResult = null;
     if (!args.offline) {
       process.stdout.write(`  [${i + 1}/${seeds.length}] ${seed.artist} — ${seed.title} ... `);
       // 別ホストで絞りも独立しているので同時に投げる。直列だと待ち時間が足し算になる。
-      const [mbSettled, itSettled] = await Promise.allSettled([
+      const [wpSettled, mbSettled, itSettled] = await Promise.allSettled([
+        lookupRelease(wiki, seed),
         lookupRecording(mb, seed),
         lookupTrack(itunes, seed, args.country),
       ]);
+      if (wpSettled.status === 'fulfilled') wpResult = wpSettled.value;
+      else warnings.push(`${seed.artist} — ${seed.title}: Wikipedia 失敗 (${wpSettled.reason?.message})`);
       if (mbSettled.status === 'fulfilled') mbResult = mbSettled.value;
       else warnings.push(`${seed.artist} — ${seed.title}: MusicBrainz 失敗 (${mbSettled.reason?.message})`);
       if (itSettled.status === 'fulfilled') itResult = itSettled.value;
       else warnings.push(`${seed.artist} — ${seed.title}: iTunes 失敗 (${itSettled.reason?.message})`);
-      console.log(`mb=${mbResult?.year ?? '-'} itunes=${itResult?.previewUrl ? 'preview' : '-'}`);
+      console.log(
+        `wiki=${wpResult?.year ?? '-'} mb=${mbResult?.year ?? '-'} itunes=${itResult?.previewUrl ? 'preview' : '-'}`,
+      );
     }
 
     const picked = pickYear({
       override: ov.year ?? null,
+      seedYear: seed.year,
+      wikipediaYear: wpResult?.year ?? null,
       musicbrainzYear: mbResult?.year ?? null,
       itunesYear: itResult?.releaseDate ? Number(itResult.releaseDate.slice(0, 4)) : null,
-      seedYear: seed.year,
     });
     for (const w of picked.warnings) {
       // オフラインモードでは MusicBrainz を引かないのが当たり前なので警告しない
-      if (args.offline && w.startsWith('MusicBrainz で見つからず')) continue;
+      if (args.offline && /で見つからず/.test(w)) continue;
       warnings.push(`${seed.artist} — ${seed.title}: ${w}`);
     }
 
