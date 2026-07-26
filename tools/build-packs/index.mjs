@@ -305,6 +305,13 @@ async function buildOne(seedPath, args, overrides) {
   return pack;
 }
 
+/** 今回生成したパックで既存の一覧を更新する。触っていないパックはそのまま残す。 */
+function mergeIndexEntries(previous, current) {
+  const byId = new Map(previous.map((p) => [p.id, p]));
+  for (const p of current) byId.set(p.id, p);
+  return [...byId.values()].sort((a, b) => a.id.localeCompare(b.id));
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const overrides = await loadOverrides();
@@ -325,25 +332,37 @@ async function main() {
   const packs = [];
   for (const f of seedFiles) packs.push(await buildOne(f, args, overrides));
 
-  // 一覧（アプリ側はこれを読んでパック選択画面を作る）
+  // 一覧（アプリ側はこれを読んでパック選択画面を作る）。
+  // --seed で一部だけ再生成したときに他のパックを消さないよう、既存の一覧に上書きする。
   const indexPath = path.join(args.out, 'index.json');
+  let previousEntries = [];
+  if (existsSync(indexPath)) {
+    try {
+      previousEntries = JSON.parse(await readFile(indexPath, 'utf8')).packs ?? [];
+    } catch {
+      previousEntries = [];
+    }
+  }
   await writeFile(
     indexPath,
     `${JSON.stringify(
       {
         version: new Date().toISOString().slice(0, 10),
-        packs: packs.map((p) => ({
-          id: p.id,
-          name: p.name,
-          locale: p.locale,
-          version: p.version,
-          yearRange: p.yearRange,
-          theme: p.theme,
-          trackCount: p.tracks.length,
-          providers: ['preview', 'youtube', 'spotify', 'appleMusic'].filter((k) =>
-            p.tracks.some((t) => t.sources[k]),
-          ),
-        })),
+        packs: mergeIndexEntries(
+          previousEntries,
+          packs.map((p) => ({
+            id: p.id,
+            name: p.name,
+            locale: p.locale,
+            version: p.version,
+            yearRange: p.yearRange,
+            theme: p.theme,
+            trackCount: p.tracks.length,
+            providers: ['preview', 'youtube', 'spotify', 'appleMusic'].filter((k) =>
+              p.tracks.some((t) => t.sources[k]),
+            ),
+          })),
+        ),
       },
       null,
       2,

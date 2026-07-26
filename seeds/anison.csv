@@ -1,47 +1,133 @@
 # id: anison
-# name: アニメソング
+# name: アニメ・特撮ソング
 # locale: ja-JP
 # theme-hue: 8
 #
 # 年だけのパック。コード変更は不要で、このCSVを置いて npm run build:packs するだけ。
 # jpop-showa-reiwa と重複する曲があっても、トラックIDが同じなら山札では1枚に
 # まとまるので気にしなくてよい。
+#
+# 年は「その主題歌が最初に世に出た年」。放送開始年とずれることがあるので、
+# オンライン生成で MusicBrainz と食い違ったものは report.md の警告を見て、
+# 必要なら seeds/overrides.json で確定させること。
 title,artist,year,tags
 鉄腕アトム,上高田少年合唱団,1963,anime|60s
+ウルトラマンの歌,みすず児童合唱団,1966,anime|60s|tokusatsu
+ウルトラセブンの歌,ジ・エコーズ,1967,anime|60s|tokusatsu
 ゲゲゲの鬼太郎,熊倉一雄,1968,anime|60s
+ゆけゆけ飛雄馬,アンサンブル・ボッカ,1968,anime|60s
+サザエさん,宇野ゆう子,1969,anime|60s
+レッツゴー!! ライダーキック,藤浩一,1971,anime|70s|tokusatsu
+元祖天才バカボンの春,アイドル・フォー,1971,anime|70s
 マジンガーZ,水木一郎,1972,anime|70s
 科学忍者隊ガッチャマン,子門真人,1972,anime|70s
+デビルマンのうた,十田敬三,1972,anime|70s
+ど根性ガエル,石川進,1972,anime|70s
+侍ジャイアンツ,新井忠男,1973,anime|70s
+キューティーハニー,前川陽子,1973,anime|70s
+エースをねらえ!,大杉久美子,1973,anime|70s
 アルプスの少女ハイジ,伊集加代子,1974,anime|70s
 宇宙戦艦ヤマト,ささきいさお,1974,anime|70s
-秘密戦隊ゴレンジャー,ささきいさお,1975,anime|70s
+やつらの足音のバラード,かまやつひろし,1974,anime|70s
+秘密戦隊ゴレンジャー,ささきいさお,1975,anime|70s|tokusatsu
+とべ! グレンダイザー,ささきいさお,1975,anime|70s
+とんちんかんちん一休さん,相内恵,1975,anime|70s
+タイムボカン,山本正之,1975,anime|70s
 キャンディ・キャンディ,堀江美都子,1976,anime|70s
+草原のマルコ,大杉久美子,1976,anime|70s
+超電磁ロボ コン・バトラーV,水木一郎,1976,anime|70s
+ヤッターマンの歌,山本正之,1977,anime|70s
 ガンダーラ,ゴダイゴ,1978,anime|70s
+ペリーヌものがたり,大杉久美子,1978,anime|70s
 翔べ! ガンダム,池田鴻,1979,anime|70s
 ドラえもんのうた,大杉久美子,1979,anime|70s
 炎のたからもの,ボビー・コールドウェル,1979,anime|70s
+花の子ルンルン,堀江美都子,1979,anime|70s
+薔薇は美しく散る,鈴木宏子,1979,anime|70s
+誰がために,成田賢,1979,anime|70s
+ラムのラブソング,松谷祐子,1981,anime|80s
+宇宙大帝ゴッドマーズ,樋浦一帆,1981,anime|80s
+疾風ザブングル,串田アキラ,1982,anime|80s
+風の谷のナウシカ,安田成美,1984,anime|80s
 愛をとりもどせ!!,クリスタルキング,1984,anime|80s
-北斗の拳 TOUGH BOY,TOM★CAT,1987,anime|80s
-アンパンマンのマーチ,ドリーミング,1988,anime|80s
+Ζ・刻をこえて,鮎川麻弥,1985,anime|80s
+水の星へ愛をこめて,森口博子,1985,anime|80s
+うしろゆびさされ組,うしろゆびさされ組,1985,anime|80s
+君をのせて,井上あずみ,1986,anime|80s
+摩訶不思議アドベンチャー!,高橋洋樹,1986,anime|80s
+ペガサス幻想,MAKE-UP,1986,anime|80s
+悲しみよこんにちは,斉藤由貴,1986,anime|80s
 Get Wild,TM NETWORK,1987,anime|80s
+TOUGH BOY,TOM★CAT,1987,anime|80s
+夏のミラージュ,和田加奈子,1987,anime|80s
+となりのトトロ,井上あずみ,1988,anime|80s
+アンパンマンのマーチ,ドリーミング,1988,anime|80s
+アクティブ・ハート,日高のり子,1988,anime|80s
+じゃじゃ馬にさせないで,西尾えつ子,1989,anime|80s
 ムーンライト伝説,DALI,1992,anime|90s
+微笑みの爆弾,馬渡松子,1992,anime|90s
+君が好きだと叫びたい,BAAD,1993,anime|90s
 勇気100%,光GENJI,1993,anime|90s
+Get along,林原めぐみ,1995,anime|90s
 そばかす,JUDY AND MARY,1996,anime|90s
 名探偵コナン メイン・テーマ,大野克夫,1996,anime|90s
+約束はいらない,坂本真綾,1996,anime|90s
+YOU GET TO BURNING,松澤由美,1996,anime|90s
 謎,小松未歩,1997,anime|90s
 魂のルフラン,高橋洋子,1997,anime|90s
 めざせポケモンマスター,松本梨香,1997,anime|90s
+輪舞-revolution,奥井雅美,1997,anime|90s
+Tank!,SEATBELTS,1998,anime|90s
+1/3の純情な感情,SIAM SHADE,1998,anime|90s
+Catch You Catch Me,グミ,1998,anime|90s
 Butter-Fly,和田光司,1999,anime|90s
+ウィーアー!,きただにひろし,1999,anime|90s
+鳥の詩,Lia,2000,anime|00s
+Believe,Folder5,2000,anime|00s
 secret base ～君がくれたもの～,ZONE,2001,anime|00s
+inner universe,Origa,2002,anime|00s
+INVOKE,T.M.Revolution,2002,anime|00s
+*～アスタリスク～,ORANGE RANGE,2004,anime|00s
+GO!!!,FLOW,2004,anime|00s
 創聖のアクエリオン,AKINO,2005,anime|00s
+緋色の空,川田まみ,2005,anime|00s
 God knows...,平野綾,2006,anime|00s
 ハレ晴レユカイ,平野綾,2006,anime|00s
+COLORS,FLOW,2006,anime|00s
+メグメル,eufonius,2007,anime|00s
+もってけ! セーラーふく,泉こなた,2007,anime|00s
 星間飛行,中島愛,2008,anime|00s
 ライオン,May'n×中島愛,2008,anime|00s
+resonance,T.M.Revolution,2008,anime|00s
+プレパレード,釘宮理恵,2008,anime|00s
 only my railgun,fripSide,2009,anime|00s
 Don't say "lazy",桜高軽音部,2009,anime|00s
+Cagayake!GIRLS,桜高軽音部,2009,anime|00s
+恋愛サーキュレーション,花澤香菜,2009,anime|00s
+曇天,DOES,2009,anime|00s
+again,YUI,2009,anime|00s
+コネクト,ClariS,2011,anime|10s
+Magia,Kalafina,2011,anime|10s
 oath sign,LiSA,2011,anime|10s
+My Dearest,supercell,2011,anime|10s
+オリオンをなぞる,UNISON SQUARE GARDEN,2011,anime|10s
+crossing field,LiSA,2012,anime|10s
 紅蓮の弓矢,Linked Horizon,2013,anime|10s
+自由の翼,Linked Horizon,2013,anime|10s
 unravel,TK from 凛として時雨,2014,anime|10s
 Rising Hope,LiSA,2014,anime|10s
+光るなら,Goose house,2014,anime|10s
+ideal white,綾野ましろ,2014,anime|10s
+イマジネーション,SPYAIR,2014,anime|10s
 シュガーソングとビターステップ,UNISON SQUARE GARDEN,2015,anime|10s
+THE HERO!! ～怒れる拳に火をつけろ～,JAM Project,2015,anime|10s
+Redo,鈴木このみ,2016,anime|10s
+fantastic dreamer,Machico,2016,anime|10s
+THE DAY,ポルノグラフィティ,2016,anime|10s
+ようこそジャパリパークへ,どうぶつビスケッツ×PPP,2017,anime|10s
+Peace Sign,米津玄師,2017,anime|10s
+Deal with the devil,Tia,2017,anime|10s
+POP TEAM EPIC,上坂すみれ,2018,anime|10s
+KISS OF DEATH,中島美嘉,2018,anime|10s
 Sincerely,TRUE,2018,anime|10s
+Touch off,UVERworld,2019,anime|10s
