@@ -11,6 +11,7 @@ import { PlayerList } from '../components/PlayerList';
 import { Shell } from '../components/Shell';
 import { DJPanel } from './play/DJPanel';
 import { PlacePanel } from './play/PlacePanel';
+import { PlanPanel } from './play/PlanPanel';
 import { RevealPanel } from './play/RevealPanel';
 import { ResolvedPanel } from './play/ResolvedPanel';
 import { StealPanel } from './play/StealPanel';
@@ -22,6 +23,11 @@ export function Play() {
   const [volume, setVolume] = useState(0.85);
   const [muted, setMuted] = useState(false);
   const [ackedTurn, setAckedTurn] = useState<string | null>(null);
+  /**
+   * 置きたい位置。曲を聴いている間に目星をつけ、そのまま配置画面へ引き継ぐ。
+   * 曲が流れている最中こそ考えたいので、DJ画面と配置画面で同じ状態を共有する。
+   */
+  const [plannedSlot, setPlannedSlot] = useState<number | null>(null);
 
   useEffect(() => {
     if (ready && !game) navigate('/', { replace: true });
@@ -42,6 +48,11 @@ export function Play() {
     () => (currentTrackId ? (index.get(currentTrackId) ?? null) : null),
     [currentTrackId, index],
   );
+
+  // 出題が変われば目星は捨てる。手番の交代とスキップの両方がこれで拾える。
+  useEffect(() => {
+    setPlannedSlot(null);
+  }, [currentTrackId]);
 
   const onEnded = useCallback(() => dispatch({ type: 'FINISH_PLAYBACK' }), [dispatch]);
 
@@ -134,6 +145,17 @@ export function Play() {
               onSkip={() => dispatch({ type: 'SKIP_TRACK' })}
               onFreeCard={(playerId) => dispatch({ type: 'CLAIM_FREE_CARD', playerId })}
               faceDown={game.config.startMode === 'facedown' ? faceDown : null}
+              // 置き場所を考えられるのは曲を聴いてから。再生前は出さない。
+              plan={
+                phase === 'playing' ? (
+                  <PlanPanel
+                    index={index}
+                    timeline={timeline}
+                    slot={plannedSlot}
+                    onSelectSlot={setPlannedSlot}
+                  />
+                ) : null
+              }
             />
             {phase === 'playing' && playback.status !== 'playing' && playback.status !== 'countdown' && (
               <button
@@ -154,6 +176,8 @@ export function Play() {
             index={index}
             timeline={timeline}
             activeName={activeName}
+            slot={plannedSlot}
+            onSelectSlot={setPlannedSlot}
             onPlace={(slotIndex) => dispatch({ type: 'PLACE_CARD', slotIndex })}
           />
         );

@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 
 import { FREE_CARD_COST, SKIP_COST, modeRules } from '../../../game/rules';
 import type { GameState } from '../../../game/types';
@@ -22,6 +22,8 @@ export interface DJPanelProps {
   onFreeCard: (playerId: string) => void;
   /** 伏せ検知方式のとき */
   faceDown: { support: FaceDownSupport; armed: boolean; enable: () => Promise<boolean> } | null;
+  /** 時計の直下に差し込むもの。再生中は置き場所を考えるタイムラインが入る。 */
+  plan?: ReactNode;
 }
 
 /**
@@ -40,6 +42,7 @@ export function DJPanel({
   onSkip,
   onFreeCard,
   faceDown,
+  plan = null,
 }: DJPanelProps) {
   const { config } = game;
   const info = providerInfo(config.provider);
@@ -104,6 +107,12 @@ export function DJPanel({
           </div>
         </>
       )}
+
+      {/*
+        置き場所を考えるためのタイムライン。時計のすぐ下に置く。曲を聴いている
+        間に見るものなので、音量やトークンより先に来ないと画面外に出てしまう。
+      */}
+      {plan}
 
       {idle && config.startMode === 'facedown' && faceDown && (
         <FaceDownHint faceDown={faceDown} />
@@ -195,7 +204,12 @@ export function DJPanel({
         </div>
       )}
 
-      {playing && config.provider !== 'manual' && (
+      {/*
+        外部の音楽アプリに渡す方式だけ注意を出す。preview はアプリ自身が鳴らし、
+        画面には曲の情報が一切出ないので伏せる必要がない。むしろ聴きながら
+        タイムラインを見て置き場所を考えてほしいので、伏せろとは言わない。
+      */}
+      {playing && config.provider !== 'manual' && config.provider !== 'preview' && (
         <p className="muted center">端末を伏せるか、画面を他の人に見せないようにしてください。</p>
       )}
     </>

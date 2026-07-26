@@ -2,7 +2,8 @@
  * ブラウザでの通し確認。
  *   1. 4人で1ゲームを最後まで進められるか
  *   2. 答え合わせ前に、出題中の曲の情報が DOM に出ていないか
- *   3. カウントダウンありでも play() がタップの有効期間中に呼ばれているか
+ *   3. 再生中につけた置き場所の目星が、配置画面へ引き継がれるか
+ *   4. カウントダウンありでも play() がタップの有効期間中に呼ばれているか
  *
  * 実行:
  *   npm run build
@@ -100,6 +101,10 @@ async function assertNoSpoiler(where) {
 const seen = { steal: 0, reveal: 0, freeCard: 0, skip: 0, handoff: 0 };
 let turns = 0;
 let finished = false;
+/** 再生中の目星が配置画面へ引き継がれるかの確認状況 */
+const plan = { checked: false, carried: false };
+// 配置画面の判定はボタンで行う。本文の言い回しは目星の有無で変わるため。
+const placeButton = page.getByRole('button', { name: /^(ここに置く|位置を選んでください)$/ });
 
 for (turns = 0; turns < 900; turns++) {
   if (await page.getByRole('button', { name: 'もう一度遊ぶ' }).count()) {
@@ -131,14 +136,38 @@ for (turns = 0; turns < 900; turns++) {
     }
     await page.getByRole('button', { name: '▶ 曲を流す' }).click();
     if (turns < 40) await assertNoSpoiler('DJ画面(再生中)');
+
+    // 再生中にタイムラインで目星をつけられ、それが配置画面へ引き継がれるか。
+    // 一度確かめれば十分なので最初の手番だけ。
+    let planned = false;
+    if (!plan.checked) {
+      const djSlots = page.locator('.timeline .slot:not([disabled])');
+      if ((await djSlots.count()) > 0) {
+        await djSlots.first().click();
+        planned = (await djSlots.first().getAttribute('aria-pressed')) === 'true';
+        if (!planned) errors.push('再生中のタイムラインで位置を選べなかった');
+        plan.checked = true;
+      }
+    }
+
     await page.getByRole('button', { name: '■ ここまでにする' }).click();
+
+    if (planned) {
+      await placeButton.waitFor();
+      const placeSlot = page.locator('.timeline .slot').first();
+      if ((await placeSlot.getAttribute('aria-pressed')) !== 'true') {
+        errors.push('再生中につけた目星が配置画面に引き継がれていない');
+      } else {
+        plan.carried = true;
+      }
+    }
     continue;
   }
-  if (await page.getByText('置きたい位置の').count()) {
+  if (await placeButton.count()) {
     if (turns < 40) await assertNoSpoiler('配置画面');
     const slots = page.locator('.timeline .slot:not([disabled])');
     await slots.nth(Math.floor(Math.random() * (await slots.count()))).click();
-    await page.getByRole('button', { name: 'ここに置く' }).click();
+    await placeButton.click();
     continue;
   }
   if (await page.getByText('HITSTER! できます').count()) {
@@ -186,6 +215,7 @@ for (turns = 0; turns < 900; turns++) {
 }
 
 console.log('--- 統計 ---', { turns, finished, ...seen });
+if (!plan.carried) errors.push('再生中に目星をつける導線を確認できなかった');
 if (finished) {
   const t = await page.locator('.screen').innerText();
   console.log('--- 結果画面(冒頭) ---\n' + t.split('\n').slice(0, 6).join('\n'));

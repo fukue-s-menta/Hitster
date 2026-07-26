@@ -1,24 +1,30 @@
-import { useState } from 'react';
-
 import type { GameState, TrackIndex } from '../../../game/types';
 import { Timeline } from '../../components/Timeline';
 import { CardBack } from '../../components/Card';
 
+/**
+ * 配置画面。
+ *
+ * 選んだ位置は Play が持つ。曲を聴いている間に DJ画面でつけた目星を、そのまま
+ * 引き継ぐため（ここで状態を持つと画面が変わった瞬間に選択が消えてしまう）。
+ */
 export function PlacePanel({
   game,
   index,
   timeline,
   activeName,
+  slot,
+  onSelectSlot,
   onPlace,
 }: {
   game: GameState;
   index: TrackIndex;
   timeline: readonly string[];
   activeName: string;
+  slot: number | null;
+  onSelectSlot: (slotIndex: number) => void;
   onPlace: (slotIndex: number) => void;
 }) {
-  const [slot, setSlot] = useState<number | null>(null);
-
   return (
     <>
       <div className="panel stack center">
@@ -27,7 +33,11 @@ export function PlacePanel({
           {/* 伏せたまま置く。曲の情報はここにも載せない。 */}
           <CardBack label="この曲を置く" />
         </div>
-        <p className="muted">今の曲は、いつの曲だと思いますか？ 置きたい位置の「＋」を選んでください。</p>
+        <p className="muted">
+          {slot == null
+            ? '今の曲は、いつの曲だと思いますか？ 置きたい位置の「＋」を選んでください。'
+            : '曲を聴きながらつけた目星です。変えたければ別の「＋」を選んでください。'}
+        </p>
       </div>
 
       <div className="panel panel--flat">
@@ -37,7 +47,7 @@ export function PlacePanel({
           index={index}
           selectable
           selectedSlot={slot}
-          onSelectSlot={setSlot}
+          onSelectSlot={onSelectSlot}
         />
       </div>
 
