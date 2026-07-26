@@ -208,6 +208,7 @@ async function buildOne(seedPath, args, overrides) {
     const picked = pickYear({
       override: ov.year ?? null,
       seedYear: seed.year,
+      yearHint: seed.yearHint,
       wikipediaYear: wpResult?.year ?? null,
       singleYear: sglResult?.year ?? null,
       recordingYear: mbResult?.year ?? null,

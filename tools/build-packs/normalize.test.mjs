@@ -52,6 +52,13 @@ describe('parseSeedCsv', () => {
   it('year 列が無くても読める', () => {
     const seeds = parseSeedCsv('title,artist\nA,B');
     expect(seeds[0].year).toBeNull();
+    expect(seeds[0].yearHint).toBeNull();
+  });
+
+  it('yearHint 列を読む', () => {
+    const seeds = parseSeedCsv('title,artist,year,yearHint\nA,B,,2003\nC,D,,むり');
+    expect(seeds[0]).toMatchObject({ year: null, yearHint: 2003 });
+    expect(seeds[1].yearHint).toBeNull();
   });
 
   it('必須列が無ければ例外', () => {
@@ -161,6 +168,38 @@ describe('pickYear', () => {
 
   it('何も無ければ null', () => {
     expect(pickYear({}).year).toBeNull();
+  });
+
+  // yearHint は「この年のチャートに載っていた」という傍証。年間チャートは
+  // 前年12月発売の曲を翌年に押し上げるので、窓は [hint-1, hint]。
+  describe('yearHint', () => {
+    it('窓の外の候補は使わない', () => {
+      const r = pickYear({ yearHint: 2003, wikipediaYear: 2003, singleYear: 2011 });
+      expect(r).toMatchObject({ year: 2003, yearConfidence: 'medium' });
+      expect(r.warnings.join()).toMatch(/MusicBrainz シングル の 2011 は 2003年のチャートと合わない/);
+    });
+
+    it('前年の発売は窓に入る', () => {
+      expect(pickYear({ yearHint: 2002, wikipediaYear: 2001, singleYear: 2001 })).toMatchObject({
+        year: 2001,
+        yearConfidence: 'high',
+      });
+    });
+
+    it('翌年は窓に入らない', () => {
+      expect(pickYear({ yearHint: 2002, wikipediaYear: 2003 }).year).toBeNull();
+    });
+
+    it('全ての候補が窓の外なら採用しない', () => {
+      const r = pickYear({ yearHint: 2005, wikipediaYear: 2018, singleYear: 2020 });
+      expect(r.year).toBeNull();
+    });
+
+    it('人が書いた年には窓を適用しない', () => {
+      const r = pickYear({ seedYear: 1983, yearHint: 2005, wikipediaYear: 1983 });
+      expect(r).toMatchObject({ year: 1983, yearConfidence: 'high' });
+      expect(r.warnings).toEqual([]);
+    });
   });
 });
 

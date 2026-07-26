@@ -75,6 +75,7 @@ export function parseSeedCsv(text) {
   const iTitle = header.indexOf('title');
   const iArtist = header.indexOf('artist');
   const iYear = header.indexOf('year');
+  const iHint = header.indexOf('yearhint');
   const iTags = header.indexOf('tags');
   if (iTitle < 0 || iArtist < 0) {
     throw new Error('シードCSVに title / artist 列が必要です');
@@ -92,6 +93,10 @@ export function parseSeedCsv(text) {
     const year = ym ? Number(ym[1]) : null;
     const monthNum = ym && ym[2] ? Number(ym[2]) : null;
     const month = monthNum != null && monthNum >= 1 && monthNum <= 12 ? monthNum : null;
+    // yearHint は「正解の年は分からないが、この年のチャートに載っていた」といった
+    // 傍証。年そのものには採らず、自動取得した年の妥当性チェックにだけ使う。
+    const rawHint = iHint >= 0 ? (row[iHint] ?? '').trim() : '';
+    const yearHint = /^\d{4}$/.test(rawHint) ? Number(rawHint) : null;
     const tags =
       iTags >= 0
         ? (row[iTags] ?? '')
@@ -99,7 +104,7 @@ export function parseSeedCsv(text) {
             .map((t) => t.trim())
             .filter(Boolean)
         : [];
-    seeds.push({ title, artist, year, month, tags, line: r + 1 });
+    seeds.push({ title, artist, year, month, yearHint, tags, line: r + 1 });
   }
   return seeds;
 }
@@ -204,12 +209,18 @@ export function bestMatch(seed, candidates, threshold = 0.72) {
  *
  * 人が明示した年（overrides / シードCSV）は引き続き最優先。
  *
+ * yearHint は「正解は分からないが、この年のチャートに載っていた」という傍証。
+ * 年間チャートは前年12月発売の曲を翌年に押し上げるので、[hint-1, hint] を窓とし、
+ * そこから外れた候補は最初から除外する。ベスト盤・再録音を拾った年は窓の外に
+ * 落ちるので、これだけで自動取得の事故の大半を機械的に弾ける。
+ *
  * なお Wikipedia は発売月も取れるが、ここでは年しか採用しない。月精度を全パックに
  * 広げるとゲームの難易度が大きく変わるため、月はシードCSVでの明示に限る。
  */
 export function pickYear({
   override = null,
   seedYear = null,
+  yearHint = null,
   wikipediaYear = null,
   singleYear = null,
   recordingYear = null,
@@ -217,13 +228,13 @@ export function pickYear({
 }) {
   const warnings = [];
   /** 年の決定に使うソース。信用できないものはここに入れない。 */
-  const voters = [
+  const all = [
     ['Wikipedia', wikipediaYear, 'wikipedia'],
     ['MusicBrainz シングル', singleYear, 'musicbrainz'],
   ].filter(([, y]) => y != null);
 
   if (override != null) {
-    for (const [name, got] of voters) {
+    for (const [name, got] of all) {
       if (got !== override) warnings.push(`override ${override} が ${name} の ${got} と異なります`);
     }
     return { year: override, yearSource: 'manual', yearConfidence: 'high', warnings };
@@ -231,7 +242,7 @@ export function pickYear({
 
   if (seedYear != null) {
     // 人手の年を採用しつつ、自動取得と食い違ったら見直しの材料として残す
-    for (const [name, got] of voters) {
+    for (const [name, got] of all) {
       if (got === seedYear) continue;
       const gap = got - seedYear;
       warnings.push(
@@ -241,6 +252,13 @@ export function pickYear({
       );
     }
     return { year: seedYear, yearSource: 'manual', yearConfidence: 'high', warnings };
+  }
+
+  // ここから先は自動取得だけが頼り。傍証の窓から外れた候補はまず落とす。
+  const inWindow = ([, y]) => yearHint == null || (y >= yearHint - 1 && y <= yearHint);
+  const voters = all.filter(inWindow);
+  for (const [name, y] of all.filter((v) => !inWindow(v))) {
+    warnings.push(`${name} の ${y} は ${yearHint}年のチャートと合わないため使いません`);
   }
 
   if (voters.length === 2) {
@@ -258,7 +276,11 @@ export function pickYear({
   if (voters.length === 1) {
     const [[name, year, source]] = voters;
     const other = source === 'wikipedia' ? 'MusicBrainz シングル' : 'Wikipedia';
-    warnings.push(`${other} で確認が取れず、${name} の ${year} だけで採用しました`);
+    warnings.push(
+      yearHint == null
+        ? `${other} で確認が取れず、${name} の ${year} だけで採用しました`
+        : `${other} で確認が取れませんでしたが、${name} の ${year} は ${yearHint}年のチャートと整合するため採用しました`,
+    );
     return { year, yearSource: source, yearConfidence: 'medium', warnings };
   }
 
@@ -366,7 +388,10 @@ export function formatReport(pack, warnings, missing) {
       lines.push('年を調べて、この行の `year` を埋めてシードCSVに戻せば次回から入ります。');
       lines.push('');
       lines.push('```csv');
-      for (const m of fixable) lines.push(`${m.title},${m.artist},,${(m.tags ?? []).join('|')}`);
+      lines.push('title,artist,year,yearHint,tags');
+      for (const m of fixable) {
+        lines.push(`${m.title},${m.artist},,${m.yearHint ?? ''},${(m.tags ?? []).join('|')}`);
+      }
       lines.push('```');
     }
   }
