@@ -40,7 +40,7 @@ jobs:
             ${{ github.event.inputs.seed && format('--seed {0}', github.event.inputs.seed) || '' }}
         timeout-minutes: 300
 
-      - name: 差分があれば PR を作る
+      - name: 生成結果を反映する
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -50,9 +50,30 @@ jobs:
             exit 0
           fi
 
-          BRANCH="packs/update-$(date +%Y%m%d)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # 作業ブランチから手動で回したときは、そのブランチに直接書き戻す。
+          # シードを直して回し直す作業の途中でPRが増えても邪魔なだけなので。
+          # 定時実行（デフォルトブランチ）のときだけPRにする。
+          if [ "${{ github.ref_name }}" != "${{ github.event.repository.default_branch }}" ]; then
+            git add public/packs
+            git commit -m "chore(packs): 問題プールを再生成"
+            git push origin "HEAD:${{ github.ref_name }}"
+            echo "${{ github.ref_name }} に直接反映しました"
+            for f in public/packs/*.report.md; do
+              {
+                echo "<details><summary>$(basename "$f")</summary>"
+                echo
+                cat "$f"
+                echo
+                echo '</details>'
+              } >> "$GITHUB_STEP_SUMMARY"
+            done
+            exit 0
+          fi
+
+          BRANCH="packs/update-$(date +%Y%m%d)"
           git checkout -b "$BRANCH"
           git add public/packs
           git commit -m "chore(packs): 問題プールを再生成"
