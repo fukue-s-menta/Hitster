@@ -12,171 +12,314 @@
   },
   "tracks": [
     {
-      "id": "seed:c011b884",
+      "id": "mb:2b7ab7ca-f8ce-4f09-9bea-90c69bed6abd",
       "title": "イエスタデイ",
       "artist": "Official髭男dism",
       "year": 2019,
       "releaseDate": "2019-08",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9c/7d/88/9c7d883d-4477-bf68-f56f-a726030a63a2/PCCA_04822.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/ea/28/89ea2861-ace6-7c5c-e253-4fb58a3a057b/mzaf_6129626854603365687.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1479397583"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:fed26206",
+      "id": "mb:ff10dec9-8c72-4442-9fb4-09aaa59a616a",
       "title": "まちがいさがし",
       "artist": "菅田将暉",
       "year": 2019,
       "releaseDate": "2019-05",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6d/4c/5d/6d4c5d1e-3881-c741-9ceb-20b6048ed439/jacket_ESXX02067B00Z_550.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bd/f8/0e/bdf80eca-bc2a-f734-6808-c449abe4e262/mzaf_3850022635297773593.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1536318304"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:3f3a1b97",
+      "id": "mb:e006f1b9-2d43-41e7-9258-33bf8f6a79c2",
       "title": "グッバイ宣言",
       "artist": "Chinozo",
       "year": 2020,
       "releaseDate": "2020-12",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/6b/a2/9d6ba2f6-9132-b2bc-c4e0-3dd095377898/859756306436_cover.png/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/7a/e2/a67ae21b-26d4-2d41-4317-0b7e7ee08a00/mzaf_201307258464611380.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1539320812"
+        }
+      },
       "tags": [
         "reiwa",
         "vocaloid"
       ]
     },
     {
-      "id": "seed:623f5231",
+      "id": "mb:11799711-4ca6-4794-b4fa-382913068d4e",
       "title": "KING",
       "artist": "Kanaria",
       "year": 2020,
       "releaseDate": "2020-08",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/3c/70/693c7078-17bf-e0e3-6d15-fc96edf4eb88/093249_J.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/85/49/17854935-1a7b-a432-a431-eb1bad6cfbbb/mzaf_17593403003997510943.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1541979921"
+        }
+      },
       "tags": [
         "reiwa",
         "vocaloid"
       ]
     },
     {
-      "id": "seed:6519cc34",
+      "id": "mb:71664a06-6981-41e7-8493-80ee6db6c3dd",
       "title": "I LOVE...",
       "artist": "Official髭男dism",
       "year": 2020,
       "releaseDate": "2020-01",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/e4/02/d9e4021a-2f24-b25a-925f-b35d78fb9c52/PCCA_70549.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cf/ca/fa/cfcafa45-cb05-7f87-8701-d8b0557eca74/mzaf_3044102232634889311.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1492963535"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:806c9955",
+      "id": "mb:85fec1ca-71ea-4c40-9780-81ca36d71dd0",
       "title": "春を告げる",
       "artist": "yama",
       "year": 2020,
       "releaseDate": "2020-03",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/f0/3c/1bf03cf2-9c8a-9055-6272-82c5d8e8bd38/859755578803_cover.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1a/07/76/1a077672-d395-fd1c-6749-29940e5ceeb4/mzaf_617722005466640578.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1506186636"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:b8a81228",
+      "id": "mb:123828fb-6d31-4b6f-91b3-659465c5f4ed",
       "title": "恋人ごっこ",
       "artist": "マカロニえんぴつ",
       "year": 2020,
       "releaseDate": "2020-01",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/87/88/05/8788059e-117b-439e-f3f1-e0e2da15db31/bigup13058482.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/24/1d/67/241d67b6-a182-4a2e-7a2b-86f7402ed5a2/mzaf_13329407722501148333.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1496731154"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:35ed900a",
+      "id": "mb:e9c534ea-99ad-40ba-b6ac-9319c13474e6",
       "title": "夜行",
       "artist": "ヨルシカ",
       "year": 2020,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/cc/be/b3ccbe35-f29e-ff30-e845-559ec98c9522/20UMGIM00436.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/6b/d8/496bd884-a6f4-a398-9e40-d7d131f45f00/mzaf_7380069913332838823.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1498698119"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:6a53dcbf",
+      "id": "mb:82071b95-0c38-41f4-88d2-ba39f6a6a373",
       "title": "燃えよ",
       "artist": "藤井風",
       "year": 2020,
       "releaseDate": "2020-05",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/2e/2b/852e2b6c-93ec-806a-95b2-8f5eda2f775c/22UMGIM18886.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/4e/5f/6b4e5f95-69e1-9a61-8f5e-1e7eb8b253cf/mzaf_7705365683201086989.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1611482697"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:b4049838",
+      "id": "mb:fdfc897d-4529-4a90-849c-ddf2daa60097",
       "title": "感電",
       "artist": "米津玄師",
       "year": 2020,
       "releaseDate": "2020-08",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6b/0f/0b/6b0f0b3d-e842-5ee1-83a8-1b12142a9dfd/dj.bpfbtyiy.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/f8/4e/2ef84e1e-213f-e0c3-151b-d842cf111486/mzaf_5135862145723223387.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1538265736"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:cc80930a",
+      "id": "mb:8dc671a4-3ee1-4f3e-9b3b-00d4a2e980ed",
       "title": "阿修羅ちゃん",
       "artist": "Ado",
       "year": 2021,
       "releaseDate": "2021-02",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/41/50/41415090-c8f6-11d7-5d62-13c27af96f11/24UMGIM10724.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/ae/8b/38ae8be6-8e0b-2d94-b8d8-33a2593eebbe/mzaf_2209296128083400400.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1728729481"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:9c713405",
+      "id": "mb:ec1c5f3c-9ca2-4cb5-9f86-6cebeaef16d5",
       "title": "CITRUS",
       "artist": "Da-iCE",
       "year": 2021,
       "releaseDate": "2021-05",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/06/a1/d8/06a1d861-418e-3fb1-e873-356f7f49090b/ANTCD-A0000002767.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/81/7b/e7817ba3-cd5b-ab68-e904-c38b550f69cf/mzaf_9222314072354726600.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1535907002"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:a9e110bc",
+      "id": "mb:1eed5213-de2f-447d-8225-57982198fbba",
       "title": "ヴァンパイア",
       "artist": "DECO*27",
       "year": 2021,
       "releaseDate": "2021-07",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/89/13/42/891342f3-9866-33b6-e0a8-96d92aad4881/096362_J.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/e3/ac/f0e3acf2-e61d-2dbe-02bc-a2355628447b/mzaf_8428563026107548627.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1555448592"
+        }
+      },
       "tags": [
         "reiwa",
         "vocaloid"
@@ -190,230 +333,417 @@
       "releaseDate": "2021-10",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dc/42/8f/dc428f6e-602f-30a3-15d3-bea5318ad82b/859756910671_cover.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/0a/d4/4a0ad4b4-69c3-9dc1-000d-a4ae0ccb42a1/mzaf_17024391247289160606.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1567158351"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:d7199246",
+      "id": "mb:fbb78c87-66fa-49d0-8089-22d1b46aad99",
       "title": "怪物",
       "artist": "YOASOBI",
       "year": 2021,
       "releaseDate": "2021-01",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/ab/2c/9eab2c24-8289-1bd7-548d-e6b871fcf169/195497732630.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/35/8f/ed358f20-baf2-7b27-d1e5-eeb9fa4f4498/mzaf_2838285223197932486.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1544083979"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:bae066a1",
+      "id": "mb:b9e7a59d-b3a1-4ca2-830c-12179e97547e",
       "title": "三原色",
       "artist": "YOASOBI",
       "year": 2021,
       "releaseDate": "2021-10",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/cb/41/88cb41ab-cc3c-831b-84be-7b66436a23b8/196006849979.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fb/c4/af/fbc4afde-0a1f-afe8-6d86-02e2ed8e171a/mzaf_16359246031157829222.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1571739589"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:694949d2",
+      "id": "mb:dc6123ea-456d-4c07-b922-fa5d980ab4ba",
       "title": "きらり",
       "artist": "藤井風",
       "year": 2021,
       "releaseDate": "2021-05",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/75/4f/d6754fcb-b2e8-db66-b51f-8b142ac75132/21UMGIM23568.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2b/4d/a2/2b4da202-71db-39f6-0430-b09db41dce7c/mzaf_14562628887257430347.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1564752145"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:ab5a049a",
+      "id": "mb:d7db893b-eef0-40a6-bde2-3bcb50af3798",
       "title": "Pale Blue",
       "artist": "米津玄師",
       "year": 2021,
       "releaseDate": "2021-06",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7b/8f/5e/7b8f5e3b-17f0-4b0c-8c80-c4491a5991a7/4547366515183.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/27/4e/76/274e7650-42bb-af1d-ee1e-3b09d3223b46/mzaf_16742189625222262270.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1568993237"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:e6ecc4e6",
+      "id": "mb:fc739bd1-d01c-4c9e-aa95-5369bd749913",
       "title": "ベテルギウス",
       "artist": "優里",
       "year": 2021,
       "releaseDate": "2021-11",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f1/d5/61/f1d561dc-7fab-68fa-39ac-4440d7a27940/4547366533842.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/9e/b1/9e9eb115-0a62-6902-9856-5797d36a03ab/mzaf_2779377971694056864.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1589915077"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:45d10734",
+      "id": "mb:16aeb00e-0a28-4581-baa0-05ebeded3142",
       "title": "第ゼロ感",
       "artist": "10-FEET",
       "year": 2022,
       "releaseDate": "2022-08",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/27/00/69/27006904-8a8c-7802-65fa-c41ad71bb634/22UM1IM11789.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/2e/4b/3b2e4b07-23f5-fe1f-1117-678a1e6f689d/mzaf_13515127015760753156.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1652587504"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:6dd5bdf6",
+      "id": "mb:e7840746-8d08-4928-9a36-1d450dba8b68",
       "title": "私は最強",
       "artist": "Ado",
       "year": 2022,
       "releaseDate": "2022-08",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d4/bf/da/d4bfda5d-b92c-b27f-2777-0716fc5b12b2/22UMGIM74128.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/84/46/ba84466e-9043-0fbe-fa70-51e036f8b2c3/mzaf_7478839890543881191.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1651604092"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:a31e1e26",
+      "id": "mb:b9664f9a-b68a-4208-b33d-83422091cc5e",
       "title": "一途",
       "artist": "King Gnu",
       "year": 2022,
       "releaseDate": "2022-10",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/d7/73/64d77339-d682-5903-611f-cf59ab928750/4547366542400.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/16/d0/4c/16d04c0d-5f12-7175-0500-89597e57d382/mzaf_13675840853692910453.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1597279110"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:a316c956",
+      "id": "mb:b7fd4a14-a0d3-4140-be48-1d7734de18f4",
       "title": "逆夢",
       "artist": "King Gnu",
       "year": 2022,
       "releaseDate": "2022-01",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/17/d9/c617d968-ed91-81c0-8a2a-1dc4edb46110/4547366544121.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/33/51/d5335173-b035-01ce-9659-98ead37b18fa/mzaf_4181316216994006192.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1600395740"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:9b3015f6",
+      "id": "mb:c06904d3-5783-4739-ad56-6960071641bb",
       "title": "CHAINSAW BLOOD",
       "artist": "Vaundy",
       "year": 2022,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c9/de/16/c9de1632-3d12-19c3-2699-22090b4bfcc1/4547366588620.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/7a/19/e17a1983-253d-6e93-b372-e2079343ed53/mzaf_5055213267370887161.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1647132944"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:d7188fb7",
+      "id": "mb:fc6cd4fa-d078-4d3f-baf0-21740080b65a",
       "title": "祝福",
       "artist": "YOASOBI",
       "year": 2022,
       "releaseDate": "2022-10",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5c/45/a9/5c45a9cf-678a-a945-3544-923382e5d1c4/197186993001.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/bc/f8/c0/bcf8c0f1-aff5-7dd2-00b0-b9a42215c967/mzaf_18222683367081890152.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1645308331"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:340a9199",
+      "id": "mb:6fe1baca-cc1f-43a6-8356-6d308ac58675",
       "title": "M八七",
       "artist": "米津玄師",
       "year": 2022,
       "releaseDate": "2022-05",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/13/5d/dc135dc3-b52d-0dd5-5f14-01be88758245/4547366564693.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/bd/d1/e0/bdd1e04f-1c31-546d-a17b-df75d22cb14e/mzaf_10104961456990882385.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1621463792"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:07a1aa09",
+      "id": "mb:d1f278cc-9adf-4a60-9a8f-5bc3fe1c917a",
       "title": "SPECIALZ",
       "artist": "King Gnu",
       "year": 2023,
       "releaseDate": "2023-09",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/aa/33/55/aa335541-9932-d73c-6b1e-62bd484fc83d/4547366642308.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b0/6a/a2/b06aa243-8ef5-3543-bd63-d313cd92d8e5/mzaf_8532414186904658024.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1702823583"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:2dfe649f",
+      "id": "mb:5d503860-e282-431a-b755-a99a31b608ce",
       "title": "ダーリン",
       "artist": "Mrs. GREEN APPLE",
       "year": 2023,
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/b9/27/7bb92776-1f4a-06c6-e36e-de889f2b8620/25UMGIM01757.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/73/0f/ee730fb0-6513-464c-57c7-bdfee7ef39b0/mzaf_5366734301357780316.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1790599512"
+        }
+      },
       "tags": [
         "reiwa"
       ]
     },
     {
-      "id": "seed:d71b38e7",
+      "id": "mb:12aef90d-5132-42d7-988a-62c4ae472da2",
       "title": "勇者",
       "artist": "YOASOBI",
       "year": 2023,
       "releaseDate": "2023-10",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d5/fb/70/d5fb7086-9fbe-feca-215e-da448bcf4596/197189862939.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/79/80/96/7980962a-cda9-d891-bccc-1e7ed1f6bc7e/mzaf_2651914992703565566.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1707001466"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:fbe26192",
+      "id": "mb:4e909c21-e7a8-404d-b75a-0c8c2926efb0",
       "title": "青のすみか",
       "artist": "キタニタツヤ",
       "year": 2023,
       "releaseDate": "2023-07",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/b9/2c/f7b92ccc-53f5-95de-2478-677b5e814b93/4547366628210.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e3/68/27/e368277e-fb20-9d71-2d63-4680a1817786/mzaf_16667442810912781867.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1692289314"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
       ]
     },
     {
-      "id": "seed:6e65f4b3",
+      "id": "mb:65723315-8fae-4194-9085-512bb0788bd0",
       "title": "花になって",
       "artist": "緑黄色社会",
       "year": 2023,
@@ -427,14 +757,25 @@
       ]
     },
     {
-      "id": "seed:ea5fb012",
+      "id": "mb:bca4f0f6-0033-4e79-872e-1ce5c2cf8dd0",
       "title": "ライラック",
       "artist": "Mrs. GREEN APPLE",
       "year": 2024,
       "releaseDate": "2024-04",
       "yearSource": "manual",
       "yearConfidence": "high",
-      "sources": {},
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/3b/b2/4c3bb247-3be8-0c57-aa9a-7f1775a7b7a8/24UMGIM32931.rgb.jpg/300x300bb.jpg",
+      "sources": {
+        "preview": {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/85/6f/ea856fc0-9b40-44ab-d534-2fa2ceba7f3e/mzaf_8873612218402422085.plus.aac.p.m4a",
+          "durationSec": 30,
+          "provider": "itunes",
+          "verifiedAt": "2026-07-26"
+        },
+        "appleMusic": {
+          "id": "1739088799"
+        }
+      },
       "tags": [
         "reiwa",
         "anime"
