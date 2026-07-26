@@ -2,6 +2,7 @@
  * ブラウザでの通し確認。
  *   1. 4人で1ゲームを最後まで進められるか
  *   2. 答え合わせ前に、出題中の曲の情報が DOM に出ていないか
+ *   3. カウントダウンありでも play() がタップの有効期間中に呼ばれているか
  *
  * 実行:
  *   npm run build
@@ -194,6 +195,49 @@ if (finished) {
 }
 
 await page.screenshot({ path: 'smoke-result.png', fullPage: true });
+
+// ---------------------------------------------------------------------------
+// カウントダウンありの再生が自動再生ポリシーに弾かれないか
+//
+// ブラウザは play() を呼んだ瞬間にユーザー操作の有効期間内かどうかを見る。
+// テスト用の Chromium は自動再生を許可して起動するので「鳴ったかどうか」では
+// 検証にならない。代わりに play() を包んで navigator.userActivation.isActive を
+// 記録し、ブラウザが見ているのと同じ条件を直接確かめる。
+// ---------------------------------------------------------------------------
+const probe = await browser.newPage({ viewport: { width: 390, height: 844 } });
+await probe.addInitScript(() => {
+  window.__plays = [];
+  const play = HTMLMediaElement.prototype.play;
+  HTMLMediaElement.prototype.play = function (...args) {
+    window.__plays.push({ active: navigator.userActivation?.isActive ?? null, muted: this.muted });
+    return play.apply(this, args);
+  };
+});
+await probe.goto(BASE, { waitUntil: 'networkidle' });
+await probe.getByRole('button', { name: '新しいゲームを始める' }).click();
+await probe.waitForSelector('text=ゲームの設定');
+await probe.locator('#delay').fill('2');
+
+const preview = probe.locator('.choice__item', { hasText: '30秒プレビュー' }).first();
+if (await preview.isEnabled()) {
+  await preview.click();
+  await probe.getByRole('button', { name: 'ゲーム開始' }).click();
+  await probe.getByRole('button', { name: '準備できた' }).click();
+  await probe.getByRole('button', { name: '▶ 曲を流す' }).click();
+
+  const plays = await probe.evaluate(() => window.__plays);
+  if (plays.length === 0) {
+    errors.push('カウントダウン開始時に play() が呼ばれていない（自動再生ポリシーに弾かれる）');
+  } else if (!plays[0].active) {
+    errors.push('最初の play() がタップの有効期間外だった（自動再生ポリシーに弾かれる）');
+  } else if (!plays[0].muted) {
+    errors.push('解錠の再生が消音になっていない（曲の頭が漏れる）');
+  }
+  console.log('解錠の再生:', JSON.stringify(plays[0] ?? null));
+} else {
+  console.log('解錠の再生: プレビュー音源が無いため未検証');
+}
+
 await browser.close();
 
 if (errors.length) {

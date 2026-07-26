@@ -32,6 +32,12 @@ export interface Playback {
  *  - navigator.mediaSession.metadata には固定文字列しか入れない
  *    （ロック画面や通知に曲名が出てしまうため）
  *  - <audio> に crossorigin を付けない（Web Audio API を使わないので CORS は不要）
+ *
+ * 自動再生ポリシーへの対処:
+ *  ブラウザは play() を呼んだ瞬間がタップ由来かどうかを見る。カウントダウンを
+ *  挟むと play() はタイマーの中から呼ばれるため、タップ由来と見なされず弾かれる。
+ *  そこでタップの瞬間に消音で一度だけ再生して <audio> を解錠し、カウントダウン後は
+ *  同じ要素を鳴らす。解錠を消音で行うのは、曲の頭が漏れないようにするため。
  */
 export function usePlayback(opts: PlaybackOptions): Playback {
   const { provider, track, clipSec, countdownSec, volume, muted, onEnded } = opts;
@@ -44,6 +50,8 @@ export function usePlayback(opts: PlaybackOptions): Playback {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const timerRef = useRef<number | null>(null);
   const startedAtRef = useRef(0);
+  /** 解錠の再生がまだ止まっていないうちに本再生が始まったかどうか。 */
+  const startedRef = useRef(false);
   const onEndedRef = useRef(onEnded);
   onEndedRef.current = onEnded;
 
@@ -62,7 +70,26 @@ export function usePlayback(opts: PlaybackOptions): Playback {
       a.load();
       audioRef.current = null;
     }
+    startedRef.current = false;
   }, []);
+
+  /** 音源をぶら下げた <audio> を作る。まだ再生はしない。 */
+  const createAudio = useCallback(
+    (url: string) => {
+      const audio = new Audio();
+      // crossorigin は付けない。付けると CORS プリフライトが必要になり、
+      // プレビュー音源は CORS ヘッダを返さないので再生できなくなる。
+      audio.preload = 'auto';
+      audio.src = url;
+      audio.volume = volume;
+      audio.muted = muted;
+      return audio;
+    },
+    [muted, volume],
+  );
+
+  /** この曲をこのプロバイダで鳴らすなら、その音源URL。鳴らさないなら null。 */
+  const previewUrl = provider === 'preview' ? (track?.sources.preview?.url ?? null) : null;
 
   // 曲が変わったら完全にリセットする
   useEffect(() => {
@@ -106,28 +133,35 @@ export function usePlayback(opts: PlaybackOptions): Playback {
       if (sec >= clipSec) finish();
     }, 100);
 
-    if (provider === 'preview' && track?.sources.preview?.url) {
-      const audio = new Audio();
-      // crossorigin は付けない。付けると CORS プリフライトが必要になり、
-      // プレビュー音源は CORS ヘッダを返さないので再生できなくなる。
-      audio.preload = 'auto';
-      audio.src = track.sources.preview.url;
-      audio.volume = volume;
+    if (previewUrl) {
+      // start() で解錠済みの要素があればそれを使い回す。作り直すと解錠が無駄になる。
+      const audio = audioRef.current ?? createAudio(previewUrl);
       audio.muted = muted;
+      audio.volume = volume;
+      audio.currentTime = 0;
       audio.onerror = () => {
         setError('音源を再生できませんでした。プレビューURLが失効している可能性があります。');
         finish();
       };
       audio.onended = () => finish();
       audioRef.current = audio;
+      startedRef.current = true;
       void audio.play().catch(() => {
+        // 解錠のときに読み込みが失敗していると、onerror を付ける前に error が
+        // 発火し終えていることがある。その場合は自動再生ではなく音源の問題。
+        if (audio.error) {
+          setError('音源を再生できませんでした。プレビューURLが失効している可能性があります。');
+          finish();
+          return;
+        }
         setError('再生がブロックされました。もう一度タップしてください。');
         clearTimer();
+        startedRef.current = false;
         setStatus('idle');
       });
     }
     // manual プロバイダは音を出さない。DJが自分で流し、アプリは秒数だけ数える。
-  }, [clipSec, finish, muted, provider, track, volume]);
+  }, [clipSec, createAudio, finish, muted, previewUrl, volume]);
 
   const start = useCallback(() => {
     if (status === 'playing' || status === 'countdown') return;
@@ -135,9 +169,36 @@ export function usePlayback(opts: PlaybackOptions): Playback {
     hideTrackFromMediaSession();
 
     if (countdownSec <= 0) {
+      // タップの延長線上で play() を呼ぶので、自動再生ポリシーには引っかからない。
       beginPlayback();
       return;
     }
+
+    // カウントダウンを挟むと play() はタイマーの中から呼ばれることになり、
+    // ブラウザからは「タップ由来の再生」に見えなくなって NotAllowedError で
+    // 弾かれる。しかも弾かれた後に「もう一度タップ」しても同じ経路を通るので
+    // 一生鳴らない。そこでタップの瞬間に一度だけ再生して要素を解錠しておく。
+    // 曲が漏れては元も子もないので、解錠は必ず消音で行い、すぐ止めて頭出しする。
+    if (previewUrl) {
+      const audio = createAudio(previewUrl);
+      audioRef.current = audio;
+      startedRef.current = false;
+      audio.muted = true;
+      void audio
+        .play()
+        .then(() => {
+          // カウントダウンが極端に短いと本再生の方が先に始まりうる。止めない。
+          if (startedRef.current) return;
+          audio.pause();
+          audio.currentTime = 0;
+          audio.muted = muted;
+        })
+        .catch(() => {
+          // 解錠に失敗しても、カウントダウン後の play() で改めて試す
+          audio.muted = muted;
+        });
+    }
+
     setStatus('countdown');
     setCountdown(countdownSec);
     let left = countdownSec;
@@ -150,7 +211,7 @@ export function usePlayback(opts: PlaybackOptions): Playback {
         beginPlayback();
       }
     }, 1000);
-  }, [beginPlayback, countdownSec, status]);
+  }, [beginPlayback, countdownSec, createAudio, muted, previewUrl, status]);
 
   const stopEarly = useCallback(() => {
     if (status === 'idle' || status === 'ended') return;
