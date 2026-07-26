@@ -76,6 +76,7 @@ export function parseSeedCsv(text) {
   const iArtist = header.indexOf('artist');
   const iYear = header.indexOf('year');
   const iHint = header.indexOf('yearhint');
+  const iWork = header.indexOf('work');
   const iTags = header.indexOf('tags');
   if (iTitle < 0 || iArtist < 0) {
     throw new Error('シードCSVに title / artist 列が必要です');
@@ -84,6 +85,15 @@ export function parseSeedCsv(text) {
   const seeds = [];
   for (let r = 1; r < rows.length; r++) {
     const row = rows[r];
+    // 列数がヘッダと違う行は捨てずに落とす。改行が1つ抜けて2曲が1行に混ざると、
+    // 片方が丸ごと消えたうえ残った方の列がずれるが、値としては読めてしまうため
+    // 生成も検証も素通りする。実際にそれで1曲が4コミットのあいだ失われていた。
+    if (row.length !== header.length) {
+      throw new Error(
+        `シードCSV ${r + 1}行目: 列が ${row.length} 個（ヘッダは ${header.length} 個）。` +
+          `改行の抜けや余分なカンマがないか確認してください: ${row.join(',').slice(0, 80)}`,
+      );
+    }
     const title = (row[iTitle] ?? '').trim();
     const artist = (row[iArtist] ?? '').trim();
     if (!title || !artist) continue;
@@ -104,7 +114,9 @@ export function parseSeedCsv(text) {
             .map((t) => t.trim())
             .filter(Boolean)
         : [];
-    seeds.push({ title, artist, year, month, yearHint, tags, line: r + 1 });
+    // work は「その曲が使われた作品名」。アニソンで申告の2つめに使う。
+    const work = iWork >= 0 ? (row[iWork] ?? '').trim() : '';
+    seeds.push({ title, artist, year, month, yearHint, work, tags, line: r + 1 });
   }
   return seeds;
 }

@@ -46,6 +46,16 @@ export interface Track {
    * 令和パックのように同年の曲が密集するパックで月まで判定するために使う。
    */
   releaseDate?: string;
+  /**
+   * その曲が使われた作品名（アニメのタイトルなど）。
+   *
+   * アニソンで「アーティスト名を当てろ」は当てにくいわりに盛り上がらない。
+   * 何のアニメの曲かを当てる方がずっと面白いので、これがある曲では申告の
+   * 2つめをアーティスト名ではなく作品名にする（rules.secondClaim）。
+   * 曲名がそのまま作品名の曲（「鉄腕アトム」など）では空にしておく。
+   * 当てる要素にならないため。
+   */
+  work?: string;
   yearSource: YearSource;
   yearConfidence: YearConfidence;
   artworkUrl?: string;
@@ -140,6 +150,13 @@ export interface TurnState {
 /** 申告（Pro/Expert のカード獲得条件、Original のトークン獲得条件） */
 export interface Declaration {
   title: boolean;
+  /**
+   * 2つめの項目を言えたか。
+   *
+   * 何を訊くかは曲によって変わる（作品名を持つ曲では作品名、それ以外は
+   * アーティスト名）。どちらを訊いたかは rules.secondClaim が決めるので、
+   * ここは「2つめを言えたかどうか」だけを持つ。
+   */
   artist: boolean;
   year: boolean;
 }
