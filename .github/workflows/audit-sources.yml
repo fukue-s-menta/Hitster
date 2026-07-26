@@ -1,0 +1,39 @@
+name: Audit year sources
+
+# 年のデータ源がどれだけ当たるかを測る。パックは書き換えない。
+# シードCSVに人手で入れた年を正解とみなし、各ソースの一致率を出す。
+on:
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: '検証に使うシードCSV'
+        default: 'seeds/jpop-showa-reiwa.csv'
+      limit:
+        description: '検証する曲数（0で全件。全件は時間がかかる）'
+        default: '60'
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 各ソースの一致率を測る
+        run: |
+          node tools/build-packs/audit.mjs \
+            --seed "${{ github.event.inputs.seed }}" \
+            --limit "${{ github.event.inputs.limit }}" \
+            --contact "https://github.com/${{ github.repository }}" \
+            | tee audit.txt
+        timeout-minutes: 60
+      - name: 結果をサマリに出す
+        if: always()
+        run: |
+          {
+            echo '## 年のデータ源の精度'
+            echo '```'
+            tail -40 audit.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -12,7 +12,8 @@
     "typecheck": "tsc -b --noEmit",
     "build:packs": "node tools/build-packs/index.mjs",
     "build:packs:offline": "node tools/build-packs/index.mjs --offline",
-    "smoke": "node tools/smoke.mjs"
+    "smoke": "node tools/smoke.mjs",
+    "audit:sources": "node tools/build-packs/audit.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
