@@ -65,9 +65,9 @@ export function RevealPanel({
         {placementCorrect ? '正解！' : 'はずれ'}
       </div>
 
-      {track.yearConfidence === 'low' && (
+      {track.yearConfidence !== 'high' && (
         <p className="muted center after-flip">
-          ※ この曲の年は自動取得（{track.yearSource}）で、原曲の初出年とずれている可能性があります。
+          ※ この曲の年は{track.yearSource}の1ソースだけで、原曲の初出年とずれている可能性があります。
         </p>
       )}
 

@@ -75,6 +75,7 @@ export function parseSeedCsv(text) {
   const iTitle = header.indexOf('title');
   const iArtist = header.indexOf('artist');
   const iYear = header.indexOf('year');
+  const iHint = header.indexOf('yearhint');
   const iTags = header.indexOf('tags');
   if (iTitle < 0 || iArtist < 0) {
     throw new Error('シードCSVに title / artist 列が必要です');
@@ -92,6 +93,10 @@ export function parseSeedCsv(text) {
     const year = ym ? Number(ym[1]) : null;
     const monthNum = ym && ym[2] ? Number(ym[2]) : null;
     const month = monthNum != null && monthNum >= 1 && monthNum <= 12 ? monthNum : null;
+    // yearHint は「正解の年は分からないが、この年のチャートに載っていた」といった
+    // 傍証。年そのものには採らず、自動取得した年の妥当性チェックにだけ使う。
+    const rawHint = iHint >= 0 ? (row[iHint] ?? '').trim() : '';
+    const yearHint = /^\d{4}$/.test(rawHint) ? Number(rawHint) : null;
     const tags =
       iTags >= 0
         ? (row[iTags] ?? '')
@@ -99,7 +104,7 @@ export function parseSeedCsv(text) {
             .map((t) => t.trim())
             .filter(Boolean)
         : [];
-    seeds.push({ title, artist, year, month, tags, line: r + 1 });
+    seeds.push({ title, artist, year, month, yearHint, tags, line: r + 1 });
   }
   return seeds;
 }
@@ -170,60 +175,125 @@ export function bestMatch(seed, candidates, threshold = 0.72) {
 
 /**
  * 年の採用ルール:
- *   overrides.json > シードCSVの year > MusicBrainz first-release-date > iTunes releaseDate
+ *   overrides.json > シードCSVの year > Wikipedia と MusicBrainz シングルの合意
  *
- * 仕様書 §3.2 は「MusicBrainz を正とする」としていたが、実測でこれは日本の楽曲に
- * 対して成立しないことが分かったため、人間が明示した年を上に置いている。
+ * この順序は推測ではなく実測で決めている。人手で検証した年を正解データとみなして
+ * 各ソースの一致率を測った（tools/build-packs/audit.mjs, 2026-07-26）。
  *
- * 2026-07-25 の実測（J-POP 168曲）: MusicBrainz を優先すると 31曲で年が変わり、
- * その多くが誤りだった。recording 検索が原盤ではなくベスト盤・再録音・セルフカバーの
- * first-release-date を引き当てるためで、「め組のひと」1983→2022、
- * 「ダンシング・オールナイト」1980→2007、「赤いスイートピー」1982→2004 のように
- * 数十年ずれる。昭和歌謡ほど顕著。
+ *   J-POP 60曲            回答     完全一致
+ *     Wikipedia           90.0%     96.3%   外れ2件も「どの版か」の解釈違いで実質誤りなし
+ *     MB シングル         86.7%     94.2%
+ *     MB レコーディング   98.3%     84.7%   銀河鉄道999 +24年 など致命的な外れが残る
  *
- * よって MusicBrainz は「シードに年が書かれていない曲を補完する」役に回す。
- * 食い違いは警告として必ず残し、人間がどちらの誤りかを判断できるようにする。
+ *   アニソン 60曲         回答     完全一致
+ *     Wikipedia           60.0%     94.4%   曲単独の記事が無く、作品の記事に載るため回答率が落ちる
+ *     MB シングル         50.0%     96.7%
+ *     MB レコーディング   90.0%     57.4%   使い物にならない
  *
- * iTunes の releaseDate は「その音源が収録された盤」の日付なので、リマスター盤だと
- * 原曲の年からずれる。最後の手段としてのみ使い、必ず low 信頼度を付ける。
+ * ここで効いたのは一致率そのものより「どの曲を外すか」だった。Wikipedia と
+ * MB シングルが両方答えた27曲のうち、**一致した24曲は全て正解、食い違った3曲は
+ * 必ずどちらかが誤り**（となりのトトロ: MB 2000／Wiki 1988、じゃじゃ馬にさせないで:
+ * MB 1989／Wiki 2007、ハヤテのごとく!: MB 2007／Wiki 2009）。
+ *
+ * よって多数決や優先順位で片方を選ぶのではなく、
+ *
+ *   一致 → 採用（high）／片方だけ回答 → 採用（medium）／食い違い → 採用しない
+ *
+ * とする。捨てた曲はレポートに両方の年を並べて出すので、人が overrides.json か
+ * シードCSVに正解を書けば次回から入る。推測で埋めるより、抜ける方を選ぶ。
+ *
+ * MB レコーディング検索と iTunes は年の決定には使わない。前者は原盤ではなく
+ * ベスト盤・再録音を拾い（アニソンで完全一致 57.4%）、後者の releaseDate は
+ * 「その音源が収録された盤」の日付なので、リマスター盤だと原曲の年からずれる。
+ * 参考値として警告に出すだけに留める。
+ *
+ * 人が明示した年（overrides / シードCSV）は引き続き最優先。
+ *
+ * yearHint は「正解は分からないが、この年のチャートに載っていた」という傍証。
+ * 年間チャートは前年12月発売の曲を翌年に押し上げるので、[hint-1, hint] を窓とし、
+ * そこから外れた候補は最初から除外する。ベスト盤・再録音を拾った年は窓の外に
+ * 落ちるので、これだけで自動取得の事故の大半を機械的に弾ける。
+ *
+ * なお Wikipedia は発売月も取れるが、ここでは年しか採用しない。月精度を全パックに
+ * 広げるとゲームの難易度が大きく変わるため、月はシードCSVでの明示に限る。
  */
-export function pickYear({ override = null, musicbrainzYear = null, itunesYear = null, seedYear = null }) {
+export function pickYear({
+  override = null,
+  seedYear = null,
+  yearHint = null,
+  wikipediaYear = null,
+  singleYear = null,
+  recordingYear = null,
+  itunesYear = null,
+}) {
   const warnings = [];
+  /** 年の決定に使うソース。信用できないものはここに入れない。 */
+  const all = [
+    ['Wikipedia', wikipediaYear, 'wikipedia'],
+    ['MusicBrainz シングル', singleYear, 'musicbrainz'],
+  ].filter(([, y]) => y != null);
 
   if (override != null) {
-    if (musicbrainzYear != null && musicbrainzYear !== override) {
-      warnings.push(`override ${override} が MusicBrainz の ${musicbrainzYear} と異なります`);
+    for (const [name, got] of all) {
+      if (got !== override) warnings.push(`override ${override} が ${name} の ${got} と異なります`);
     }
     return { year: override, yearSource: 'manual', yearConfidence: 'high', warnings };
   }
 
   if (seedYear != null) {
-    if (musicbrainzYear != null && musicbrainzYear !== seedYear) {
-      const gap = musicbrainzYear - seedYear;
+    // 人手の年を採用しつつ、自動取得と食い違ったら見直しの材料として残す
+    for (const [name, got] of all) {
+      if (got === seedYear) continue;
+      const gap = got - seedYear;
       warnings.push(
         Math.abs(gap) >= 5
-          ? `シードの ${seedYear} を採用（MusicBrainz は ${musicbrainzYear} で ${gap > 0 ? '+' : ''}${gap} 年。別録音・ベスト盤を拾っている可能性が高い）`
-          : `シードの ${seedYear} を採用（MusicBrainz は ${musicbrainzYear}。要確認）`,
+          ? `シードの ${seedYear} を採用（${name} は ${got} で ${gap > 0 ? '+' : ''}${gap} 年。別録音・ベスト盤を拾っている可能性が高い）`
+          : `シードの ${seedYear} を採用（${name} は ${got}。要確認）`,
       );
     }
     return { year: seedYear, yearSource: 'manual', yearConfidence: 'high', warnings };
   }
 
-  if (musicbrainzYear != null) {
-    if (itunesYear != null && Math.abs(itunesYear - musicbrainzYear) >= 2) {
-      warnings.push(
-        `iTunes の ${itunesYear} と ${itunesYear - musicbrainzYear} 年ずれています（リマスター盤の可能性）`,
-      );
-    }
-    return { year: musicbrainzYear, yearSource: 'musicbrainz', yearConfidence: 'high', warnings };
+  // ここから先は自動取得だけが頼り。傍証の窓から外れた候補はまず落とす。
+  const inWindow = ([, y]) => yearHint == null || (y >= yearHint - 1 && y <= yearHint);
+  const voters = all.filter(inWindow);
+  for (const [name, y] of all.filter((v) => !inWindow(v))) {
+    warnings.push(`${name} の ${y} は ${yearHint}年のチャートと合わないため使いません`);
   }
 
-  if (itunesYear != null) {
-    warnings.push('MusicBrainz で見つからず、iTunes の年を採用しました（要目視確認）');
-    return { year: itunesYear, yearSource: 'itunes', yearConfidence: 'low', warnings };
+  if (voters.length === 2) {
+    const [[, a, source], [, b]] = voters;
+    if (a === b) return { year: a, yearSource: source, yearConfidence: 'high', warnings };
+    // 実測では食い違ったとき必ずどちらかが誤りだった。どちらが正しいかは
+    // 機械には決められないので、推測せずに人へ回す。
+    warnings.push(
+      `Wikipedia は ${wikipediaYear}、MusicBrainz シングルは ${singleYear} で食い違うため採用しません。` +
+        'overrides.json かシードCSVに正しい年を書いてください',
+    );
+    return { year: null, yearSource: null, yearConfidence: 'low', warnings };
   }
 
-  return { year: null, yearSource: null, yearConfidence: 'low', warnings: ['年を決定できませんでした'] };
+  if (voters.length === 1) {
+    const [[name, year, source]] = voters;
+    const other = source === 'wikipedia' ? 'MusicBrainz シングル' : 'Wikipedia';
+    warnings.push(
+      yearHint == null
+        ? `${other} で確認が取れず、${name} の ${year} だけで採用しました`
+        : `${other} で確認が取れませんでしたが、${name} の ${year} は ${yearHint}年のチャートと整合するため採用しました`,
+    );
+    return { year, yearSource: source, yearConfidence: 'medium', warnings };
+  }
+
+  const hints = [
+    recordingYear != null ? `MusicBrainz レコーディングは ${recordingYear}` : null,
+    itunesYear != null ? `iTunes は ${itunesYear}` : null,
+  ].filter(Boolean);
+  warnings.push(
+    hints.length > 0
+      ? `年を決定できませんでした（参考: ${hints.join('、')}。いずれも原盤とは限らないため採用しません）`
+      : '年を決定できませんでした',
+  );
+  return { year: null, yearSource: null, yearConfidence: 'low', warnings };
 }
 
 /**
@@ -278,8 +348,11 @@ export function formatReport(pack, warnings, missing) {
   lines.push(
     `- 音源: preview ${byProvider.preview} / youtube ${byProvider.youtube} / spotify ${byProvider.spotify} / appleMusic ${byProvider.appleMusic}`,
   );
-  const low = pack.tracks.filter((t) => t.yearConfidence === 'low');
-  lines.push(`- 年の信頼度 low: ${low.length} 曲`);
+  const byConfidence = (c) => pack.tracks.filter((t) => t.yearConfidence === c);
+  const unverified = [...byConfidence('medium'), ...byConfidence('low')];
+  lines.push(
+    `- 年の裏取り: high ${byConfidence('high').length} / medium ${byConfidence('medium').length} / low ${byConfidence('low').length} 曲`,
+  );
   lines.push('');
   lines.push('## 年代分布');
   lines.push('');
@@ -289,11 +362,13 @@ export function formatReport(pack, warnings, missing) {
   }
   lines.push('```');
 
-  if (low.length > 0) {
+  if (unverified.length > 0) {
     lines.push('');
-    lines.push('## 要確認（年の信頼度が low）');
+    lines.push('## 要確認（1つのソースでしか裏が取れていない年）');
     lines.push('');
-    for (const t of low) lines.push(`- ${t.year} ${t.artist} — ${t.title} (${t.yearSource})`);
+    for (const t of unverified) {
+      lines.push(`- ${t.year} ${t.artist} — ${t.title} (${t.yearSource}, ${t.yearConfidence})`);
+    }
   }
   if (warnings.length > 0) {
     lines.push('');
@@ -306,6 +381,19 @@ export function formatReport(pack, warnings, missing) {
     lines.push('## 取り込めなかった曲');
     lines.push('');
     for (const m of missing) lines.push(`- ${m.artist} — ${m.title}: ${m.reason}`);
+    // 年さえ分かれば入る曲は、シードCSVにそのまま貼れる形で並べておく
+    const fixable = missing.filter((m) => m.year == null);
+    if (fixable.length > 0) {
+      lines.push('');
+      lines.push('年を調べて、この行の `year` を埋めてシードCSVに戻せば次回から入ります。');
+      lines.push('');
+      lines.push('```csv');
+      lines.push('title,artist,year,yearHint,tags');
+      for (const m of fixable) {
+        lines.push(`${m.title},${m.artist},,${m.yearHint ?? ''},${(m.tags ?? []).join('|')}`);
+      }
+      lines.push('```');
+    }
   }
   lines.push('');
   return lines.join('\n');

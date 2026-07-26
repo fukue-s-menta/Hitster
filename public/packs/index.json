@@ -13,8 +13,11 @@
       "theme": {
         "hue": 8
       },
-      "trackCount": 170,
-      "providers": []
+      "trackCount": 295,
+      "providers": [
+        "preview",
+        "appleMusic"
+      ]
     },
     {
       "id": "jpop-showa-reiwa",
@@ -47,7 +50,10 @@
         "hue": 265
       },
       "trackCount": 32,
-      "providers": []
+      "providers": [
+        "preview",
+        "appleMusic"
+      ]
     }
   ]
 }
