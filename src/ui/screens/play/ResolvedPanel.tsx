@@ -5,11 +5,9 @@ import { PlayerList } from '../../components/PlayerList';
 export function ResolvedPanel({
   game,
   track,
-  onNext,
 }: {
   game: GameState;
   track: Track | null;
-  onNext: () => void;
 }) {
   const o = game.outcome;
   const nameOf = (id: string | null) =>
@@ -49,9 +47,6 @@ export function ResolvedPanel({
       {won && <div className="verdict verdict--good">{nameOf(game.winnerIds[0] ?? null)} の勝ち！</div>}
       {lost && <div className="verdict verdict--bad">トークンが尽きました。チームの負けです。</div>}
 
-      <button type="button" className="btn btn--primary btn--block btn--lg" onClick={onNext}>
-        {won || lost ? '結果を見る' : '次の手番へ'}
-      </button>
     </>
   );
 }

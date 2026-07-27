@@ -34,6 +34,47 @@ export function Shell({
   );
 }
 
+/**
+ * 画面下部に貼りつく操作バー。
+ *
+ * ゲームを進める操作は手番のどの段階でも「画面のいちばん下」に出る。本文の
+ * 流れに従わせると、段階ごとに本文の高さが違うぶんボタンの位置も動き、毎回
+ * 探すことになるため。各画面はここに主要な操作を1つだけ置く。
+ */
+export function ActionBar({
+  className = '',
+  children,
+}: {
+  className?: string;
+  children: ReactNode;
+}) {
+  return <div className={`actionbar ${className}`.trim()}>{children}</div>;
+}
+
+/** 操作バーに入れる主要ボタン。押す場所を一定にするため見た目も揃える。 */
+export function PrimaryAction({
+  label,
+  onClick,
+  disabled = false,
+  tone = 'primary',
+}: {
+  label: string;
+  onClick: () => void;
+  disabled?: boolean;
+  tone?: 'primary' | 'plain';
+}) {
+  return (
+    <button
+      type="button"
+      className={`btn btn--block btn--lg${tone === 'primary' ? ' btn--primary' : ''}`}
+      disabled={disabled}
+      onClick={onClick}
+    >
+      {label}
+    </button>
+  );
+}
+
 export function Notice({
   kind = 'info',
   children,

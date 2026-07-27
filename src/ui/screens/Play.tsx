@@ -8,7 +8,7 @@ import { useFaceDown } from '../../playback/useFaceDown';
 import { usePlayback } from '../../playback/usePlayback';
 import { useRevealedTrack, useStore } from '../../store';
 import { PlayerList } from '../components/PlayerList';
-import { Shell } from '../components/Shell';
+import { ActionBar, PrimaryAction, Shell } from '../components/Shell';
 import { DJPanel } from './play/DJPanel';
 import { PlacePanel } from './play/PlacePanel';
 import { PlanPanel } from './play/PlanPanel';
@@ -28,6 +28,8 @@ export function Play() {
    * 曲が流れている最中こそ考えたいので、DJ画面と配置画面で同じ状態を共有する。
    */
   const [plannedSlot, setPlannedSlot] = useState<number | null>(null);
+  /** 答え合わせの申告。確定ボタンが操作バーにあるので、状態はここで持つ。 */
+  const [decl, setDecl] = useState<Declaration>({ title: false, artist: false, year: false });
 
   useEffect(() => {
     if (ready && !game) navigate('/', { replace: true });
@@ -52,6 +54,7 @@ export function Play() {
   // 出題が変われば目星は捨てる。手番の交代とスキップの両方がこれで拾える。
   useEffect(() => {
     setPlannedSlot(null);
+    setDecl({ title: false, artist: false, year: false });
   }, [currentTrackId]);
 
   const onEnded = useCallback(() => dispatch({ type: 'FINISH_PLAYBACK' }), [dispatch]);
@@ -115,17 +118,60 @@ export function Play() {
             <br />
             DJ役の人が曲を流してください。
           </p>
-          <button
-            type="button"
-            className="btn btn--primary btn--block btn--lg"
-            onClick={() => setAckedTurn(turnKey)}
-          >
-            準備できた
-          </button>
         </div>
+        <ActionBar>
+          <PrimaryAction label="準備できた" onClick={() => setAckedTurn(turnKey)} />
+        </ActionBar>
       </Shell>
     );
   }
+
+  /**
+   * 手番を進める操作。どの段階でも1つだけで、常に画面下部の同じ位置に出る。
+   * ここに集めてあるのは、段階ごとにパネルが持っていると位置が揃わないため。
+   */
+  const action = (() => {
+    switch (phase) {
+      case 'idle':
+        return { label: '▶ 曲を流す', onClick: startPlayback };
+      case 'playing':
+        // 再生中は「途中で止める」。弾かれて止まっているときは先へ進める逃げ道を出す。
+        if (playback.status === 'playing' || playback.status === 'countdown') {
+          return {
+            label: '■ ここまでにする',
+            onClick: playback.stopEarly,
+            disabled: playback.status === 'countdown',
+            tone: 'plain' as const,
+          };
+        }
+        return { label: '配置に進む', onClick: () => dispatch({ type: 'FINISH_PLAYBACK' }) };
+      case 'placing':
+        return {
+          label: plannedSlot == null ? '位置を選んでください' : 'ここに置く',
+          disabled: plannedSlot == null,
+          onClick: () => {
+            if (plannedSlot != null) dispatch({ type: 'PLACE_CARD', slotIndex: plannedSlot });
+          },
+        };
+      case 'steal_window':
+        return { label: '答え合わせへ', onClick: () => dispatch({ type: 'CLOSE_STEAL_WINDOW' }) };
+      case 'revealing':
+        return {
+          label: '結果を確定する',
+          onClick: () => dispatch({ type: 'RESOLVE', declaration: decl }),
+        };
+      case 'resolved': {
+        // 決着の判定は ResolvedPanel と同じにする（勝者が出た／トークンが尽きた）
+        const over = game.winnerIds.length > 0 || game.log.at(-1)?.t === 'lose';
+        return {
+          label: over ? '結果を見る' : '次の手番へ',
+          onClick: () => dispatch({ type: 'NEXT_TURN' }),
+        };
+      }
+      default:
+        return null;
+    }
+  })();
 
   const body = () => {
     switch (phase) {
@@ -141,7 +187,6 @@ export function Play() {
               muted={muted}
               onVolume={setVolume}
               onToggleMute={() => setMuted((v) => !v)}
-              onStart={startPlayback}
               onSkip={() => dispatch({ type: 'SKIP_TRACK' })}
               onFreeCard={(playerId) => dispatch({ type: 'CLAIM_FREE_CARD', playerId })}
               faceDown={game.config.startMode === 'facedown' ? faceDown : null}
@@ -157,15 +202,6 @@ export function Play() {
                 ) : null
               }
             />
-            {phase === 'playing' && playback.status !== 'playing' && playback.status !== 'countdown' && (
-              <button
-                type="button"
-                className="btn btn--block"
-                onClick={() => dispatch({ type: 'FINISH_PLAYBACK' })}
-              >
-                配置に進む
-              </button>
-            )}
           </>
         );
 
@@ -178,7 +214,6 @@ export function Play() {
             activeName={activeName}
             slot={plannedSlot}
             onSelectSlot={setPlannedSlot}
-            onPlace={(slotIndex) => dispatch({ type: 'PLACE_CARD', slotIndex })}
           />
         );
 
@@ -212,18 +247,15 @@ export function Play() {
               game.turn.placementIndex != null && slots.includes(game.turn.placementIndex)
             }
             recipientName={recipient?.name ?? null}
-            onResolve={(declaration: Declaration) => dispatch({ type: 'RESOLVE', declaration })}
+            decl={decl}
+            onDeclare={setDecl}
           />
         );
       }
 
       case 'resolved':
         return (
-          <ResolvedPanel
-            game={game}
-            track={revealedTrack}
-            onNext={() => dispatch({ type: 'NEXT_TURN' })}
-          />
+          <ResolvedPanel game={game} track={revealedTrack} />
         );
 
       default:
@@ -238,6 +270,12 @@ export function Play() {
       <p className="muted center">
         山札 残り {game.deck.length} 枚 / 捨て札 {game.discard.length} 枚
       </p>
+      {action && (
+        // 答え合わせだけは、カードがめくれてから出す。位置は動かさず透明度だけで。
+        <ActionBar className={phase === 'revealing' ? 'actionbar--delayed' : ''}>
+          <PrimaryAction {...action} />
+        </ActionBar>
+      )}
     </Shell>
   );
 }

@@ -25,7 +25,8 @@ export function RevealPanel({
   correctSlots,
   placementCorrect,
   recipientName,
-  onResolve,
+  decl,
+  onDeclare,
 }: {
   game: GameState;
   index: TrackIndex;
@@ -34,11 +35,12 @@ export function RevealPanel({
   correctSlots: readonly number[];
   placementCorrect: boolean;
   recipientName: string | null;
-  onResolve: (d: Declaration) => void;
+  /** 申告の状態は Play が持つ。確定ボタンが画面下部の操作バーにあるため。 */
+  decl: Declaration;
+  onDeclare: (d: Declaration) => void;
 }) {
   const { mode } = game.config;
   const rules = modeRules(mode);
-  const [decl, setDecl] = useState<Declaration>({ title: false, artist: false, year: false });
   const ask = needsDeclaration(mode);
   // 2つめに何を訊くかは曲による。アニソンなら作品名の方が面白い。
   const second = secondClaim(track);
@@ -63,7 +65,7 @@ export function RevealPanel({
     };
   }, [track.id, placementCorrect]);
 
-  const toggle = (k: keyof Declaration) => setDecl((d) => ({ ...d, [k]: !d[k] }));
+  const toggle = (k: keyof Declaration) => onDeclare({ ...decl, [k]: !decl[k] });
 
   return (
     <div className="stack">
@@ -152,14 +154,6 @@ export function RevealPanel({
           </p>
         </div>
       )}
-
-      <button
-        type="button"
-        className="btn btn--primary btn--block btn--lg after-flip"
-        onClick={() => onResolve(decl)}
-      >
-        結果を確定する
-      </button>
     </div>
   );
 }

@@ -16,8 +16,6 @@ export interface DJPanelProps {
   muted: boolean;
   onVolume: (v: number) => void;
   onToggleMute: () => void;
-  /** 再生開始。エンジンに START_PLAYBACK を送る必要があるので playback.start を直接呼ばない。 */
-  onStart: () => void;
   onSkip: () => void;
   onFreeCard: (playerId: string) => void;
   /** 伏せ検知方式のとき */
@@ -38,7 +36,6 @@ export function DJPanel({
   muted,
   onVolume,
   onToggleMute,
-  onStart,
   onSkip,
   onFreeCard,
   faceDown,
@@ -116,21 +113,6 @@ export function DJPanel({
 
       {idle && config.startMode === 'facedown' && faceDown && (
         <FaceDownHint faceDown={faceDown} />
-      )}
-
-      {idle ? (
-        <button type="button" className="btn btn--primary btn--block btn--lg" onClick={onStart}>
-          ▶ 曲を流す
-        </button>
-      ) : (
-        <button
-          type="button"
-          className="btn btn--block btn--lg"
-          onClick={playback.stopEarly}
-          disabled={counting}
-        >
-          ■ ここまでにする
-        </button>
       )}
 
       {config.provider === 'manual' && (
