@@ -159,9 +159,6 @@ export function StealPanel({
         })}
       </div>
 
-      <button type="button" className="btn btn--primary btn--block btn--lg" onClick={onClose}>
-        答え合わせへ
-      </button>
     </>
   );
 }

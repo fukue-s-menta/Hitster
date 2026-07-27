@@ -74,7 +74,12 @@ a {
   flex-direction: column;
   max-width: 720px;
   margin: 0 auto;
-  padding: env(safe-area-inset-top) 16px calc(16px + env(safe-area-inset-bottom));
+  /*
+   * 下の余白は操作バー側に持たせる。ここに置くと、内容が短くてスクロールしない
+   * 画面ではバーが余白の上（＝画面下端より上）に止まり、スクロールする画面とで
+   * ボタンの高さが揃わなくなる。
+   */
+  padding: env(safe-area-inset-top) 16px 0;
 }
 
 .topbar {
@@ -98,7 +103,21 @@ a {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding-bottom: 24px;
+}
+
+/*
+ * 主要な操作は常に画面の同じ位置に出す。手番の段階ごとに本文の高さが変わるので、
+ * ボタンを本文の流れに任せると位置が毎回動き、押す場所を探すことになる。
+ * margin-top:auto で本文が短いときも下端に寄せ、sticky で長いときも画面内に残す。
+ */
+.actionbar {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  margin-top: auto;
+  padding: 12px 0 calc(12px + env(safe-area-inset-bottom));
+  /* 下にスクロールする内容が透けて見えると押し間違えるので、背景で断ち切る */
+  background: linear-gradient(to top, var(--bg) 0%, var(--bg) 72%, transparent 100%);
 }
 
 .stack {
@@ -567,6 +586,20 @@ input[type='range'] {
  */
 .after-flip {
   animation: fade-up 0.35s ease 1s both;
+}
+
+/* 操作バー用。位置を動かさず、透明度だけで出す。 */
+.actionbar--delayed {
+  animation: fade-in 0.35s ease 1s both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes fade-up {

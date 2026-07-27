@@ -2,8 +2,9 @@
  * ブラウザでの通し確認。
  *   1. 4人で1ゲームを最後まで進められるか
  *   2. 答え合わせ前に、出題中の曲の情報が DOM に出ていないか
- *   3. 再生中につけた置き場所の目星が、配置画面へ引き継がれるか
- *   4. カウントダウンありでも play() がタップの有効期間中に呼ばれているか
+ *   3. 手番を進めるボタンが、どの段階でも画面上の同じ位置に出るか
+ *   4. 再生中につけた置き場所の目星が、配置画面へ引き継がれるか
+ *   5. カウントダウンありでも play() がタップの有効期間中に呼ばれているか
  *
  * 実行:
  *   npm run build
@@ -106,7 +107,24 @@ const plan = { checked: false, carried: false };
 // 配置画面の判定はボタンで行う。本文の言い回しは目星の有無で変わるため。
 const placeButton = page.getByRole('button', { name: /^(ここに置く|位置を選んでください)$/ });
 
+/**
+ * 手番を進めるボタンの位置を段階ごとに記録する。段階によって位置が動くと、
+ * 進めるたびに押す場所を探すことになるので、同じ座標に出ることを確かめる。
+ */
+const actionBar = page.locator('.actionbar button');
+const barPos = new Map();
+async function recordActionBar() {
+  if (!(await actionBar.count())) return;
+  const phase = await page.evaluate(
+    () => JSON.parse(localStorage.getItem('yearline.game') ?? '{}')?.game?.turn?.phase ?? 'handoff',
+  );
+  if (barPos.has(phase)) return;
+  const box = await actionBar.boundingBox();
+  if (box) barPos.set(phase, Math.round(box.y));
+}
+
 for (turns = 0; turns < 900; turns++) {
+  await recordActionBar();
   if (await page.getByRole('button', { name: 'もう一度遊ぶ' }).count()) {
     finished = true;
     break;
@@ -222,6 +240,17 @@ console.log('--- 統計 ---', { turns, finished, ...seen, secondLabels: [...seen
 if (!plan.carried) errors.push('再生中に目星をつける導線を確認できなかった');
 // 申告の導線を一度も通っていなければ、検査そのものが空振りしている
 if (seen.secondLabels.size === 0) errors.push('申告（曲名・2つめ）の導線を一度も確認できなかった');
+
+const tops = [...barPos.values()];
+console.log('--- 進めるボタンの位置 ---', Object.fromEntries(barPos));
+if (barPos.size < 4) {
+  errors.push(`進めるボタンの位置を ${barPos.size} 段階でしか確認できなかった`);
+} else if (Math.max(...tops) - Math.min(...tops) > 0) {
+  errors.push(
+    `進めるボタンの位置が段階によって ${Math.max(...tops) - Math.min(...tops)}px ずれている: ` +
+      JSON.stringify(Object.fromEntries(barPos)),
+  );
+}
 if (finished) {
   const t = await page.locator('.screen').innerText();
   console.log('--- 結果画面(冒頭) ---\n' + t.split('\n').slice(0, 6).join('\n'));

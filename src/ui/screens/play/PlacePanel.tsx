@@ -15,7 +15,6 @@ export function PlacePanel({
   activeName,
   slot,
   onSelectSlot,
-  onPlace,
 }: {
   game: GameState;
   index: TrackIndex;
@@ -23,7 +22,6 @@ export function PlacePanel({
   activeName: string;
   slot: number | null;
   onSelectSlot: (slotIndex: number) => void;
-  onPlace: (slotIndex: number) => void;
 }) {
   return (
     <>
@@ -50,15 +48,6 @@ export function PlacePanel({
           onSelectSlot={onSelectSlot}
         />
       </div>
-
-      <button
-        type="button"
-        className="btn btn--primary btn--block btn--lg"
-        disabled={slot == null}
-        onClick={() => slot != null && onPlace(slot)}
-      >
-        {slot == null ? '位置を選んでください' : 'ここに置く'}
-      </button>
 
       {game.config.tokensEnabled && game.config.stealEnabled && (
         <p className="muted center">
