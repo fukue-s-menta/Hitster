@@ -104,7 +104,7 @@
 - 櫻井孝宏・井口裕香 — Radio Prayer: 年を決定できませんでした
 - STYLE FIVE — FUTURE FISH: Wikipedia で確認が取れませんでしたが、MusicBrainz シングル の 2014 は 2014年のチャートと整合するため採用しました
 - フェロ☆メン — 抱きよせてTONIGHT: Wikipedia で確認が取れませんでしたが、MusicBrainz シングル の 2014 は 2014年のチャートと整合するため採用しました
-- MASOCHISTIC ONO BAND — Ace of Asia: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2014、iTunes は 2026。いずれも原盤とは限らないため採用しません）
+- MASOCHISTIC ONO BAND — Ace of Asia: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2014、iTunes は 2014。いずれも原盤とは限らないため採用しません）
 - CINDERELLA PROJECT — Shine!!: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2015、iTunes は 2015。いずれも原盤とは限らないため採用しません）
 - Lia — Bravely you: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2015、iTunes は 2019。いずれも原盤とは限らないため採用しません）
 - CINDERELLA PROJECT — Star!!: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2015、iTunes は 2015。いずれも原盤とは限らないため採用しません）
@@ -134,7 +134,7 @@
 - 水樹奈々 — METRO BAROQUE: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2012、iTunes は 2018。いずれも原盤とは限らないため採用しません）
 - 田村ゆかり — 秘密の扉から会いに来て: 年を決定できませんでした（参考: iTunes は 2014。いずれも原盤とは限らないため採用しません）
 - 櫻井孝宏・井口裕香 — Radio Prayer: 年を決定できませんでした
-- MASOCHISTIC ONO BAND — Ace of Asia: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2014、iTunes は 2026。いずれも原盤とは限らないため採用しません）
+- MASOCHISTIC ONO BAND — Ace of Asia: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2014、iTunes は 2014。いずれも原盤とは限らないため採用しません）
 - CINDERELLA PROJECT — Shine!!: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2015、iTunes は 2015。いずれも原盤とは限らないため採用しません）
 - Lia — Bravely you: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2015、iTunes は 2019。いずれも原盤とは限らないため採用しません）
 - CINDERELLA PROJECT — Star!!: 年を決定できませんでした（参考: MusicBrainz レコーディングは 2015、iTunes は 2015。いずれも原盤とは限らないため採用しません）

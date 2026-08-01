@@ -2,7 +2,7 @@
   "id": "reiwa",
   "name": "令和ヒッツ（年月まで当てる）",
   "locale": "ja-JP",
-  "version": "2026-07-26",
+  "version": "2026-08-01",
   "yearRange": [
     2019,
     2024
@@ -25,7 +25,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/ea/28/89ea2861-ace6-7c5c-e253-4fb58a3a057b/mzaf_6129626854603365687.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1479397583"
@@ -49,7 +49,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bd/f8/0e/bdf80eca-bc2a-f734-6808-c449abe4e262/mzaf_3850022635297773593.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1536318304"
@@ -73,7 +73,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/7a/e2/a67ae21b-26d4-2d41-4317-0b7e7ee08a00/mzaf_201307258464611380.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1539320812"
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "id": "mb:6472bbab-cec1-41b9-b19f-12232639f0dd",
+      "id": "mb:11799711-4ca6-4794-b4fa-382913068d4e",
       "title": "KING",
       "artist": "Kanaria",
       "year": 2020,
@@ -98,7 +98,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/85/49/17854935-1a7b-a432-a431-eb1bad6cfbbb/mzaf_17593403003997510943.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1541979921"
@@ -123,7 +123,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cf/ca/fa/cfcafa45-cb05-7f87-8701-d8b0557eca74/mzaf_3044102232634889311.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1492963535"
@@ -147,7 +147,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1a/07/76/1a077672-d395-fd1c-6749-29940e5ceeb4/mzaf_617722005466640578.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1506186636"
@@ -171,7 +171,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/24/1d/67/241d67b6-a182-4a2e-7a2b-86f7402ed5a2/mzaf_13329407722501148333.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1496731154"
@@ -194,7 +194,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/6b/d8/496bd884-a6f4-a398-9e40-d7d131f45f00/mzaf_7380069913332838823.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1498698119"
@@ -218,7 +218,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6b/4e/5f/6b4e5f95-69e1-9a61-8f5e-1e7eb8b253cf/mzaf_7705365683201086989.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1611482697"
@@ -242,7 +242,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2e/f8/4e/2ef84e1e-213f-e0c3-151b-d842cf111486/mzaf_5135862145723223387.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1538265736"
@@ -266,7 +266,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/ae/8b/38ae8be6-8e0b-2d94-b8d8-33a2593eebbe/mzaf_2209296128083400400.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1728729481"
@@ -290,7 +290,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/81/7b/e7817ba3-cd5b-ab68-e904-c38b550f69cf/mzaf_9222314072354726600.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1535907002"
@@ -314,7 +314,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/e3/ac/f0e3acf2-e61d-2dbe-02bc-a2355628447b/mzaf_8428563026107548627.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1555448592"
@@ -339,7 +339,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/0a/d4/4a0ad4b4-69c3-9dc1-000d-a4ae0ccb42a1/mzaf_17024391247289160606.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1567158351"
@@ -363,7 +363,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/35/8f/ed358f20-baf2-7b27-d1e5-eeb9fa4f4498/mzaf_2838285223197932486.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1544083979"
@@ -388,7 +388,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fb/c4/af/fbc4afde-0a1f-afe8-6d86-02e2ed8e171a/mzaf_16359246031157829222.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1571739589"
@@ -412,7 +412,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2b/4d/a2/2b4da202-71db-39f6-0430-b09db41dce7c/mzaf_14562628887257430347.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1564752145"
@@ -436,7 +436,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/27/4e/76/274e7650-42bb-af1d-ee1e-3b09d3223b46/mzaf_16742189625222262270.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1568993237"
@@ -460,7 +460,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/9e/b1/9e9eb115-0a62-6902-9856-5797d36a03ab/mzaf_2779377971694056864.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1589915077"
@@ -484,7 +484,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/2e/4b/3b2e4b07-23f5-fe1f-1117-678a1e6f689d/mzaf_13515127015760753156.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1652587504"
@@ -509,7 +509,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/84/46/ba84466e-9043-0fbe-fa70-51e036f8b2c3/mzaf_7478839890543881191.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1651604092"
@@ -534,7 +534,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/16/d0/4c/16d04c0d-5f12-7175-0500-89597e57d382/mzaf_13675840853692910453.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1597279110"
@@ -559,7 +559,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d5/33/51/d5335173-b035-01ce-9659-98ead37b18fa/mzaf_4181316216994006192.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1600395740"
@@ -583,7 +583,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/7a/19/e17a1983-253d-6e93-b372-e2079343ed53/mzaf_5055213267370887161.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1647132944"
@@ -608,7 +608,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/bc/f8/c0/bcf8c0f1-aff5-7dd2-00b0-b9a42215c967/mzaf_18222683367081890152.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1645308331"
@@ -633,7 +633,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/bd/d1/e0/bdd1e04f-1c31-546d-a17b-df75d22cb14e/mzaf_10104961456990882385.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1621463792"
@@ -658,7 +658,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b0/6a/a2/b06aa243-8ef5-3543-bd63-d313cd92d8e5/mzaf_8532414186904658024.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1702823583"
@@ -682,7 +682,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/73/0f/ee730fb0-6513-464c-57c7-bdfee7ef39b0/mzaf_5366734301357780316.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1790599512"
@@ -706,7 +706,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/79/80/96/7980962a-cda9-d891-bccc-1e7ed1f6bc7e/mzaf_2651914992703565566.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1707001466"
@@ -731,7 +731,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e3/68/27/e368277e-fb20-9d71-2d63-4680a1817786/mzaf_16667442810912781867.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1692289314"
@@ -770,7 +770,7 @@
           "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/85/6f/ea856fc0-9b40-44ab-d534-2fa2ceba7f3e/mzaf_8873612218402422085.plus.aac.p.m4a",
           "durationSec": 30,
           "provider": "itunes",
-          "verifiedAt": "2026-07-26"
+          "verifiedAt": "2026-08-01"
         },
         "appleMusic": {
           "id": "1739088799"
