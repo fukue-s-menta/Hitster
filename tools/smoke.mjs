@@ -19,6 +19,26 @@ import { chromium } from 'playwright';
 const BASE = process.argv[2] ?? 'http://localhost:4173/Hitster/';
 const errors = [];
 
+/** 再生の検証に使う無音の WAV（8kHz・モノラル・16bit）。 */
+function silentWav(seconds) {
+  const rate = 8000;
+  const samples = rate * seconds;
+  const buf = Buffer.alloc(44 + samples * 2);
+  buf.write('RIFF', 0);
+  buf.writeUInt32LE(36 + samples * 2, 4);
+  buf.write('WAVEfmt ', 8);
+  buf.writeUInt32LE(16, 16); // fmt チャンクの長さ
+  buf.writeUInt16LE(1, 20); // PCM
+  buf.writeUInt16LE(1, 22); // モノラル
+  buf.writeUInt32LE(rate, 24);
+  buf.writeUInt32LE(rate * 2, 28); // バイト毎秒
+  buf.writeUInt16LE(2, 32); // ブロックサイズ
+  buf.writeUInt16LE(16, 34); // ビット深度
+  buf.write('data', 36);
+  buf.writeUInt32LE(samples * 2, 40);
+  return buf;
+}
+
 const pack = JSON.parse(await readFile('public/packs/jpop-showa-reiwa.json', 'utf8'));
 const byId = new Map(pack.tracks.map((t) => [t.id, t]));
 
@@ -268,13 +288,25 @@ await page.screenshot({ path: 'smoke-result.png', fullPage: true });
 // テスト用の Chromium は自動再生を許可して起動するので「鳴ったかどうか」では
 // 検証にならない。代わりに play() を包んで navigator.userActivation.isActive を
 // 記録し、ブラウザが見ているのと同じ条件を直接確かめる。
+//
+// あわせて、カウントダウンの間は音が出せない状態のままであることも見る。
+// 解錠の再生はタップの瞬間に始まってしまうので、消音が解けていれば
+// 「曲を流すを押した瞬間に鳴る」ことになる。
+// 音源は Apple の CDN にあり閉じたネットワークでは取れないので、ここだけは
+// ローカルで作った無音の WAV に差し替えて、要素が実際に読み込める状態にする。
 // ---------------------------------------------------------------------------
 const probe = await browser.newPage({ viewport: { width: 390, height: 844 } });
+await probe.route(/audio-ssl\.itunes|AudioPreview/, (route) =>
+  route.fulfill({ contentType: 'audio/wav', body: silentWav(40) }),
+);
 await probe.addInitScript(() => {
   window.__plays = [];
+  // new Audio() の要素は DOM に付かないので、play() を通ったものを控えておく。
+  window.__els = [];
   const play = HTMLMediaElement.prototype.play;
   HTMLMediaElement.prototype.play = function (...args) {
     window.__plays.push({ active: navigator.userActivation?.isActive ?? null, muted: this.muted });
+    if (!window.__els.includes(this)) window.__els.push(this);
     return play.apply(this, args);
   };
 });
@@ -299,6 +331,44 @@ if (await preview.isEnabled()) {
     errors.push('解錠の再生が消音になっていない（曲の頭が漏れる）');
   }
   console.log('解錠の再生:', JSON.stringify(plays[0] ?? null));
+
+  // カウントダウンが終わるまで音が出ていないこと。
+  // 解錠の再生を止めそこねると「押した瞬間に曲が流れる」ことになる。
+  await probe.waitForTimeout(900);
+  const stillCounting = (await probe.locator('.clock--countdown').count()) > 0;
+  // 「鳴っていない」ではなく「鳴らせない状態である」ことを見る。解錠の再生は
+  // pause() を取りこぼすことがあるので、消音が解けている時点で漏れる余地がある。
+  const loud = await probe.evaluate(() =>
+    window.__els
+      .filter((a) => !a.muted && a.volume > 0)
+      .map((a) => ({ paused: a.paused, currentTime: a.currentTime, volume: a.volume })),
+  );
+  if (!stillCounting) {
+    errors.push('カウントダウンが 1 秒足らずで終わっている（秒数の刻みがおかしい）');
+  }
+  if (loud.length) {
+    errors.push(`カウントダウン中に <audio> の消音が解けている: ${JSON.stringify(loud)}`);
+  }
+  console.log('カウントダウン中の再生:', JSON.stringify({ stillCounting, loud }));
+
+  // 逆に、カウントダウンが終わったら音を出しにいっていること。
+  // 「鳴ったか」は音源が取れるかに左右されるので、消音を解いた play() が
+  // カウントダウンの後に呼ばれたかで見る。
+  if (plays.length > 1) {
+    errors.push(`カウントダウン中に play() が ${plays.length} 回呼ばれている`);
+  }
+  await probe.waitForTimeout(1600);
+  const after = await probe.evaluate(() => ({
+    plays: window.__plays,
+    els: window.__els.map((a) => ({ paused: a.paused, muted: a.muted, currentTime: a.currentTime })),
+  }));
+  if (!after.plays.slice(1).some((p) => !p.muted)) {
+    errors.push(`カウントダウンが終わっても消音を解いた play() が無い: ${JSON.stringify(after.plays)}`);
+  }
+  if (!after.els.some((a) => !a.paused && !a.muted && a.currentTime > 0)) {
+    errors.push(`カウントダウンが終わっても曲が鳴っていない: ${JSON.stringify(after.els)}`);
+  }
+  console.log('カウントダウン後の再生:', JSON.stringify(after));
 } else {
   console.log('解錠の再生: プレビュー音源が無いため未検証');
 }
