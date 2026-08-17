@@ -38,6 +38,8 @@ export interface Playback {
  *  挟むと play() はタイマーの中から呼ばれるため、タップ由来と見なされず弾かれる。
  *  そこでタップの瞬間に消音で一度だけ再生して <audio> を解錠し、カウントダウン後は
  *  同じ要素を鳴らす。解錠を消音で行うのは、曲の頭が漏れないようにするため。
+ *  解錠した要素はカウントダウンが終わるまで消音のまま握っておく。途中で消音を
+ *  解くと、止めそこねた解錠の再生がそのまま鳴り出す（＝押した瞬間に曲が流れる）。
  */
 export function usePlayback(opts: PlaybackOptions): Playback {
   const { provider, track, clipSec, countdownSec, volume, muted, onEnded } = opts;
@@ -65,6 +67,9 @@ export function usePlayback(opts: PlaybackOptions): Playback {
   const teardownAudio = useCallback(() => {
     const a = audioRef.current;
     if (a) {
+      a.onplaying = null;
+      a.onended = null;
+      a.onerror = null;
       a.pause();
       a.removeAttribute('src');
       a.load();
@@ -106,9 +111,11 @@ export function usePlayback(opts: PlaybackOptions): Playback {
     teardownAudio();
   }, [teardownAudio]);
 
-  // 音量・ミュートの反映
+  // 音量・ミュートの反映。
+  // カウントダウン中の <audio> は解錠のために消音で握ってあるだけなので触らない。
+  // ここでミュートを解いてしまうと、解錠の再生がそのまま鳴り出す。
   useEffect(() => {
-    if (audioRef.current) {
+    if (audioRef.current && startedRef.current) {
       audioRef.current.volume = volume;
       audioRef.current.muted = muted;
     }
@@ -136,6 +143,9 @@ export function usePlayback(opts: PlaybackOptions): Playback {
     if (previewUrl) {
       // start() で解錠済みの要素があればそれを使い回す。作り直すと解錠が無駄になる。
       const audio = audioRef.current ?? createAudio(previewUrl);
+      // ここからは本当に鳴らす。解錠中の「鳴り出したら止める」見張りは外す。
+      startedRef.current = true;
+      audio.onplaying = null;
       audio.muted = muted;
       audio.volume = volume;
       audio.currentTime = 0;
@@ -145,7 +155,6 @@ export function usePlayback(opts: PlaybackOptions): Playback {
       };
       audio.onended = () => finish();
       audioRef.current = audio;
-      startedRef.current = true;
       void audio.play().catch(() => {
         // 解錠のときに読み込みが失敗していると、onerror を付ける前に error が
         // 発火し終えていることがある。その場合は自動再生ではなく音源の問題。
@@ -178,25 +187,31 @@ export function usePlayback(opts: PlaybackOptions): Playback {
     // ブラウザからは「タップ由来の再生」に見えなくなって NotAllowedError で
     // 弾かれる。しかも弾かれた後に「もう一度タップ」しても同じ経路を通るので
     // 一生鳴らない。そこでタップの瞬間に一度だけ再生して要素を解錠しておく。
-    // 曲が漏れては元も子もないので、解錠は必ず消音で行い、すぐ止めて頭出しする。
+    // 曲が漏れては元も子もないので、解錠は必ず消音で行う。
     if (previewUrl) {
       const audio = createAudio(previewUrl);
       audioRef.current = audio;
       startedRef.current = false;
+      // 消音は muted だけに頼らない。iOS は volume の代入を無視するが、
+      // 逆に muted の反映が遅れる環境もあるので両方を落としておく。
       audio.muted = true;
-      void audio
-        .play()
-        .then(() => {
-          // カウントダウンが極端に短いと本再生の方が先に始まりうる。止めない。
-          if (startedRef.current) return;
-          audio.pause();
-          audio.currentTime = 0;
-          audio.muted = muted;
-        })
-        .catch(() => {
-          // 解錠に失敗しても、カウントダウン後の play() で改めて試す
-          audio.muted = muted;
-        });
+      audio.volume = 0;
+
+      // 解錠の再生を「止めそこねる」と、押した瞬間に曲が鳴り出す。
+      // play() の直後に pause() を呼んでも取りこぼす実装があり（play() の
+      // 解決が実際の再生開始より早い／pause() が後追いで無効化される）、
+      // 一度きりの pause() では足りない。本再生が始まるまでは、鳴り出す
+      // たびに止め直す見張りを付けておく。
+      const hush = () => {
+        if (startedRef.current) return;
+        audio.pause();
+        audio.currentTime = 0;
+      };
+      audio.onplaying = hush;
+      void audio.play().then(hush, () => {
+        // 解錠に失敗しても、カウントダウン後の play() で改めて試す。
+        // ここで消音を解いてはいけない（beginPlayback が鳴らす直前に戻す）。
+      });
     }
 
     setStatus('countdown');
