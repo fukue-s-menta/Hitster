@@ -2,7 +2,7 @@
 
 - 曲数: 168
 - 年の範囲: 1972–2024
-- 音源: preview 153 / youtube 0 / spotify 0 / appleMusic 153
+- 音源: preview 155 / youtube 0 / spotify 0 / appleMusic 155
 - 年の裏取り: high 168 / medium 0 / low 0 曲
 
 ## 年代分布
