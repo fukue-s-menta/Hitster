@@ -1,11 +1,11 @@
 {
-  "version": "2026-07-26",
+  "version": "2026-10-01",
   "packs": [
     {
       "id": "anison",
       "name": "アニメソング",
       "locale": "ja-JP",
-      "version": "2026-07-26",
+      "version": "2026-10-01",
       "yearRange": [
         1963,
         2019
@@ -23,7 +23,7 @@
       "id": "jpop-showa-reiwa",
       "name": "J-POP 昭和〜令和",
       "locale": "ja-JP",
-      "version": "2026-07-26",
+      "version": "2026-10-01",
       "yearRange": [
         1972,
         2024
@@ -41,7 +41,7 @@
       "id": "reiwa",
       "name": "令和ヒッツ（年月まで当てる）",
       "locale": "ja-JP",
-      "version": "2026-07-26",
+      "version": "2026-10-01",
       "yearRange": [
         2019,
         2024
